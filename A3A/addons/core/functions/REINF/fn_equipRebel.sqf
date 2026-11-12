@@ -92,15 +92,9 @@ private _fnc_addHeadgear = {
 private _fnc_addVest = {
     params ["_unit"];
 
-    private _vest = "";
-	private _vests = A3A_rebelGear get "ArmoredVests";
-	if (count _vests > 0) then {
-		_vest = selectRandomWeighted (A3A_rebelGear get "ArmoredVests");
-	}
-    else { _vest = selectRandomWeighted (A3A_rebelGear get "CivilianVests") };
-    if (!(isNil "_vest")) then { 
-        _unit addVest _vest;
-    };
+    private _vest = selectRandomWeighted (A3A_rebelGear get "ArmoredVests");
+    if (_vest == "") then { _vest = selectRandomWeighted (A3A_rebelGear get "CivilianVests") };
+    if (_vest isNotEqualTo "") then { _unit addVest _vest };
 };
 
 private _fnc_addBackpack = {

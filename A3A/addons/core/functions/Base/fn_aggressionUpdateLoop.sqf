@@ -147,6 +147,8 @@ while {true} do
         diag_log format["Snitching Civilians memory: %1", _phonedList];
     };
 
+    [CBA_EVENT_SERVER_AGGROUPDATE_DONE, []] call FUNCMAIN(triggerLocalEvent);
+
     sleep 60;
 };
 

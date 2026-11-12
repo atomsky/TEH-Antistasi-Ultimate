@@ -16,3 +16,4 @@ Maintainer: DoomMetal
 #include "teamLeaderBuilder.hpp"
 #include "magConvertDialog.hpp"
 #include "extendersWarningDialog.hpp"
+#include "setupImportExportDialog.hpp"

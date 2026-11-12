@@ -11,7 +11,7 @@ Arguments:
 params ["_plankObject", "_holdTime"];
 
 _plankObject addAction [
-    localize "STR_TEH_ACTION_BUILD",
+    localize "STR_A3A_reinf_build_actionTitle",
     {
         params ["_target", "_caller", "_actionId", "_arguments"];
 
@@ -23,7 +23,7 @@ _plankObject addAction [
         if !(_caller distance _target < 10) exitWith {};
 
         [
-            "Build",
+            localize "STR_A3A_reinf_build_actionProgress",
             _holdTime,
             {
                 params ["_args"];
@@ -56,9 +56,11 @@ _plankObject addAction [
     false
 ];
 
-_plankObject addAction ["Cancel",
+_plankObject addAction [
+    localize "str_disp_cancel",
     {
-        [_this#0, false] remoteExecCall ["A3A_fnc_buildingComplete", 2];
+        params ["_target"];
+        [_target, false] remoteExecCall ["A3A_fnc_buildingComplete", 2];
     },
     nil,
     1.5,
