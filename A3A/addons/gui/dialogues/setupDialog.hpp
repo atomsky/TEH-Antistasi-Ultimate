@@ -198,7 +198,7 @@ class A3A_SetupDialog : A3A_TabbedDialog
                     x = 126 * GRID_W;
                     y = 4 * GRID_H;
                     w = 30 * GRID_W;
-                    h = 45 * GRID_H;
+                    h = 50 * GRID_H;
 
                     class controls {
                         class GameOptions: A3A_Text {
@@ -270,15 +270,6 @@ class A3A_SetupDialog : A3A_TabbedDialog
                             text = $STR_antistasi_dialogs_setup_set_hq_position;
                             onButtonClick = "['setHQPos'] call A3A_fnc_setupLoadgameTab";
                             x = 0;
-                            y = 40 * GRID_H;
-                            w = 30 * GRID_W;
-                            h = 5 * GRID_H;
-                        };
-                        class EditZonesButton: A3A_Button {
-                            idc = A3A_IDC_SETUP_EDITZONES_BUTTON;
-                            text = $STR_antistasi_dialogs_setup_edit_zones;
-                            onButtonClick = "['editZones'] call A3A_fnc_setupLoadgameTab";
-                            x = 0;
                             y = 32 * GRID_H;
                             w = 30 * GRID_W;
                             h = 5 * GRID_H;
@@ -299,6 +290,15 @@ class A3A_SetupDialog : A3A_TabbedDialog
                             y = 38 * GRID_H;
                             w = 26 * GRID_W;
                             h = 4 * GRID_H;
+                        };
+                        class EditZonesButton: A3A_Button {
+                            idc = A3A_IDC_SETUP_EDITZONES_BUTTON;
+                            text = $STR_antistasi_dialogs_setup_edit_zones;
+                            onButtonClick = "['editZones'] call A3A_fnc_setupLoadgameTab";
+                            x = 0;
+                            y = 44 * GRID_H;
+                            w = 30 * GRID_W;
+                            h = 5 * GRID_H;
                         };
                     };
                 };

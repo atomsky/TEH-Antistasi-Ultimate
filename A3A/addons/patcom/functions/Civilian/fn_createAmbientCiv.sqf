@@ -285,11 +285,14 @@ if !(_townState getOrDefault ["CacheCompleted", false]) then {
 };
 
 //Pickle Rick
-private _rick = selectRandom (_civilians select {isNil {_x getVariable "TEH_CivRole"}});
-_townState set ["PetrosContact", _rick];
-_townStates set [_town, _townState];
+private _rickCandidates = _civilians select {isNil {_x getVariable "TEH_CivRole"}};
+if (_rickCandidates isNotEqualTo []) then {
+    private _rick = selectRandom _rickCandidates;
+    _townState set ["PetrosContact", _rick];
+    _townStates set [_town, _townState];
 
-[_rick] spawn A3A_fnc_setupRick;
+    [_rick] spawn A3A_fnc_setupRick;
+};
 
 //The gopniks
 

@@ -194,16 +194,15 @@ switch (_mode) do
     {
         private _saveData = createHashMap;
         
-        // Params tab: Array of [name, value]
+        // Params tab: HashMap of name to value
         private _paramsData = ["getParams"] call A3A_fnc_setupParamsTab;
         _saveData set ["params", _paramsData];
 
         private _confirmText = "";
         if (cbChecked _newGameCtrl and !cbChecked _copyGameCtrl) then {
 
-            //params do not exist at this stage as variables so we gotta tap the source
-            private _wtzInd = _paramsData findIf { _x # 0 isEqualTo "TEH_WarTierZero"};
-            private _wtz = ((_paramsData select _wtzInd) # 1) == 1;
+            // Params do not exist as variables yet, so read the selected value directly.
+            private _wtz = (_paramsData getOrDefault ["TEH_WarTierZero", 0]) isEqualTo 1;
             
             if ((cbChecked _randomHQ) || _wtz) then {
                 diag_log "TEH random HQ start";
@@ -303,7 +302,7 @@ switch (_mode) do
         ];
         _confirmText = _confirmText + endl + format [localize "STR_antistasi_dialogs_setup_confirm_factions", _factionNames#0, _factionNames#1, _factionNames#2, _factionNames#3, _factionNames#4];
 
-        // Params tab: Array of [name, value]
+        // Params tab: HashMap of name to value
         private _savedParams = ["getParams"] call A3A_fnc_setupParamsTab;
         _saveData set["params", _savedParams];
 

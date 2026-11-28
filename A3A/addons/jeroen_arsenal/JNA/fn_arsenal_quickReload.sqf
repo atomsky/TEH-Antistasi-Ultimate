@@ -159,7 +159,7 @@ waitUntil {sleep 0.1; count itemCargo _veh == 0 };
 [_veh] call JN_fnc_arsenal_turretLoad;
 
 //Loading starter kit
-_primarymag = (primaryWeaponMagazine player) select 0;
+private _primarymag = (primaryWeaponMagazine player) param [0, ""];
 
 if (_primarymag != "") then {
     _ammo = getText (configfile >> "CfgMagazines" >> _primarymag >> "ammo");
