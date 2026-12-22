@@ -22,6 +22,8 @@ Example:
 #include "..\..\script_component.hpp"
 FIX_LINE_NUMBERS()
 
+Info("unitTraits.sqf initializing..."); //PCF
+
 private _type = typeOf player;
 private _text = "";
 
@@ -38,39 +40,102 @@ if(roleDescription player isEqualTo "@STR_role_default_commander_role_name" || {
 } else {
     switch (_type) do {
     	case "I_G_medic_F":  {
-			player setUnitTrait ["camouflageCoef",0.8]; 
-			player setUnitTrait ["audibleCoef",0.8]; 
-			player setUnitTrait ["loadCoef",1.2]; 
+			player setUnitTrait ["camouflageCoef",0.8];
+			player setUnitTrait ["audibleCoef",0.8];
+			player setUnitTrait ["loadCoef",1.2];
 			player setUnitTrait ["medic", true]; ///why not?
-			_text = localize "STR_role_medic"
-		}; 
+
+			//PCF Extended role traits
+			if (PCF_ExtendedTraits) then
+				{
+					player setUnitTrait ["UAVHacker",true];
+					// ACE clears the engineer unitTrait and adds this var at CBA initPost, so we have to do it ourselves; Credit: https://github.com/official-antistasi-community/A3-Antistasi/pull/2978/files
+					if (missionNamespace getVariable ["ace_repair_enabled", false]) then { player setVariable ["ace_isEngineer", true, true] } else { player setUnitTrait ["engineer", true] };
+					_text = localize "STR_a3ue_pcf_role_medic_with_traits";
+				} else {
+					_text = localize "STR_a3ue_pcf_role_medic";
+				};
+
+		};
     	case "I_G_Soldier_TL_F": {
-			player setUnitTrait ["camouflageCoef",0.8]; 
-			player setUnitTrait ["audibleCoef",0.8]; 
-			player setUnitTrait ["loadCoef",1.4]; 
-			_text = localize "STR_role_teamleader"
-		}; 
+			player setUnitTrait ["camouflageCoef",0.8];
+			player setUnitTrait ["audibleCoef",0.8];
+			player setUnitTrait ["loadCoef",1.4];
+
+			//PCF Extended role traits
+			if (PCF_ExtendedTraits) then
+				{
+					player setUnitTrait ["medic", true];
+					player setUnitTrait ["UAVHacker",true];
+					// ACE clears the engineer unitTrait and adds this var at CBA initPost, so we have to do it ourselves; Credit: https://github.com/official-antistasi-community/A3-Antistasi/pull/2978/files
+					if (missionNamespace getVariable ["ace_repair_enabled", false]) then { player setVariable ["ace_isEngineer", true, true] } else { player setUnitTrait ["engineer", true] };
+					_text = localize "STR_a3ue_pcf_role_teamleader_with_traits";
+				} else {
+					_text = localize "STR_a3ue_pcf_role_teamleader";
+				};
+		};
     	case "I_G_Soldier_F":  {
-			player setUnitTrait ["audibleCoef",1.15]; 
-			player setUnitTrait ["camouflageCoef",1.15]; 
-			player setUnitTrait ["loadCoef",0.7]; 
-			_text = localize "STR_role_rifleman"
-		}; 
+			player setUnitTrait ["audibleCoef",1.15];
+			player setUnitTrait ["camouflageCoef",1.15];
+			player setUnitTrait ["loadCoef",0.7];
+
+			//PCF Extended role traits
+			if (PCF_ExtendedTraits) then
+				{
+					player setUnitTrait ["medic", true];
+					player setUnitTrait ["UAVHacker",true];
+					// ACE clears the engineer unitTrait and adds this var at CBA initPost, so we have to do it ourselves; Credit: https://github.com/official-antistasi-community/A3-Antistasi/pull/2978/files
+					if (missionNamespace getVariable ["ace_repair_enabled", false]) then { player setVariable ["ace_isEngineer", true, true] } else { player setUnitTrait ["engineer", true] };
+					_text = localize "STR_a3ue_pcf_role_rifleman_with_traits";
+				} else {
+					_text = localize "STR_a3ue_pcf_role_rifleman"
+				};
+		};
     	case "I_G_Soldier_GL_F": {
             player setUnitTrait ["camouflageCoef",1.2];
             player setUnitTrait ["loadCoef",0.8];
-            _text = localize "STR_role_grenadier"
+
+			//PCF Extended role traits
+			if (PCF_ExtendedTraits) then
+				{
+					player setUnitTrait ["medic", true];
+					player setUnitTrait ["UAVHacker",true];
+					// ACE clears the engineer unitTrait and adds this var at CBA initPost, so we have to do it ourselves; Credit: https://github.com/official-antistasi-community/A3-Antistasi/pull/2978/files
+					if (missionNamespace getVariable ["ace_repair_enabled", false]) then { player setVariable ["ace_isEngineer", true, true] } else { player setUnitTrait ["engineer", true] };
+					_text = localize "STR_a3ue_pcf_role_grenadier_with_traits";
+				} else {
+					_text = localize "STR_a3ue_pcf_role_grenadier"
+				};
         };
     	case "I_G_Soldier_AR_F": {
             player setUnitTrait ["audibleCoef",1.2];
             player setUnitTrait ["loadCoef",0.8];
-            _text = localize "STR_role_autorifleman"
+
+			//PCF Extended role traits
+			if (PCF_ExtendedTraits) then
+				{
+					player setUnitTrait ["medic", true];
+					player setUnitTrait ["UAVHacker",true];
+					// ACE clears the engineer unitTrait and adds this var at CBA initPost, so we have to do it ourselves; Credit: https://github.com/official-antistasi-community/A3-Antistasi/pull/2978/files
+					if (missionNamespace getVariable ["ace_repair_enabled", false]) then { player setVariable ["ace_isEngineer", true, true] } else { player setUnitTrait ["engineer", true] };
+					_text = localize "STR_a3ue_pcf_role_autorifleman_with_traits";
+				} else {
+					_text = localize "STR_a3ue_pcf_role_autorifleman"
+				};
         };
     	case "I_G_engineer_F":  {
-			player setUnitTrait ["UAVHacker",true]; 
+			player setUnitTrait ["UAVHacker",true];
 			player setUnitTrait ["explosiveSpecialist", true]; ///why not?
-			_text = localize "STR_role_engineer"
-		}; 
+
+			//PCF Extended role traits
+			if (PCF_ExtendedTraits) then
+				{
+					player setUnitTrait ["medic", true];
+					_text = localize "STR_a3ue_pcf_role_engineer_with_traits";
+				} else {
+					_text = localize "STR_a3ue_pcf_role_engineer"
+				};
+		};
     };
 };
 

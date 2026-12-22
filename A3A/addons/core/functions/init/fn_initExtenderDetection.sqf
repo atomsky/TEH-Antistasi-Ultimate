@@ -34,6 +34,8 @@ private _ignore = [
     QUOTE(DOUBLES(PREFIX,main_menu)),
     QUOTE(DOUBLES(PREFIX,maps)),
     QUOTE(DOUBLES(PREFIX,patcom)),
+    QUOTE(DOUBLES(PREFIX,pcf_save)),
+    QUOTE(DOUBLES(PREFIX,pcf_ui)),
     QUOTE(DOUBLES(PREFIX,scrt)),
     QUOTE(DOUBLES(PREFIX,ultimate)),
     QUOTE(DOUBLES(PREFIX,zeus))

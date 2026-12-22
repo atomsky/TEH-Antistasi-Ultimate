@@ -7326,4 +7326,466 @@
             </Key>
         </Container>
     </Package>
+    <Package name="A3UE PCF - Core">
+        <Container name="a3ue_pcf_parameters">
+            <Key ID="STR_a3ue_pcf_dialogs_setup_params_pcf_label">
+                <Original>[A3UE] Point Campfire Parameters</Original>
+                <Russian>Параметры Point Campfire</Russian>
+                <Chinesesimp>Point Campfire 参数</Chinesesimp>
+                <Korean>Point Campfire 매개변수</Korean>
+                <French>Paramètres Point Campfire</French>
+                <Turkish>Point Campfire Parametreleri</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_allowFT_3">
+                <Original>Only between strongholds and watchposts</Original>
+                <Russian>Только между укреплениями и наблюдательными постами</Russian>
+                <Chinesesimp>仅限于据点和哨所之间</Chinesesimp>
+                <Korean>요새와 감시초소 사이에서만 가능</Korean>
+                <French>Uniquement entre les places fortes et les postes de guet</French>
+                <Turkish>Yalnızca korunaklı üsler ve gözetleme noktaları arasında</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_limitedFT_departure_distance">
+                <Original>Maximum distance from a valid location to initiate Fast Travel (in meters)</Original>
+                <Russian>Максимальное расстояние от допустимого места для начала быстрого перемещения (в метрах)</Russian>
+                <Chinesesimp>从有效位置开始快速旅行的最大距离（米）</Chinesesimp>
+                <Korean>빠른 이동을 시작할 수 있는 유효 위치로부터의 최대 거리(미터)</Korean>
+                <French>Distance maximale depuis un emplacement valide pour initier un voyage rapide (en mètres)</French>
+                <Turkish>Hızlı seyahati başlatmak için geçerli bir konumdan en fazla mesafe (metre cinsinden)</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_extended_traits">
+                <Original>Enable extended (Medic, Engineer and UAV Hacker) traits for all roles?</Original>
+                <Russian>Включить расширенные навыки (медик, инженер и оператор БПЛА) для всех ролей?</Russian>
+                <Chinesesimp>为所有角色启用扩展特性（医护、工程师和无人机黑客）？</Chinesesimp>
+                <Korean>모든 역할에 확장된 특성(의무병, 공병 및 UAV 해커)을 활성화하시겠습니까?</Korean>
+                <French>Activer les compétences étendues (médecin, ingénieur et pirate de drones) pour tous les rôles ?</French>
+                <Turkish>Tüm roller için genişletilmiş özellikler (sağlıkçı, mühendis ve İHA korsanı) etkinleştirilsin mi?</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_more_role_specializations">
+                <Original>Combat Life Saver role self-revive cooldown in minutes</Original>
+                <Russian>Время восстановления роли Спасателя в бою в минутах</Russian>
+                <Chinesesimp>Combat Life Saver角色自我复活冷却时间（分钟）</Chinesesimp>
+                <Korean>Combat Life Saver 역할의 자가 부활 쿨타임(분)</Korean>
+                <French>Temps de récupération pour l'auto-réanimation du rôle Combat Life Saver (en minutes)</French>
+                <Turkish>Combat Life Saver rolü için kendini yeniden canlandırma bekleme süresi (dakika)</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_garbage_safe_build_box">
+                <Original>Should Garbage Cleaner also remove Build Box stuff that are more than 500 meters away from rebel markers?</Original>
+                <Russian>Следует ли Garbage Cleaner также удалять предметы Build Box, находящиеся дальше 500 метров от меток повстанцев?</Russian>
+                <Chinesesimp>“垃圾清理器”是否也应移除距离叛军标记超过500米的Build Box内容？</Chinesesimp>
+                <Korean>Garbage Cleaner가 반군 마커로부터 500미터 이상 떨어진 Build Box 항목도 제거해야 합니까?</Korean>
+                <French>Le Garbage Cleaner doit-il également supprimer les éléments de la Build Box situés à plus de 500 mètres des marqueurs rebelles ?</French>
+                <Turkish>Garbage Cleaner, isyancı işaretlerinden 500 metreden daha uzaktaki Build Box içeriğini de kaldırmalı mı?</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_enable_resource_rebuild">
+                <Original>Enable factory and resource rebuilding</Original>
+                <German>Fabrik- und Ressourcenwiederaufbau aktivieren</German>
+                <French>Activer la reconstruction des usines et des ressources</French>
+                <Spanish>Habilitar reconstrucción de fábricas y recursos</Spanish>
+                <Turkish>Fabrika ve kaynak yeniden inşasını etkinleştir</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_enable_resource_upgrade">
+                <Original>Enable factory and resource upgrading</Original>
+                <German>Fabrik- und Ressourcenaufrüstungen aktivieren</German>
+                <French>Activer la mise à niveau des usines et des ressources</French>
+                <Spanish>Habilitar la mejora de fábricas y recursos</Spanish>
+                <Turkish>Fabrika ve kaynak yükseltmelerini etkinleştir</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_resource_upgrade_cost">
+                <Original>Base cost for the first upgrade at each factory or resource</Original>
+                <German>Grundpreis für die erste Aufrüstung jeder Fabrik oder Ressource</German>
+                <French>Coût de base de la première amélioration de chaque usine ou ressource</French>
+                <Spanish>Coste base de la primera mejora de cada fábrica o recurso</Spanish>
+                <Turkish>Her fabrika veya kaynak için ilk yükseltmenin temel maliyeti</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_resource_upgrade_max_level">
+                <Original>Maximum factory and resource upgrade level</Original>
+                <German>Maximale Aufrüstungsstufe für Fabriken und Ressourcen</German>
+                <French>Niveau maximal d'amélioration des usines et des ressources</French>
+                <Spanish>Nivel máximo de mejora de fábricas y recursos</Spanish>
+                <Turkish>Fabrika ve kaynaklar için azami yükseltme seviyesi</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_convoy_start_delay">
+                <Original>Convoy departure delay additional minutes for easy and hard difficulty convoys</Original>
+                <German>Zusätzliche Minuten für die Abfahrtsverzögerung von Konvois bei schwierigen und einfachen Schwierigkeitsgraden</German>
+                <French>Délai de départ du convoi en minutes supplémentaires pour les types de convoi de difficulté facile et difficile</French>
+                <Spanish>Retraso en la salida del convoy en minutos adicionales para los tipos de convoy de dificultad fácil y difícil</Spanish>
+                <Turkish>Kolay ve zor zorluk tipi konvoylar için konvoy kalkış gecikmesi ek dakikaları</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_aa_post_spawn_distance">
+                <Original>Spawn distance for AA posts against enemy air units</Original>
+                <German>Spawn-Abstand für AA-Posten gegen feindliche Luftstreitkräfte</German>
+                <French>Distance de spawn pour les postes AA contre les unités aériennes ennemies</French>
+                <Spanish>Distancia de aparición para los puestos de AA contra unidades aéreas enemigas</Spanish>
+                <Turkish>AA noktalarının düşman hava birimlerine karşı doğma mesafesi</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_map_marker_verbose_name">
+                <Original>Should nearby town names be appended to map markers?</Original>
+                <German>Sollen die Namen nahegelegener Städte an die Kartenmarker angehängt werden?</German>
+                <French>Les noms des villes voisines doivent-ils être ajoutés aux marqueurs de la carte?</French>
+                <Spanish>¿Se deben agregar los nombres de las ciudades cercanas a los marcadores del mapa?</Spanish>
+                <Turkish>Yakınlardaki şehir adları harita işaretçilerine eklenmeli mi?</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_emplacement_short_name">
+                <Original>Should emplacement marker names be shortened?</Original>
+                <German>Sollen die Namen der Emplacementsmarker verkürzt werden?</German>
+                <French>Les noms des marqueurs d'emplacement doivent-ils être abrégés?</French>
+                <Spanish>¿Se deben acortar los nombres de los marcadores de emplazamiento?</Spanish>
+                <Turkish>Mevzi işaretçi adları kısaltılmalı mı?</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_enemy_unconscious_chance">
+                <Original>Chance for enemy units to become unconscious instead of dead</Original>
+                <German>Chance, dass feindliche Einheiten bewusstlos statt tot werden</German>
+                <French>Chance que les unités ennemies deviennent inconscientes au lieu de mourir</French>
+                <Spanish>Probabilidad de que las unidades enemigas se vuelvan inconscientes en lugar de muertas</Spanish>
+                <Turkish>Düşman birliklerinin ölmek yerine bayılma şansı</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_params_hr_gain_multiplier">
+                <Original>Global HR gain multiplier</Original>
+                <German>Globaler HR-Gewinnmultiplikator</German>
+                <French>Multiplicateur global de gain de HR</French>
+                <Spanish>Multiplicador global de ganancia de HR</Spanish>
+                <Turkish>Global IK kazanım çarpanı</Turkish>
+            </Key>
+        </Container>
+        <Container name="a3ue_pcf_roleTraits">
+            <Key ID="STR_a3ue_pcf_role_medic_with_traits">
+                <Original>You have selected a Medic role.&lt;br/&gt;&lt;br/&gt;Medics do not have any bonus or penalties, but have the ability to use certain medical items for full health restoration. &lt;br/&gt;&lt;br/&gt; You also have the UAV Hacker and Engineer traits.</Original>
+                <Russian>Вы выбрали роль медика.&lt;br/&gt;&lt;br/&gt;Медики не имеют никаких бонусов или штрафов, но могут использовать определенные медицинские предметы для полного восстановления здоровья. &lt;br/&gt;&lt;br/&gt;У вас также есть навыки Оператора БПЛА и Инженера.</Russian>
+                <Chinesesimp>您选择了一个医生角色。&lt;br/&gt;&lt;br/&gt;医生没有任何加成或惩罚，但可以使用某些医疗物品来完全恢复健康。&lt;br/&gt;&lt;br/&gt;你还拥有无人机黑客和工程兵特性。</Chinesesimp>
+                <Korean>당신은 의무병 역할을 선택했습니다.&lt;br/&gt;&lt;br/&gt;의무병은 보너스나 패널티가 없지만, 완전한 회복을 위해 특정 의료 아이템을 사용할 수 있는 능력이 있습니다.&lt;br/&gt;&lt;br/&gt; UAV 해커와 공병 특성을 보유하고 있습니다.</Korean>
+                <French>Vous avez choisi le rôle de Médecin.&lt;br/&gt;&lt;br/&gt;Les Médecins n'ont pas de bonus ou de pénalités, mais ont la possibilité d'utiliser certains objets médicaux pour restaurer complètement leur santé. &lt;br/&gt;&lt;br/&gt;Vous avez également les traits Hacker UAV et Ingénieur.</French>
+                <Turkish>Bir Sağlıkçı rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Sağlıkçılar bonus veya ceza almaz, ancak bazı tıbbi eşyaları tam can yenilemek için kullanabilir. &lt;br/&gt;&lt;br/&gt; Ayrıca İHA Hacker ve Mühendis özelliklerine sahipsin.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_medic">
+                <Original>You have selected a Medic role.&lt;br/&gt;&lt;br/&gt;Medics do not have any bonus or penalties, but have the ability to use certain medical items for full health restoration.</Original>
+                <Russian>Вы выбрали роль медика.&lt;br/&gt;&lt;br/&gt;Медики не имеют никаких бонусов или штрафов, но могут использовать определенные медицинские предметы для полного восстановления здоровья.</Russian>
+                <Chinesesimp>您选择了一个医生角色。&lt;br/&gt;&lt;br/&gt;医生没有任何加成或惩罚，但可以使用某些医疗物品来完全恢复健康。</Chinesesimp>
+                <Korean>당신은 의무병 역할을 선택했습니다.&lt;br/&gt;&lt;br/&gt;의무병은 보너스나 패널티가 없지만, 완전한 회복을 위해 특정 의료 아이템을 사용할 수 있는 능력이 있습니다.</Korean>
+                <French>Vous avez choisi le rôle de Médecin.&lt;br/&gt;&lt;br/&gt;Les Médecins n'ont pas de bonus ou de pénalités, mais ont la possibilité d'utiliser certains objets médicaux pour restaurer complètement leur santé.</French>
+                <Turkish>Bir Sağlıkçı rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Sağlıkçılar bonus veya ceza almaz, ancak bazı tıbbi eşyaları tam can yenilemek için kullanabilir.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_teamleader_with_traits">
+                <Original>You have selected a Team Leader role.&lt;br/&gt;&lt;br/&gt;Team Leaders are more lightweight units with increased camouflage capabilities who can hire AI units into their squad. &lt;br/&gt;&lt;br/&gt; You also have the UAV Hacker, Medic and Engineer traits.</Original>
+                <Russian>Вы выбрали роль лидера отряда.&lt;br/&gt;&lt;br/&gt;Лидеры отряда - это более легкие юниты с улучшенными возможностями маскировки, которые могут нанимать ИИ-юнитов в свой отряд. &lt;br/&gt;&lt;br/&gt;У вас также есть навыки Оператора БПЛА, Медика и Инженера.</Russian>
+                <Chinesesimp>你选择了一个小队长角色。&lt;br/&gt;&lt;br/&gt;队长是更轻量级的单位，具有更强的伪装能力，可以在他们的小队中雇佣 AI 单位。&lt;br/&gt;&lt;br/&gt;你还拥有无人机黑客、医疗兵和工程兵特性。</Chinesesimp>
+                <Korean>당신은 조장 역할을 선택했습니다.&lt;br/&gt;&lt;br/&gt;조장은 위장 능력이 향상된 경보병 유닛으로 인공지능 유닛을 분대에 고용할 수 있습니다.&lt;br/&gt;&lt;br/&gt;당신은 UAV 해커, 의무병, 공병 특성을 보유하고 있습니다.</Korean>
+                <French>Vous avez sélectionné un rôle de chef d'équipe.&lt;br/&gt;&lt;br/&gt;Les chefs d'équipe sont des unités plus légères avec des capacités de camouflage accrues qui peuvent engager des unités IA dans leur escouade. &lt;br/&gt;&lt;br/&gt;Vous avez aussi les traits Hacker UAV, Médecin et Ingénieur.</French>
+                <Turkish>Bir Takım Lideri rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Takım Liderleri daha hafif birliklerdir, gelişmiş kamuflaja sahiptir ve takımlarına yapay zekâ birlikleri katabilir. &lt;br/&gt;&lt;br/&gt; Ayrıca İHA Hacker, Sağlıkçı ve Mühendis özelliklerine sahipsin.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_teamleader">
+                <Original>You have selected a Team Leader role.&lt;br/&gt;&lt;br/&gt;Team Leaders are more lightweight units with increased camouflage capabilities who can hire AI units into their squad.</Original>
+                <Russian>Вы выбрали роль лидера отряда.&lt;br/&gt;&lt;br/&gt;Лидеры отряда - это более легкие юниты с улучшенными возможностями маскировки, которые могут нанимать ИИ-юнитов в свой отряд.</Russian>
+                <Chinesesimp>你选择了一个小队长角色。&lt;br/&gt;&lt;br/&gt;队长是更轻量级的单位，具有更强的伪装能力，可以在他们的小队中雇佣 AI 单位。</Chinesesimp>
+                <Korean>당신은 조장 역할을 선택했습니다.&lt;br/&gt;&lt;br/&gt;조장은 위장 능력이 향상된 경보병 유닛으로 인공지능 유닛을 분대에 고용할 수 있습니다.</Korean>
+                <French>Vous avez sélectionné un rôle de chef d'équipe.&lt;br/&gt;&lt;br/&gt;Les chefs d'équipe sont des unités plus légères avec des capacités de camouflage accrues qui peuvent engager des unités IA dans leur escouade.</French>
+                <Turkish>Bir Takım Lideri rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Takım Liderleri daha hafif birliklerdir, gelişmiş kamuflaja sahiptir ve takımlarına yapay zekâ birlikleri katabilir.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_rifleman_with_traits">
+                <Original>You have selected a Rifleman role. &lt;br/&gt;&lt;br/&gt; Riflemen have a 25% bonus on carry capacity but are easy to spot and make more noise when they move.&lt;br/&gt;&lt;br/&gt;You also have the UAV Hacker, Medic and Engineer traits.</Original>
+                <Russian>Вы выбрали роль стрелка. &lt;br/&gt;&lt;br/&gt; Стрелки имеют 25% бонус к грузоподъемности, но их легче заметить, а также они издают больше шума при движении.&lt;br/&gt;&lt;br/&gt;У вас также есть навыки Оператора БПЛА, Медика и Инженера.</Russian>
+                <Chinesesimp>你选择了步枪兵角色。&lt;br/&gt;&lt;br/&gt; 步枪兵的运载能力提升25%，但移动时容易被发现并发出更大的噪音。&lt;br/&gt;&lt;br/&gt;你还拥有无人机黑客、医疗兵和工程兵特性。</Chinesesimp>
+                <Korean>당신은 소총수 역할을 선택했습니다. &lt;br/&gt;&lt;br/&gt; 소총수는 운반량에 25%의 보너스가 있지만, 움직일 때 발견되기 더 쉽고 더 많은 소음을 냅니다.&lt;br/&gt;&lt;br/&gt;당신은 UAV 해커, 의무병, 공병 특성을 보유하고 있습니다.</Korean>
+                <French>Vous avez choisi un rôle de Fusilier. &lt;br/&gt;&lt;br/&gt; Les Fusiliers ont un bonus de 25% sur la capacité de transport mais sont faciles à repérer et font plus de bruit lorsqu'ils se déplacent.&lt;br/&gt;&lt;br/&gt;Vous avez aussi les traits Hacker UAV, Médecin et Ingénieur.</French>
+                <Turkish>Tüfekçi rolünü seçtiniz. &lt;br/&gt;&lt;br/&gt; Tüfekçiler %25 taşıma bonusu alır, ancak hareket ederken daha görünür ve gürültülüdür. &lt;br/&gt;&lt;br/&gt; Ayrıca İHA Hacker, Sağlıkçı ve Mühendis özelliklerine sahipsin.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_rifleman">
+                <Original>You have selected a Rifleman role. &lt;br/&gt;&lt;br/&gt; Riflemen have a 25% bonus on carry capacity but are easy to spot and make more noise when they move.</Original>
+                <Russian>Вы выбрали роль стрелка. &lt;br/&gt;&lt;br/&gt; Стрелки имеют 25% бонус к грузоподъемности, но их легче заметить, а также они издают больше шума при движении.</Russian>
+                <Chinesesimp>你选择了步枪兵角色。&lt;br/&gt;&lt;br/&gt; 步枪兵的运载能力提升25%，但移动时容易被发现并发出更大的噪音。</Chinesesimp>
+                <Korean>당신은 소총수 역할을 선택했습니다. &lt;br/&gt;&lt;br/&gt; 소총수는 운반량에 25%의 보너스가 있지만, 움직일 때 발견되기 더 쉽고 더 많은 소음을 냅니다.</Korean>
+                <French>Vous avez choisi un rôle de Fusilier. &lt;br/&gt;&lt;br/&gt; Les Fusiliers ont un bonus de 25% sur la capacité de transport mais sont faciles à repérer et font plus de bruit lorsqu'ils se déplacent.</French>
+                <Turkish>Tüfekçi rolünü seçtiniz. &lt;br/&gt;&lt;br/&gt; Tüfekçiler %25 taşıma bonusu alır, ancak hareket ederken daha görünür ve gürültülüdür.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_grenadier_with_traits">
+                <Original>You have selected a Grenadier role.&lt;br/&gt;&lt;br/&gt;Grenadiers have a slight bonus on carry capacity, but are easy to spot. &lt;br/&gt;&lt;br/&gt; You also have the UAV Hacker, Medic and Engineer traits.</Original>
+                <Russian>Вы выбрали роль Стрелка ГП.&lt;br/&gt;&lt;br/&gt;Стрелок ГП имеет небольшой бонус к переносимому весу, но является более заметным. &lt;br/&gt;&lt;br/&gt;У вас также есть навыки Оператора БПЛА, Медика и Инженера.</Russian>
+                <Chinesesimp>您选择了掷弹兵角色。&lt;br/&gt;&lt;br/&gt;掷弹兵在携带能力上有轻微的加成，但很容易被发现。&lt;br/&gt;&lt;br/&gt;你还拥有无人机黑客、医疗兵和工程兵特性。</Chinesesimp>
+                <Korean>당신은 유탄수 역할을 선택했습니다.&lt;br/&gt;&lt;br/&gt;유탄수는 운반 용량에 약간의 보너스가 주어지지만 발견되기 쉽습니다.&lt;br/&gt;&lt;br/&gt;당신은 UAV 해커, 의무병, 공병 특성을 보유하고 있습니다.</Korean>
+                <French>Vous avez choisi le rôle de Grenadier. &lt;br/&gt;&lt;br/&gt; Les Grenadiers ont un léger bonus de capacité de transport, mais sont faciles à repérer. &lt;br/&gt;&lt;br/&gt; Vous avez également les traits Hacker UAV, Médecin et Ingénieur.</French>
+                <Turkish>Bir Bombacı rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Bombacılar hafif taşıma bonusuna sahiptir, ancak kolay fark edilir. &lt;br/&gt;&lt;br/&gt; Ayrıca İHA Hacker, Sağlıkçı ve Mühendis özelliklerine sahipsin.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_grenadier">
+                <Original>You have selected a Grenadier role.&lt;br/&gt;&lt;br/&gt;Grenadiers have a slight bonus on carry capacity, but are easy to spot.</Original>
+                <Russian>Вы выбрали роль Стрелка ГП.&lt;br/&gt;&lt;br/&gt;Стрелок ГП имеет небольшой бонус к переносимому весу, но является более заметным.</Russian>
+                <Chinesesimp>您选择了掷弹兵角色。&lt;br/&gt;&lt;br/&gt;掷弹兵在携带能力上有轻微的加成，但很容易被发现。</Chinesesimp>
+                <Korean>당신은 유탄수 역할을 선택했습니다.&lt;br/&gt;&lt;br/&gt;유탄수는 운반 용량에 약간의 보너스가 주어지지만 발견되기 쉽습니다.</Korean>
+                <French>Vous avez choisi le rôle de Grenadier. &lt;br/&gt;&lt;br/&gt; Les Grenadiers ont un léger bonus de capacité de transport, mais sont faciles à repérer.</French>
+                <Turkish>Bir Bombacı rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Bombacılar hafif taşıma bonusuna sahiptir, ancak kolay fark edilir.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_autorifleman_with_traits">
+                <Original>You have selected an Autorifleman role.&lt;br/&gt;&lt;br/&gt;Autoriflemen have a slight bonus on carry capacity, but make more noise when they move. &lt;br/&gt;&lt;br/&gt; You also have the UAV Hacker, Medic and Engineer traits.</Original>
+                <Russian>Вы выбрали роль Пулеметчика.&lt;br/&gt;&lt;br/&gt;Пулеметчик имеет небольшой бонус к переносимому весу, но сильнее шумит при движении. &lt;br/&gt;&lt;br/&gt;У вас также есть навыки Оператора БПЛА, Медика и Инженера.</Russian>
+                <Chinesesimp>您选择了自动步枪兵角色。&lt;br/&gt;&lt;br/&gt;自动步枪兵在携带能力上有轻微的加成，但是移动时会发出更大的噪音。&lt;br/&gt;&lt;br/&gt;你还拥有无人机黑客、医疗兵和工程兵特性。</Chinesesimp>
+                <Korean>당신은 자동소총수 역할을 선택했습니다,&lt;br/&gt;&lt;br/&gt;자동소총수는 운반 용량에 약간의 보너스가 주어지지만 이동할 때 소음이 더 큽니다.&lt;br/&gt;&lt;br/&gt;당신은 UAV 해커, 의무병, 공병 특성을 보유하고 있습니다.</Korean>
+                <French>Vous avez choisi le rôle de Fusilier-mitrailleur. &lt;br/&gt;&lt;br/&gt; Les Fusiliers-mitrailleurs ont un léger bonus de capacité de transport, mais font plus de bruit en se déplaçant.  &lt;br/&gt;&lt;br/&gt; Vous avez également les traits Hacker UAV, Médecin et Ingénieur.</French>
+                <Turkish>Bir Otomatik Tüfekçi rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Otomatik Tüfekçiler hafif taşıma bonusuna sahiptir, ancak hareket ederken daha fazla ses çıkarır. &lt;br/&gt;&lt;br/&gt; Ayrıca İHA Hacker, Sağlıkçı ve Mühendis özelliklerine sahipsin.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_autorifleman">
+                <Original>You have selected an Autorifleman role.&lt;br/&gt;&lt;br/&gt;Autoriflemen have a slight bonus on carry capacity, but make more noise when they move.</Original>
+                <Russian>Вы выбрали роль Пулеметчика.&lt;br/&gt;&lt;br/&gt;Пулеметчик имеет небольшой бонус к переносимому весу, но сильнее шумит при движении.</Russian>
+                <Chinesesimp>您选择了自动步枪兵角色。&lt;br/&gt;&lt;br/&gt;自动步枪兵在携带能力上有轻微的加成，但是移动时会发出更大的噪音。</Chinesesimp>
+                <Korean>당신은 자동소총수 역할을 선택했습니다,&lt;br/&gt;&lt;br/&gt;자동소총수는 운반 용량에 약간의 보너스가 주어지지만 이동할 때 소음이 더 큽니다.</Korean>
+                <French>Vous avez choisi le rôle de Fusilier-mitrailleur. &lt;br/&gt;&lt;br/&gt; Les Fusiliers-mitrailleurs ont un léger bonus de capacité de transport, mais font plus de bruit en se déplaçant.</French>
+                <Turkish>Bir Otomatik Tüfekçi rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Otomatik Tüfekçiler hafif taşıma bonusuna sahiptir, ancak hareket ederken daha fazla ses çıkarır.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_engineer_with_traits">
+                <Original>You have selected an Engineer role.&lt;br/&gt;&lt;br/&gt;Engineers do not have any stat bonuses or penalties, but have the ability to use repair kits for vehicle repairs and can hack drones. &lt;br/&gt;&lt;br/&gt; You also have the UAV Hacker and Medic traits.</Original>
+                <Russian>Вы выбрали роль инженера.&lt;br/&gt;&lt;br/&gt;Инженеры не имеют бонусов и штрафов, но имеют возможность использовать ремкомплекты для более основательного ремонта техники, а также взламывать дроны БПЛА. &lt;br/&gt;&lt;br/&gt;  У вас также есть навыки Оператора БПЛА и Медика.</Russian>
+                <Chinesesimp>您选择了工程师角色。&lt;br/&gt;&lt;br/&gt;工程师没有任何奖励或惩罚，但可以使用维修工具包进行车辆维修，还可以破解无人机。 你还拥有无人机黑客和医疗兵特性。&lt;br/&gt;&lt;br/&gt; 你还有无人机黑客和医疗兵特长。</Chinesesimp>
+                <Korean>당신은 공병 역할을 선택했습니다.&lt;br/&gt;&lt;br/&gt;공병은 보너스나 패널티가 없지만 차량 수리를 위해 도구모음을 사용할 수 있으며 무인기를 해킹할 수 있습니다. 당신은 UAV 해커와 의무병 특성을 보유하고 있습니다. &lt;br/&gt;&lt;br/&gt; 당신은 UAV 해커와 의무병 특성도 가지고 있습니다.</Korean>
+                <French>Vous avez choisi un rôle d'ingénieur.&lt;br/&gt;&lt;br/&gt;Les ingénieurs n'ont pas de bonus ou de pénalités, mais ils ont la possibilité d'utiliser des kits de réparation pour réparer les véhicules, et ils peuvent également pirater les drones. &lt;br/&gt;&lt;br/&gt; Vous avez aussi les traits Hacker UAV et Médecin. </French>
+                <Turkish>Bir Mühendis rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Mühendisler bonus veya ceza almaz, ancak onarım kitleri ile araç tamiri yapabilir ve dronları hackleyebilir. &lt;br/&gt;&lt;br/&gt; Ayrıca İHA Hacker ve Sağlıkçı özelliklerine sahipsin.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_role_engineer">
+                <Original>You have selected an Engineer role.&lt;br/&gt;&lt;br/&gt;Engineers do not have any stat bonuses or penalties, but have the ability to use repair kits for vehicle repairs and can hack drones.</Original>
+                <Russian>Вы выбрали роль инженера.&lt;br/&gt;&lt;br/&gt;Инженеры не имеют бонусов и штрафов, но имеют возможность использовать ремкомплекты для более основательного ремонта техники, а также взламывать дроны БПЛА.</Russian>
+                <Chinesesimp>您选择了工程师角色。&lt;br/&gt;&lt;br/&gt;工程师没有任何奖励或惩罚，但可以使用维修工具包进行车辆维修，还可以破解无人机。 你还拥有无人机黑客和医疗兵特性。</Chinesesimp>
+                <Korean>당신은 공병 역할을 선택했습니다.&lt;br/&gt;&lt;br/&gt;공병은 보너스나 패널티가 없지만 차량 수리를 위해 도구모음을 사용할 수 있으며 무인기를 해킹할 수 있습니다. 당신은 UAV 해커와 의무병 특성을 보유하고 있습니다.</Korean>
+                <French>Vous avez choisi un rôle d'ingénieur.&lt;br/&gt;&lt;br/&gt;Les ingénieurs n'ont pas de bonus ou de pénalités, mais ils ont la possibilité d'utiliser des kits de réparation pour réparer les véhicules, et ils peuvent également pirater les drones.</French>
+                <Turkish>Bir Mühendis rolü seçtiniz. &lt;br/&gt;&lt;br/&gt; Mühendisler bonus veya ceza almaz, ancak onarım kitleri ile araç tamiri yapabilir ve dronları hackleyebilir.</Turkish>
+            </Key>
+
+        </Container>
+        <Container name="a3ue_pcf_battle_menu">
+            <Key ID="STR_a3ue_pcf_Dialogs_fast_travel_limited_to_between_military_destinations">
+                <Original>Fast travel is limited between HQ, Airbases, Military Bases, Outposts and Watchposts. Also, you must depart from one!</Original>
+                <Russian>Быстрое перемещение ограничено между штабом, авиабазами, военными базами, аванпостами и сторожевыми постами. Также вы должны отправляться из одного из них!</Russian>
+                <Chinesesimp>快速旅行仅限于总部、空军基地、军事基地、前哨和警戒哨之间。此外，你必须从其中一个出发！</Chinesesimp>
+                <Korean>빠른 이동은 본부, 공군기지, 군사기지, 전초기지 및 감시초소 사이에서만 가능합니다. 또한 반드시 그중 하나에서 출발해야 합니다!</Korean>
+                <French>Le voyage rapide est limité entre le QG, les bases aériennes, les bases militaires, les avant-postes et les postes d’observation. Vous devez également partir de l’un d’eux !</French>
+                <Turkish>Hızlı seyahat yalnızca karargâh, hava üsleri, askeri üsler, ileri karakollar ve gözetleme noktaları arasında mümkündür. Ayrıca bunlardan birinden başlamalısınız!</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_Dialogs_fast_travel_not_a_valid_depart_zone">
+                <Original>You are not near a valid Fast Travel departure zone! &lt;br/&gt;&lt;br/&gt; Nearest valid zone: %1 (%2 m)"</Original>
+                <Russian>Вы не рядом с допустимой зоной отправления для быстрого перемещения!</Russian>
+                <Chinesesimp>你不在有效的快速旅行出发区域附近！</Chinesesimp>
+                <Korean>유효한 빠른 이동 출발 지점 근처에 있지 않습니다!</Korean>
+                <French>Vous n’êtes pas près d’une zone de départ valide pour le voyage rapide !</French>
+                <Turkish>Geçerli bir hızlı seyahat çıkış noktasına yakın değilsiniz!</Turkish>
+            </Key>
+        </Container>
+        <Container name="a3ue_pcf_localizar">
+            <Key ID="STR_a3ue_pcf_localizar_Synd_HQ">
+                <Original>Rebel HQ</Original>
+                <Russian>Штаб повстанцев</Russian>
+                <Chinesesimp>反叛者总部</Chinesesimp>
+                <Korean>반군 본부</Korean>
+                <French>QG des rebelles</French>
+                <Turkish>İsyancı Karargâhı</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_airbase">
+                <Original>%1 Airbase</Original>
+                <Russian>Авиабаза %1</Russian>
+                <Chinesesimp>%1 空军基地</Chinesesimp>
+                <Korean>%1 공군 기지</Korean>
+                <French>Base aérienne %1</French>
+                <Turkish>%1 Hava Üssü</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_milbase">
+                <Original>%1 Military Base</Original>
+                <Russian>%1 Военная база</Russian>
+                <Chinesesimp>%1 军事基地</Chinesesimp>
+                <Korean>%1 군사 기지</Korean>
+                <French>%1 Base militaire</French>
+                <Turkish>%1 Askeri Üs</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_resource">
+                <Original>%1 Resource</Original>
+                <Russian>%1 Ресурс</Russian>
+                <Chinesesimp>%1 资源点</Chinesesimp>
+                <Korean>%1 자원채취소</Korean>
+                <French>%1 Ressource</French>
+                <Turkish>%1 Kaynak</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_factory">
+                <Original>%1 Factory</Original>
+                <Russian>%1 Фабрика</Russian>
+                <Chinesesimp>%1 工厂</Chinesesimp>
+                <Korean>%1 공장</Korean>
+                <French>%1 Usine</French>
+                <Turkish>%1 Fabrika</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_outpost">
+                <Original>%1 Outpost</Original>
+                <Russian>%1 Аванпост</Russian>
+                <Chinesesimp>%1 哨站</Chinesesimp>
+                <Korean>%1 전초 기지</Korean>
+                <French>%1 Avant-poste</French>
+                <Turkish>%1 Karakol</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_seaport">
+                <Original>%1 Seaport</Original>
+                <Russian>%1 Морской порт</Russian>
+                <Chinesesimp>%1 海港</Chinesesimp>
+                <Korean>%1 항구</Korean>
+                <French>%1 Port maritime</French>
+                <Turkish>%1 Liman</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_riverport">
+                <Original>%1 River Port</Original>
+                <Russian>%1 Речной порт</Russian>
+                <Chinesesimp>%1 河港</Chinesesimp>
+                <Korean>%1 강항</Korean>
+                <French>%1 Port fluvial</French>
+                <Turkish>%1 Nehir Limanı</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_roadblock">
+                <Original>%1 Roadblock</Original>
+                <Russian>%1 Блокпост</Russian>
+                <Chinesesimp>%1 路障</Chinesesimp>
+                <Korean>%1 검문소</Korean>
+                <French>%1 Barrage routier</French>
+                <Turkish>%1 Çevirme Noktası</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_outskirts">
+                <Original>%1 Outskirts</Original>
+                <Russian>%1 Окрестности</Russian>
+                <Chinesesimp>%1 郊区</Chinesesimp>
+                <Korean>%1 외곽</Korean>
+                <French>%1 Périphérie</French>
+                <Turkish>%1 Kenar Mahallesi</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_localizar_supportcorridor">
+                <Original>their support corridor</Original>
+                <Russian>рядом с их коридором поддержки</Russian>
+                <Chinesesimp>他们的支援通道</Chinesesimp>
+                <Korean>그들의 지원 경로</Korean>
+                <French>leur couloir de soutien</French>
+                <Turkish>onların destek koridoru</Turkish>
+            </Key>
+        </Container>
+        <Container name="a3ue_pcf_commander_menu">
+
+        </Container>
+        <Container name="a3ue_pcf_markerContextMenu">
+            <Key ID="STR_a3ue_pcf_mrkMenu_upgrade_assets_success">
+                <Original>%1 upgraded.</Original>
+                <Russian>%1 восстановлен.</Russian>
+                <Chinesesimp>重建 %1。</Chinesesimp>
+                <Korean>%1이(가) 재건축되었습니다.</Korean>
+                <French>%1 reconstruit.</French>
+                <Turkish>%1 yükseltildi.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_upgrade_assets_not_enough_money">
+                <Original>Not enough money to upgrade assets.</Original>
+                <Russian>Недостаточно денег для улучшения активов.</Russian>
+                <Chinesesimp>没有足够的钱来升级资产。</Chinesesimp>
+                <Korean>자산을 업그레이드할 돈이 부족합니다.</Korean>
+                <French>Pas assez d'argent pour améliorer les actifs.</French>
+                <Turkish>Varlıkları yükseltmek için yeterli para yok.</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_upgradeAssetsTooltip">
+                <Original>Upgrade Assets</Original>
+                <Russian>Улучшить активы</Russian>
+                <Chinesesimp>升级资产</Chinesesimp>
+                <Korean>자산 업그레이드</Korean>
+                <French>Améliorer les actifs</French>
+                <Turkish>Varlıkları Yükselt</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_assetUpgradeTitle">
+                <Original>Asset Upgrade</Original>
+                <Russian>Улучшение актива</Russian>
+                <Chinesesimp>资产升级</Chinesesimp>
+                <Korean>자산 업그레이드</Korean>
+                <French>Amélioration d'actif</French>
+                <Turkish>Varlık Yükseltme</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_level">
+                <Original>Level</Original>
+                <Russian>Уровень</Russian>
+                <Chinesesimp>等级</Chinesesimp>
+                <Korean>레벨</Korean>
+                <French>Niveau</French>
+                <Turkish>Seviye</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_maxedOut">
+                <Original>Maxed Out</Original>
+                <Russian>Макс. уровень</Russian>
+                <Chinesesimp>已达上限</Chinesesimp>
+                <Korean>최고 레벨</Korean>
+                <French>Niveau Max</French>
+                <Turkish>Maksimum Seviye</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_cost">
+                <Original>Cost</Original>
+                <Russian>Стоимость</Russian>
+                <Chinesesimp>成本</Chinesesimp>
+                <Korean>비용</Korean>
+                <French>Coût</French>
+                <Turkish>Maliyet</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_totalUpgrades">
+                <Original>Total Upgrades</Original>
+                <Russian>Всего улучшений</Russian>
+                <Chinesesimp>总升级数</Chinesesimp>
+                <Korean>총 업그레이드</Korean>
+                <French>Améliorations totales</French>
+                <Turkish>Toplam Yükseltmeler</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_resShort">
+                <Original>Resources</Original>
+                <Russian>Ресурсы</Russian>
+                <Chinesesimp>资源</Chinesesimp>
+                <Korean>자원</Korean>
+                <French>Ressources</French>
+                <Turkish>Kaynaklar</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_facShort">
+                <Original>Factories</Original>
+                <Russian>Заводы</Russian>
+                <Chinesesimp>工厂</Chinesesimp>
+                <Korean>공장</Korean>
+                <French>Usine</French>
+                <Turkish>Fabrikalar</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_incomeMultiplier">
+                <Original>Income Multiplier</Original>
+                <Russian>Множитель дохода</Russian>
+                <Chinesesimp>收入倍率</Chinesesimp>
+                <Korean>수입 배율</Korean>
+                <French>Multiplicateur de revenu</French>
+                <Turkish>Gelir Çarpanı</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_fromUpgrades">
+                <Original>from upgrades</Original>
+                <Russian>от улучшений</Russian>
+                <Chinesesimp>来自升级</Chinesesimp>
+                <Korean>업그레이드로 인한</Korean>
+                <French>par améliorations</French>
+                <Turkish>yükseltmelerden</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_upgradeBonusIncome">
+                <Original>Upgrade Bonus Income</Original>
+                <Russian>Бонусный доход</Russian>
+                <Chinesesimp>升级加成收入</Chinesesimp>
+                <Korean>업그레이드 보너스 수입</Korean>
+                <French>Revenu bonus d'amélioration</French>
+                <Turkish>Yükseltme Bonus Geliri</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_perTick">
+                <Original>tick</Original>
+                <Russian>такт</Russian>
+                <Chinesesimp>周期</Chinesesimp>
+                <Korean>틱</Korean>
+                <French>tick</French>
+                <Turkish>tur</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_btnUpgrade">
+                <Original>UPGRADE</Original>
+                <Russian>УЛУЧШИТЬ</Russian>
+                <Chinesesimp>升级</Chinesesimp>
+                <Korean>업그레이드</Korean>
+                <French>AMÉLIORER</French>
+                <Turkish>YÜKSELT</Turkish>
+            </Key>
+            <Key ID="STR_a3ue_pcf_mrkMenu_btnMaxed">
+                <Original>MAXED</Original>
+                <Russian>МАКСИМУМ</Russian>
+                <Chinesesimp>已满级</Chinesesimp>
+                <Korean>최고레벨</Korean>
+                <French>MAXIMUM</French>
+                <Turkish>MAKSİMUM</Turkish>
+            </Key>
+        </Container>
+    </Package>
 </Project>

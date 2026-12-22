@@ -639,7 +639,7 @@ if (saveZeusBuildings) then {
 	{
 		_x addEventHandler ["CuratorObjectPlaced", {
 			params ["_curator", "_entity"];
-			if !(_entity isKindOf "Building") exitWith {};
+			if !(_entity isKindOf "ThingX" || _entity isKindOf "Thing" || _entity isKindOf "Building" || _entity isKindOf "Static") exitWith {};
 			if (_entity isKindOf "Land_Scaffolding_New_F") then {
 				_scaffold = _entity;
 				[_scaffold, [
@@ -661,12 +661,12 @@ if (saveZeusBuildings) then {
 		}];
 		_x addEventHandler ["CuratorObjectEdited", {
 			params ["_curator", "_entity"];
-			if !(_entity isKindOf "Building") exitWith {};
+			if !(_entity isKindOf "ThingX" || _entity isKindOf "Thing" || _entity isKindOf "Building" || _entity isKindOf "Static") exitWith {};
 			[_entity] remoteExecCall ["SCRT_fnc_build_updateConstruction", 2];
 		}];
 		_x addEventHandler ["CuratorObjectDeleted", {
 			params ["_curator", "_entity"];
-			if !(_entity isKindOf "Building") exitWith {};
+			if !(_entity isKindOf "ThingX" || _entity isKindOf "Thing" || _entity isKindOf "Building" || _entity isKindOf "Static") exitWith {};
 			[_entity] remoteExecCall ["SCRT_fnc_build_removeConstruction", 2];
 		}];
 	} forEach (allCurators);

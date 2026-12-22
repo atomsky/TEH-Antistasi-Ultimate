@@ -91,8 +91,18 @@ private _processMarker = {
             case teamPlayer:   { _hostileSides = [_occupants, _invaders]; };    // Player markers consider both NPC factions hostile
         };
 
-        _anchored = ( _hostileSides#0 inAreaArray [_marker, distanceSPWN,distanceSPWN] isNotEqualTo [] )
-                 || ( _hostileSides#1 inAreaArray [_marker, distanceSPWN,distanceSPWN] isNotEqualTo [] )
+        private _range = distanceSPWN;
+        private _aaAircraftNearby = false;
+        if (_marker in aapostsFIA) then {
+            private _aircraftRange = distanceSPWN * PCF_AAPostSpawnDistance;
+            _aaAircraftNearby = (allUnits inAreaArray [_marker, _aircraftRange, _aircraftRange]) findIf {
+                vehicle _x isKindOf "Air" && {side group _x in [Occupants, Invaders]}
+            } != -1;
+            if (_aaAircraftNearby) then { _range = _aircraftRange };
+        };
+        _anchored = ( _hostileSides#0 inAreaArray [_marker, _range,_range] isNotEqualTo [] )
+                 || ( _hostileSides#1 inAreaArray [_marker, _range,_range] isNotEqualTo [] )
+                 || _aaAircraftNearby
                  || ( _marker in forcedSpawn );
     };
 

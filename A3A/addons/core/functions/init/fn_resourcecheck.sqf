@@ -56,6 +56,15 @@ while {true} do {
 
 	private _suppBoost = 0.5 * (1+ ({sidesX getVariable [_x,sideUnknown] == teamPlayer} count seaports));
 	private _resBoost = 1 + (0.25*({(sidesX getVariable [_x,sideUnknown] == teamPlayer) and !(_x in destroyedSites)} count factories));
+	// PCF Factory upgrade income boost check start
+	if (PCF_EnableResourceUpgrade) then {
+		private _currentRebelFactoryUpgrades = missionNamespace getVariable ["A3UE_TotalRebelFactoryUpgrades", 0];
+		_resBoost = 1 + (0.25*({(sidesX getVariable [_x,sideUnknown] == teamPlayer) and !(_x in destroyedSites)} count factories));
+		_resBoost = _resBoost + (0.25 * _currentRebelFactoryUpgrades);
+	} else { // Antistasi default
+		_resBoost = 1 + (0.25*({(sidesX getVariable [_x,sideUnknown] == teamPlayer) and !(_x in destroyedSites)} count factories));
+	};
+	// PCF Factory upgrade income boost check end
 
 	private _resAdd = 25;
 	private _hrAdd = 0;
@@ -139,12 +148,27 @@ while {true} do {
 		};
 	} forEach citiesX;
 
-	{
-		if (sidesX getVariable [_x,sideUnknown] == teamPlayer and {!(_x in destroyedSites)}) then
+	// PCF Resource upgrade income check start
+	if (PCF_EnableResourceUpgrade) then {
+		private _currentRebelResourceUpgrades = missionNamespace getVariable ["A3UE_TotalRebelResourceUpgrades", 0];
+
 		{
-			_resAdd = _resAdd + (300 * _resBoost);
-		};
-	} forEach resourcesX;
+			if (sidesX getVariable [_x,sideUnknown] == teamPlayer and {!(_x in destroyedSites)}) then
+			{
+				_resAdd = _resAdd + 300;
+			};
+		} forEach resourcesX;
+		_resAdd = (_resAdd + (300 * _currentRebelResourceUpgrades)) * _resBoost;
+
+	} else { // Antistasi default
+		{
+			if (sidesX getVariable [_x,sideUnknown] == teamPlayer and {!(_x in destroyedSites)}) then
+			{
+				_resAdd = _resAdd + (300 * _resBoost);
+			};
+		} forEach resourcesX;
+	};
+	// PCF Resource upgrade income check end
 
 	private _hrCount = server getVariable ["hr", 0];
 	private _hrReserveSalaries = 0;

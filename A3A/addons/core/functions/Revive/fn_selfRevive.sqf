@@ -30,8 +30,29 @@ player setVariable ["incapacitated", false, true];
 player setDamage 0.5;
 player removeItem selectRandom _hasFAKs;
 
+// PCF Clean up any existing postprocess effect first
+if (!isNil "A3A_selfRevivePPHandle") then {
+    A3A_selfRevivePPHandle ppEffectEnable false;
+    ppEffectDestroy A3A_selfRevivePPHandle;
+    A3A_selfRevivePPHandle = nil;
+};
+
+// PCF Terminate any existing timer
+if (!isNil "A3A_selfRevivePPTimer") then {
+    terminate A3A_selfRevivePPTimer;
+    A3A_selfRevivePPTimer = nil;
+};
+
+// PCF Medic Role shorter revive cooldown start
+private _type = typeOf player;
 private _timeout = missionNamespace getVariable ["A3A_selfReviveTimeout", 300];
-player setVariable ["A3A_selfReviveTimeout", _timeout + time];
+
+if (_type isEqualTo "I_G_medic_F") then {
+    player setVariable ["A3A_selfReviveTimeout", (_timeout - PCF_MoreRoleSpecializations) + time];
+} else {
+    player setVariable ["A3A_selfReviveTimeout", _timeout + time];
+};
+// PCF Medic Role shorter revive cooldown end
 
 [_hintTitle, localize "STR_A3A_selfRevive_success"] call A3A_fnc_customHint;
 
@@ -50,7 +71,9 @@ _handle ppEffectAdjust [1, 1, 0,
 _handle ppEffectCommit 5;
 A3A_selfRevivePPHandle = _handle;
 
-_timeout spawn {
+// PCF Store the timer handle so we can terminate it if needed
+A3A_selfRevivePPTimer = _timeout spawn {
     sleep _this;
     [false] call A3A_fnc_selfReviveReset;
+    A3A_selfRevivePPTimer = nil;
 };

@@ -170,6 +170,7 @@ class CfgFunctions
             class logPerformance {};
             class manageFlagAccess {};
             class markerChange {};
+            class upgradeSite {};
             class moveHQ {};
             class mrkUpdate {};
             class mrkWIN {};

@@ -35,4 +35,16 @@ class CfgWeapons
 		maxRangeProbab = 0.05;
 	};
 
+    class Default;
+    class Put : Default
+    {
+        class PutMuzzle;
+        class bigied_muzzle : PutMuzzle
+        {
+            magazines[] = {
+                "IEDUrbanBig_Remote_Mag",
+                "IEDLandBig_Remote_Mag"
+            };
+        };
+    };
 };

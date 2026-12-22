@@ -2,6 +2,7 @@
 .github/
 .hemttout/
 .idea/
+.codex/
 *.biprivatekey
 *.log
 *.pbo

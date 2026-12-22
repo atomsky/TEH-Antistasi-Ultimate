@@ -4,7 +4,7 @@ params [
 
 // private _titleStr = localize "STR_A3A_fn_dialogs_ftradio_title";
 private _titleStr = localize "STR_TEH_TRAVEL_RADIO_TITLE";
-if (limitedFT == 3) exitWith {[_titleStr, "Fast travel is disabled for this server."] call A3A_fnc_customHint}; // [_titleStr, localize "STR_A3A_fn_dialogs_ftradio_no_param"]
+if (limitedFT == 4) exitWith {[_titleStr, "Fast travel is disabled for this server."] call A3A_fnc_customHint}; // [_titleStr, localize "STR_A3A_fn_dialogs_ftradio_no_param"]
 // This needs a proper stringtable ^
 
 if (TEH_WarTierZero && !(player getVariable ["TEH_Rebel",false])) exitWith {
@@ -65,7 +65,7 @@ if (count hcSelected player == 1) then {
 	_groupX = group player;
 };
 private _checkForPlayer = false;
-if (!_esHC and {(limitedFT == 1 or limitedFT == 2)}) then {_checkForPlayer = true};
+if (!_esHC && {limitedFT in [1, 2, 3]}) then {_checkForPlayer = true};
 private _boss = leader _groupX;
 
 if (_boss != player and {!_esHC}) then {_groupX = player};
@@ -95,6 +95,42 @@ if (_units findIf {
 	[localize "STR_A3A_Dialogs_fast_travel_header", localize "STR_A3A_Dialogs_fast_travel_no_multiple"] call SCRT_fnc_misc_deniedHint;
 };
 */
+
+private _rebelMarkers = if (!isNil "traderMarker") then {["Synd_HQ", traderMarker]} else {["Synd_HQ"]};
+private _rebelLocations = [];
+private _withinBoundaries = true;
+private _nearestPosition = "";
+private _distanceToNearest = 0;
+private _fastTravelDepartureRadius = PCF_LimitedFTDepartureDistance;
+
+// Check departure before opening the map, including PCF's stronghold and watchpost mode.
+if (limitedFT in [2, 3]) then {
+	_rebelLocations = if (limitedFT == 2) then {
+		(_rebelMarkers + airportsX + milbases) select {sidesX getVariable _x == teamPlayer}
+	} else {
+		(["Synd_HQ"] - citiesX + airportsX + milbases + watchpostsFIA + outposts) select {sidesX getVariable _x == teamPlayer}
+	};
+	if (_rebelLocations isEqualTo []) then {
+		_withinBoundaries = false;
+	} else {
+		_nearestPosition = [_rebelLocations, player] call BIS_fnc_nearestPosition;
+		_distanceToNearest = player distance getMarkerPos _nearestPosition;
+		_withinBoundaries = _distanceToNearest < _fastTravelDepartureRadius;
+	};
+};
+
+if (_checkForPlayer && {limitedFT in [2, 3]} && {!_withinBoundaries}) exitWith {
+	private _message = if (_rebelLocations isEqualTo []) then {
+		if (limitedFT == 3) then {
+			localize "STR_a3ue_pcf_Dialogs_fast_travel_limited_to_between_military_destinations"
+		} else {
+			localize "STR_A3A_Dialogs_fast_travel_limited_to_between_destinations"
+		}
+	} else {
+		format [localize "STR_a3ue_pcf_Dialogs_fast_travel_not_a_valid_depart_zone", [_nearestPosition] call A3A_fnc_localizar, round (_distanceToNearest - _fastTravelDepartureRadius)]
+	};
+	[localize "STR_A3A_Dialogs_fast_travel_header", _message] call SCRT_fnc_misc_deniedHint;
+};
 
 positionTel = [];
 
@@ -166,23 +202,20 @@ if (_traderExists && {_base == traderMarker && {isTraderQuestAssigned || !isTrad
 	[localize "STR_A3A_Dialogs_fast_travel_header", localize "STR_A3A_Dialogs_fast_travel_trader_locked"] call SCRT_fnc_misc_deniedHint;
 };
 
-private _rebelMarkers = if (!isNil "traderMarker") then {["Synd_HQ", traderMarker]} else {["Synd_HQ"]};
 private _isValidTargetLocation = (_base in (_rebelMarkers + airportsX + milbases));
+if (limitedFT == 3) then {
+    _isValidTargetLocation = _base in _rebelLocations;
+};
 
 if (_checkForPlayer && limitedFT == 1 && !_isValidTargetLocation) exitWith {
 	[localize "STR_A3A_Dialogs_fast_travel_header", localize "STR_A3A_Dialogs_fast_travel_limited"] call SCRT_fnc_misc_deniedHint;
 };
 
-private _withinBoundaries = true;
-if (limitedFT == 2) then {
-	private _rebelLocations = (_rebelMarkers + airportsX + milbases) select { sidesX getVariable _x == teamPlayer };
-	private _nearestPosition = [_rebelLocations, player] call BIS_Fnc_nearestPosition;
-	private _distanceToNearest = player distance getMarkerPos _nearestPosition;
-	_withinBoundaries = _distanceToNearest < 500;	
-};
-
 if (_checkForPlayer && limitedFT == 2 && (!_isValidTargetLocation or !_withinBoundaries)) exitWith {
 	[localize "STR_A3A_Dialogs_fast_travel_header", localize "STR_A3A_Dialogs_fast_travel_limited_to_between_destinations"] call SCRT_fnc_misc_deniedHint;
+};
+if (_checkForPlayer && limitedFT == 3 && !_isValidTargetLocation) exitWith {
+    [localize "STR_A3A_Dialogs_fast_travel_header", localize "STR_a3ue_pcf_Dialogs_fast_travel_limited_to_between_military_destinations"] call SCRT_fnc_misc_deniedHint;
 };
 
 private _baseDist = _positionTel distance getMarkerPos _base;
@@ -233,7 +266,7 @@ if (_baseDist <= 500 || _vicDist <= 100) then {
 		};
 	};
 	private _exit = false;
-	if (limitedFT == 1 or limitedFT == 2) then {
+	if (limitedFT in [1, 2, 3]) then {
 		_vehicles = [];
 		{if (vehicle _x != _x) then {_vehicles pushBackUnique (vehicle _x)}} forEach units _groupX;
 		{if ((vehicle _x) in _vehicles) exitWith {_checkForPlayer = true}} forEach (call A3A_fnc_playableUnits);
