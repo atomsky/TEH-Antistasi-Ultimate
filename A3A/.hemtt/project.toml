@@ -1,0 +1,7 @@
+name = "TEH Antistasi Ultimate"
+prefix = "A3A"
+mainprefix = "x"
+
+[version]
+path = "addons/core/Includes/script_version.hpp"
+git_hash = 0
