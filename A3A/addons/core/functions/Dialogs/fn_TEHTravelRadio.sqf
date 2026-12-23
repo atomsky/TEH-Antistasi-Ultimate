@@ -302,7 +302,7 @@ if (_baseDist <= 500 || _vicDist <= 100) then {
 					_chargeForTravel = _chargeForTravel + 100 + 50*(count (crew vehicle _unit));
 					diag_log format["Vehicle travel. Tally %1",_chargeForTravel];
 				};
-				if ((vehicle _unit isKindOf "StaticWeapon") and (!isPlayer (leader _unit))) then {
+				if (vehicle _unit isKindOf "StaticWeapon" && {isNull attachedTo vehicle _unit} && {!isPlayer leader _unit}) then {
 					private _pos = _positionX findEmptyPosition [10,100,typeOf (vehicle _unit)];
 					vehicle _unit setPosATL _pos;
 					_chargeForTravel = _chargeForTravel + 100;

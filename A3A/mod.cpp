@@ -5,7 +5,7 @@ logoSmall = "\x\A3A\addons\core\Pictures\antistasi_ultimate_logo_small.paa";
 picture = "\x\A3A\addons\core\Pictures\antistasi_ultimate_overview.paa";
 author = "Antistasi Ultimate Team, Socrates, Offical Antistasi Community";
 description = "";
-tooltip = "TEH Antistasi Ultimate";
+tooltip = "TEH Antistasi Ultimate 0.0.0";
 tooltipOwned = "TEH Antistasi Ultimate";
 overview = "<br/><t align='center' size='0.75'> An Arma 3 persistent multiplayer scenario about guerilla warfare tactics. Fork of Antistasi Ultimate. </t><br/><br/>";
 actionName = "GitHub";

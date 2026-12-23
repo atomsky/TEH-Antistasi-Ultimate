@@ -16,7 +16,7 @@ private _owner = player getVariable ["owner",player];
 if (_owner!=player) exitWith {[localize "STR_control_unit_hint_header", localize "STR_control_unit_error_ai_recursion"] call A3A_fnc_customHint;};
 
 {
-	if (_x != vehicle _x) then {
+	if (!isNull objectParent _x) then {
 	[_x] orderGetIn true;
 	};
 } forEach units group player;
@@ -82,7 +82,7 @@ waitUntil {
 
 removeAllActions _unit;
 selectPlayer (_unit getVariable ["owner",_unit]);
-(units group player) joinsilent group player;
+(units group player) joinSilent group player;
 group player selectLeader player;
 player allowDamage true;
 [localize "STR_control_unit_hint_header", localize "STR_control_unit_return_to_original_body"] call A3A_fnc_customHint;

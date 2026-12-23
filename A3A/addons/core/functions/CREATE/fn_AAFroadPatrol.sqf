@@ -18,7 +18,7 @@ private _bases = (seaports + airportsX + outposts + milbases) select {
 };
 if (_bases isEqualTo []) exitWith {};
 
-Debug_1("Possible patrol bases %1", _bases);
+Debug_1("Possible patrol bases %1",_bases);
 
 private _soldiers = [];
 private _vehiclesX = [];
@@ -160,7 +160,7 @@ while {alive _veh} do {
 	_Vwp0 setWaypointSpeed "LIMITED";
 	_veh setFuel 1;
 
-	private _timeout = time + (_veh distance2d _posDestination) / 6 + 300;			// stuck detection
+	private _timeout = time + (_veh distance2D _posDestination) / 6 + 300;			// stuck detection
 	waitUntil {
 			sleep 30;
 			{

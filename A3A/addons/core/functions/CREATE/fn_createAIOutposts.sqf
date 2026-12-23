@@ -18,7 +18,7 @@ private _spawnsUsed = [];
 private _positionX = getMarkerPos (_markerX);
 private _pos = [];
 
-ServerInfo_1("Spawning Outpost %1", _markerX);
+ServerInfo_1("Spawning Outpost %1",_markerX);
 
 private _size = [_markerX] call A3A_fnc_sizeMarker;
 private _frontierX = [_markerX] call A3A_fnc_isFrontline;
@@ -32,7 +32,7 @@ private _antenna = objNull;
 
 if (_sideX == Occupants && {_markerX in outposts}) then {
 	private _buildings = nearestObjects [_positionX,["Land_TTowerBig_1_F","Land_TTowerBig_2_F","Land_Communication_F"], _size];
-	if (count _buildings > 0) then {
+	if (_buildings isNotEqualTo []) then {
 		_antenna = _buildings select 0;
 	};
 };
@@ -77,7 +77,6 @@ if (_additionalGarrison isNotEqualTo []) then {
 		private _groupTypes = _additionalGarrison select _i;
 		private _group = [_positionX, _sideX, _groupTypes, false, true] call A3A_fnc_spawnGroup;
 		if !(isNull _group) then {
-			sleep 1;
 			[_group, "Patrol_Area", 25, 150, 300, false, [], false] call A3A_fnc_patrolLoop;
 			_groups pushBack _group;
 			{[_x] call A3A_fnc_NATOinit; _soldiers pushBack _x} forEach units _group;
@@ -96,6 +95,11 @@ if (_radiusX < ([_markerX] call A3A_fnc_garrisonSize)) then {
 	//No patrol if patrol area overlaps with an enemy site
 	_patrol = ((markersX findIf {(getMarkerPos _x inArea _mrk) && {sidesX getVariable [_x, sideUnknown] != _sideX}}) == -1);
 };
+
+([_markerX, _sideX, _garrison, _size] call A3A_fnc_createZoneGarrison) params ["_garrisonGroups", "_garrisonSoldiers"];
+_groups append _garrisonGroups;
+_soldiers append _garrisonSoldiers;
+
 if (_patrol) then {
 	[_markerX, _positionX, _sideX, _faction] call SCRT_fnc_location_createPatrols;
 };
@@ -117,7 +121,6 @@ if (_frontierX and {_markerX in outposts} && {!A3U_disableMortars}) then {
 		_groups pushBack _groupX;
 		_soldiers pushBack _unit;
 		_vehiclesX pushBack _veh;
-		sleep 1;
 	};
 };
 
@@ -145,7 +148,7 @@ _roads = _positionX nearRoads _size;
 if (_markerX in seaports) then {
 	_typeVehX = selectRandom (_faction get "vehiclesGunBoats");
 	private _mrkMar = seaSpawn select {getMarkerPos _x inArea _markerX};
-	if(count _mrkMar > 0) then {
+	if(_mrkMar isNotEqualTo []) then {
 		private _pos = (getMarkerPos (_mrkMar select 0)) findEmptyPosition [0,20,_typeVehX];
 		private _vehicle=[_pos, 0,_typeVehX, _sideX] call A3A_fnc_spawnVehicle;
 		private _veh = _vehicle select 0;
@@ -157,12 +160,11 @@ if (_markerX in seaports) then {
 		[_groupVeh, "Patrol_Water", 25, 200, -1, true, _pos] call A3A_fnc_patrolLoop;
 		_groups pushBack _groupVeh;
 		_vehiclesX pushBack _veh;
-		sleep 1;
 	} else {
-		Error_1("Could not find seaSpawn marker on %1!", _markerX);
+		Error_1("Could not find seaSpawn marker on %1!",_markerX);
 	};
 } else {
-	if (_frontierX && {count _roads != 0}) then {
+	if (_frontierX && {_roads isNotEqualTo []}) then {
 		_dist = 0;
 		_road = objNull;
 		{
@@ -171,7 +173,7 @@ if (_markerX in seaports) then {
 				_dist = position _x distance _positionX;
 			};
 		} forEach _roads;
-		private _roadscon = roadsConnectedto _road;
+		private _roadscon = roadsConnectedTo _road;
 		private _roadcon = objNull;
 		//This is a extrem complex way, use vector and scalar product to determine which way they are pointing
 		{
@@ -269,46 +271,55 @@ if (_spawnParameter isEqualType []) then {
 
 private _countX = 0;
 private _vehCount = round (random [2, 4, 5]);
+private _hangarPlanes = [];
 while {_countX < _vehCount} do {
     private _veh = objNull;
     private _hangar = objNull;
     private _spawnParameter = [_markerX, "Plane"] call A3A_fnc_findSpawnPosition;
     if (_spawnParameter isEqualType []) then {
-        private _vehiclesPlanesCAS = _faction get "vehiclesPlanesCAS";
-        private _vehiclesPlanesAA = _faction get "vehiclesPlanesAA";
-        private _vehPool = [];
-        {
-            _vehPool pushBack _x;
-            _vehPool pushBack 1;
-        } forEach _vehiclesPlanesCAS;
-        {
-            _vehPool pushBack _x;
-            _vehPool pushBack 1;
-        } forEach _vehiclesPlanesAA;
+        private _vehPool = [_faction, ["vehiclesPlanesCAS", "vehiclesPlanesAA"], [1, 1]] call A3A_fnc_createZoneVehiclesPool;
         _spawnsUsed pushBack (_spawnParameter select 2);
         private _typeVehX = selectRandomWeighted _vehPool;
         _veh = createVehicle [_typeVehX, (_spawnParameter select 0), [], 0, "CAN_COLLIDE"];
         _veh setDir (_spawnParameter select 1);
-        sleep 0.5;
-        if !(alive _veh) then {
-            _hangar = (nearestObjects [_veh, ["Static"], 20]) select 0;
-            deleteVehicle _hangar;
-            deleteVehicle _veh;
-            _veh = createVehicle [_typeVehX, (_spawnParameter select 0), [], 0, "CAN_COLLIDE"];
-            _veh setDir (_spawnParameter select 1);
-            _veh allowDamage false;
-            _veh enableSimulation false;
-            sleep 0.5;
-            _veh enableSimulation true;
-            _veh allowDamage true;
-        };
-        _vehiclesX pushBack _veh;
-        [_veh, _sideX] call A3A_fnc_AIVEHinit;
+        _hangarPlanes pushBack [_veh, _typeVehX, _spawnParameter];
     } else {
         _countX = _vehCount;
     };
     _countX = _countX + 1;
 };
+
+// Hangar plane replacement if destroyed on spawn by collision with hangar (presumably)
+// Call it once here for all planes spawned in hangar instead of per plane as before,
+// and run it in the background instead of blocking the main garrison spawn script
+if (_hangarPlanes isNotEqualTo []) then { [_sideX, _vehiclesX, _hangarPlanes] spawn {
+	params ["_sideX", "_vehiclesX", "_hangarPlanes"];
+	sleep 0.5;
+	private _fixedPlanes = [];
+	{
+		_x params ["_veh", "_typeVehX", "_spawnParameter"];
+		if !(alive _veh) then {
+			private _hangar = (nearestObjects [_veh, ["Static"], 20]) select 0;
+			deleteVehicle _hangar;
+			deleteVehicle _veh;
+			_veh = createVehicle [_typeVehX, (_spawnParameter select 0), [], 0, "CAN_COLLIDE"];
+			_veh setDir (_spawnParameter select 1);
+			_veh allowDamage false;
+			_veh enableSimulation false;
+			_fixedPlanes pushBack _veh;
+		};
+		_vehiclesX pushBack _veh;
+		[_veh, _sideX] call A3A_fnc_AIVEHinit;
+	} forEach _hangarPlanes;
+
+	if (_fixedPlanes isNotEqualTo []) then {
+		sleep 0.5;
+		{
+			_x enableSimulation true;
+			_x allowDamage true;
+		} forEach _fixedPlanes;
+	};
+}};
 
 { _x setVariable ["originalPos", getPos _x] } forEach _vehiclesX;
 
@@ -341,55 +352,6 @@ if (!isNull _antenna) then {
 		_groups pushBack _groupX;
 	};
 };
-
-private _array = [];
-private _subArray = [];
-_countX = 0;
-_radiusX = _radiusX -1;
-while {_countX <= _radiusX} do {
-	_array pushBack (_garrison select [_countX,7]);
-	_countX = _countX + 8;
-};
-
-for "_i" from 0 to (count _array - 1) do {
-
-	private _groupX = grpNull;
-
-	if (plusGarrison isEqualTo false) then {
-		_array = (selectRandom ([_faction, "groupsTierSquads"] call SCRT_fnc_unit_flattenTier));
-		_groupX = if (_i == 0) then {
-			[_positionX, _sideX, _array, true, false] call A3A_fnc_spawnGroup;
-		} else {
-			private _spawnPosition = [_positionX, 10, 100, 2, 0, -1, 0] call A3A_fnc_getSafePos;
-			[_spawnPosition, _sideX, _array, false, true] call A3A_fnc_spawnGroup;
-		};
-	} else {
-		_groupX = if (_i == 0) then {
-			[_positionX, _sideX, (_array select _i), true, false] call A3A_fnc_spawnGroup;
-		} else {
-			private _spawnPosition = [_positionX, 10, 100, 2, 0, -1, 0] call A3A_fnc_getSafePos;
-			[_spawnPosition, _sideX, (_array select _i), false, true] call A3A_fnc_spawnGroup;
-		};
-	};
-
-	_groups pushBack _groupX;
-
-	{
-		[_x,_markerX] call A3A_fnc_NATOinit;
-		_soldiers pushBack _x;
-	} forEach units _groupX;
-
-	// Garrison the first group into buildings
-	if (_i == 0) then {
-		private _garrisonGroup = [_groupX, getMarkerPos _markerX, _size] call A3A_fnc_patrolGroupGarrison;
-		if (count _garrisonGroup > 0) then {
-			_groups append _garrisonGroup;
-		};
-	} else {
-		[_groupX, "Patrol_Defend", 0, 100, -1, true, _positionX, false] call A3A_fnc_patrolLoop;
-	};
-};
-
 
 // --- BEGIN: random AT mines around outpost ---
 private _mineCount = TEH_outpostMines;
@@ -453,7 +415,7 @@ _sideX = sidesX getVariable [_markerX,sideUnknown]; //captured maybe?
 {
 	// delete all vehicles that haven't been stolen
 	if (_x getVariable ["ownerSide", _sideX] == _sideX) then {
-		if (_x distance2d (_x getVariable "originalPos") < 100) then { deleteVehicle _x }
+		if (_x distance2D (_x getVariable "originalPos") < 100) then { deleteVehicle _x }
 		else { if !(_x isKindOf "StaticWeapon") then { [_x] spawn A3A_fnc_VEHdespawner } };
 	};
 } forEach _vehiclesX;
@@ -472,7 +434,7 @@ _spawnsUsed call A3A_fnc_freeSpawnPositions;
 
 // If loot crate was stolen, set the cooldown
 if (!isNil "_ammoBox") then {
-	if ((_sideX != teamPlayer) and (alive _ammoBox) and (_ammoBox distance2d _positionX < 100)) exitWith { deleteVehicle _ammoBox };
+	if ((_sideX != teamPlayer) and (alive _ammoBox) and (_ammoBox distance2D _positionX < 100)) exitWith { deleteVehicle _ammoBox };
 	if (alive _ammoBox) then { [_ammoBox] spawn A3A_fnc_VEHdespawner };
 	private _lootCD = 60;
 	garrison setVariable [_markerX + "_lootCD", _lootCD, true];

@@ -115,7 +115,7 @@ if (_inventory isEqualTo []) then {
 		[_wasEquipped,IDC_RSCDISPLAYARSENAL_TAB_CARGOBULLET,_ammo,_ammoCount] call _addToArray;
 		//no need to remove because uniform, vest and backpack get replaced.
 	};
-}foreach magazinesAmmoFull _unit;
+}forEach magazinesAmmoFull _unit;
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// assinged items
 _assignedItems_old = assignedItems _unit + [headgear _unit] + [goggles _unit];
@@ -165,11 +165,11 @@ _backpack_old = backpack _unit;
 } forEach [uniformContainer _unit, vestContainer _unit, backpackContainer _unit];
 
 //remove containers
-removeuniform _unit;
+removeUniform _unit;
 [_wasEquipped,IDC_RSCDISPLAYARSENAL_TAB_UNIFORM,_uniform_old,1]call _addToArray;
-removevest _unit;
+removeVest _unit;
 [_wasEquipped,IDC_RSCDISPLAYARSENAL_TAB_VEST,_vest_old,1]call _addToArray;
-removebackpack _unit;
+removeBackpack _unit;
 [_wasEquipped,IDC_RSCDISPLAYARSENAL_TAB_BACKPACK,_backpack_old,1]call _addToArray;
 
 
@@ -190,7 +190,7 @@ _itemCounts =+ _availableItems;
 		_amount = (_x select 1);
 		if (_amount != -1 && !_isMember) then {
 			_itemMin = A3A_arsenalLimits getOrDefault [_item, _arrayMin];
-			//if (_isMagArray) then { _itemMin = _itemMin * getNumber (configfile >> "CfgMagazines" >> _item >> "count") };
+			//if (_isMagArray) then { _itemMin = _itemMin * getNumber (configFile >> "CfgMagazines" >> _item >> "count") };
 			_subArray set [_foreachindex, [_item, (_amount - _itemMin) max 0]];
 		};
 	} forEach _subArray;
@@ -209,26 +209,26 @@ _assignedItems = ((_inventory select 9) + [_inventory select 3] + [_inventory se
 	} else {
 
 		//TFAR fix
-		private _radioName = getText(configfile >> "CfgWeapons" >> _item >> "tf_parent");
-		if!(_radioName isEqualTo "")then{
+		private _radioName = getText(configFile >> "CfgWeapons" >> _item >> "tf_parent");
+		if(_radioName isNotEqualTo "")then{
 			_item =_radioName;
 		};
 
 		//ACRE fix
-		private _radioName = getText(configfile >> "CfgVehicles" >> _item >> "acre_baseClass");
-		if!(_radioName isEqualTo "")then{
+		private _radioName = getText(configFile >> "CfgVehicles" >> _item >> "acre_baseClass");
+		if(_radioName isNotEqualTo "")then{
 			_item =_radioName;
 		};
 		
         //Weapon Stack fix
-        private _weaponname = getText(configfile >> "CfgWeapons" >> _item >> "baseWeapon");
-        if!(_weaponname isEqualTo "")then{
+        private _weaponname = getText(configFile >> "CfgWeapons" >> _item >> "baseWeapon");
+        if(_weaponname isNotEqualTo "")then{
             _item = _weaponname
         };
 
         //RHS Sight Stack fix
-        private _sightname = getText(configfile >> "CfgWeapons" >> _item >> "rhs_optic_base");
-        if!(_sightname isEqualTo "")then{
+        private _sightname = getText(configFile >> "CfgWeapons" >> _item >> "rhs_optic_base");
+        if(_sightname isNotEqualTo "")then{
             _item = _sightname
         };
 
@@ -259,7 +259,7 @@ _assignedItems = ((_inventory select 9) + [_inventory select 3] + [_inventory se
 } forEach _assignedItems - [""];
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// weapons and attachments
-removebackpack _unit;
+removeBackpack _unit;
 _unit addBackpack "B_Carryall_oli"; //add ammo to gun, can only be done by first adding a mag.
 _weapons = [_inventory select 6,_inventory select 7,_inventory select 8];
 {
@@ -314,7 +314,7 @@ _weapons = [_inventory select 6,_inventory select 7,_inventory select 8];
 		//add attachments
 		{
 			_itemAcc = _x;
-			if!(_itemAcc isEqualTo "")then{
+			if(_itemAcc isNotEqualTo "")then{
 				_amountAcc = 1;
 
 				_indexAcc = _itemAcc call jn_fnc_arsenal_itemType;
@@ -341,10 +341,10 @@ _weapons = [_inventory select 6,_inventory select 7,_inventory select 8];
 					};
 				};
 			};
-		}foreach _itemAttachmets;
+		}forEach _itemAttachmets;
 	};
 } forEach _weapons;
-removebackpack _unit;
+removeBackpack _unit;
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////  vest, uniform and backpack
 _uniform = _inventory select 0 select 0;
@@ -365,7 +365,7 @@ private _addContainerFuncs = [
 														 ];
 {
 	_item = _x;
-	if!(_item isEqualTo "")then{
+	if(_item isNotEqualTo "")then{
 		_amount = 1;
 		_index = [
 			IDC_RSCDISPLAYARSENAL_TAB_UNIFORM,
@@ -386,7 +386,7 @@ private _addContainerFuncs = [
 				[_availableItems,_index,_item,_amount] call _removeFromArray;
 			} else {
 				_oldItem = [_uniform_old,_vest_old,_backpack_old] select _foreachindex;
-				if !(_oldItem isEqualTo "") then {
+				if (_oldItem isNotEqualTo "") then {
 					[_oldItem] call _addContainerFunc;
 					_arrayReplaced = [_arrayReplaced,[_item,_oldItem]] call jn_fnc_arsenal_addToArray;
 					[_toEquip,_index,_oldItem,1] call _addToArray;
@@ -469,11 +469,11 @@ _addItemToContainer = {
 private _lookupConfigName = {
 	private _class = param [0];
 	private _configs = "configName _x == _class" configClasses (configFile >> "CfgWeapons");
-	if (count _configs > 0) exitWith {
+	if (_configs isNotEqualTo []) exitWith {
 		[_configs select 0] call BIS_fnc_displayName;
 	};
 	private _configs = "configName _x == _class" configClasses (configFile >> "CfgMagazines");
-	if (count _configs > 0) exitWith {
+	if (_configs isNotEqualTo []) exitWith {
 		[_configs select 0] call BIS_fnc_displayName;
 	};
 	_class;
@@ -496,7 +496,7 @@ _reportReplaced = "";
 	_reportReplaced = _reportReplaced + _nameOld + " has been kept, because there is no " + _nameNew + "\n";
 } forEach _arrayReplaced;
 
-if!(_reportReplaced isEqualTo "")then{
+if(_reportReplaced isNotEqualTo "")then{
 	_reportTotal = ("These items were not in the Arsenal, so the originals have been kept:\n" + _reportReplaced+"\n");
 };
 
@@ -507,11 +507,11 @@ _reportMissing = "";
 	_reportMissing = _reportMissing + _name + " (" + (str _amount) + "x)\n";
 }forEach _arrayMissing;
 
-if!(_reportMissing isEqualTo "")then{
+if(_reportMissing isNotEqualTo "")then{
 	_reportTotal = (_reportTotal+"These items were not in the Arsenal:\n" + _reportMissing+"\n");
 };
 
-if!(_reportTotal isEqualTo "")then{
+if(_reportTotal isNotEqualTo "")then{
 	titleText[_reportTotal, "PLAIN"];
 };
 

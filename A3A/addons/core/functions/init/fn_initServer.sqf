@@ -8,7 +8,7 @@ A3A_logDebugConsole = "A3A_logDebugConsole" call BIS_fnc_getParamValue; publicVa
 
 Info("Server init started");
 A3A_serverVersion = QUOTE(VERSION); publicVariable "A3A_serverVersion";
-Info_1("Server version: %1", QUOTE(VERSION_FULL));
+Info_1("Server version: %1",QUOTE(VERSION_FULL));
 
 // ********************** Pre-setup init ****************************************************
 
@@ -25,11 +25,9 @@ GVAR(despawnQueue) = [];
     _x hideObjectGlobal true;
 } forEach [boxX, flagX, vehicleBox, mapX, petros];
 
-switch (toLower worldname) do {
-	case "cam_lao_nam": {};
-	case "vn_khe_sanh": {mapX setObjectTextureGlobal [0,"Pictures\Mission\whiteboard.paa"];};
-	default {mapX setObjectTextureGlobal [0,"Pictures\Mission\whiteboard.jpg"];};
-};
+private _wbImage = "Pictures\Mission\whiteboard.paa";
+if (!fileExists _wbImage) then { _wbImage = "Pictures\Mission\whiteboard.jpg" };
+mapX setObjectTextureGlobal [0, _wbImage];
 
 enableSaving [false,false];
 
@@ -116,7 +114,7 @@ if (TEH_VehicleAmmo) then {
 };
 
 setTimeMultiplier settingsTimeMultiplier;
-Info_1("Time multiplier: %1", timeMultiplier);
+Info_1("Time multiplier: %1",timeMultiplier);
 
 // ****************** Load save data or create new *********************************
 
@@ -138,7 +136,7 @@ if (_startType != "new") then
         A3A_saveTarget = [_serverID, _newID, worldName, _campaignID];
     };
 
-    Info_1("Loading campaign with ID %1", _campaignID);
+    Info_1("Loading campaign with ID %1",_campaignID);
 
     // Do the actual game loading
     call A3A_fnc_loadServer;
@@ -158,6 +156,25 @@ else
 	
 	//Prepare initial rebel equip
 	private _equipmentList = FactionGet(reb,"initialRebelEquipment");
+    private _startRestriction = TEH_civStart;
+    if (pistolStart && {_startRestriction in [0, 2]}) then {
+        _startRestriction = 2;
+        private _pistolMagazines = [];
+        private _longGunMagazines = [];
+        {
+            _x params ["_class"];
+            switch (_class call jn_fnc_arsenal_itemType) do {
+                case 0;
+                case 1: { _longGunMagazines append compatibleMagazines _class };
+                case 2: { _pistolMagazines append compatibleMagazines _class };
+            };
+        } forEach _equipmentList;
+        private _excludedMagazines = _longGunMagazines - _pistolMagazines;
+        _equipmentList = _equipmentList select {
+            _x params ["_class"];
+            !(_class in _excludedMagazines)
+        };
+    };
 	
 	if (["Crow_X26"] call A3U_fnc_hasAddon) then {
 		_equipmentList pushBack "crow_x26_yellow";
@@ -173,7 +190,7 @@ else
 
         private _arsenalTab = _class call jn_fnc_arsenal_itemType;
 		
-		if (_arsenalTab >= TEH_civStart && TEH_civStart isNotEqualTo 1) then {
+		if (_arsenalTab >= _startRestriction && _startRestriction isNotEqualTo 1) then {
 			 //0 - all equipment, 1 - no equipment 2 = handguns only, 3 = no weaps
 			jna_dataList#_arsenalTab pushBack [_class, _count];         // direct add to avoid O(N^2) issue
 
@@ -183,7 +200,7 @@ else
 				_categoriesToPublish insert [true, _categories, []];
 			};
 		};
-    } foreach _equipmentList;
+    } forEach _equipmentList;
 
     if (TEH_civStart == 1) then {
         A3A_faction_reb set ['uniforms',['U_C_Poor_1']];
@@ -217,7 +234,7 @@ if (_startType != "load") then {
 
     private _newID = [] call A3A_fnc_generateSaveID;
 
-    Info_1("Creating new campaign with ID %1", _newID);
+    Info_1("Creating new campaign with ID %1",_newID);
 
     A3A_saveTarget = [_serverID, _newID, worldName];
 };
@@ -308,13 +325,13 @@ addMissionEventHandler ["BuildingChanged", {
 
 addMissionEventHandler ["EntityKilled", {
     params ["_victim", "_killer", "_instigator"];
-    if (typeof _victim == "") exitWith {};
-    private _killerSide = side group (if (isNull _instigator) then {_killer} else {_instigator});
+    if (typeOf _victim == "") exitWith {};
+    private _killerSide = side group ([_instigator, _killer] select (isNull _instigator));
     if (isPlayer _killer) then {
         private _killerUID = getPlayerUID _killer;
-        Debug_3("%1 killed by %2. Killer UID: %3", typeof _victim, _killerSide, _killerUID);
+        Debug_3("%1 killed by %2. Killer UID: %3",typeOf _victim,_killerSide,_killerUID);
     } else {
-        Debug_2("%1 killed by %2", typeof _victim, _killerSide);
+        Debug_2("%1 killed by %2",typeOf _victim,_killerSide);
     };
 
     if !(isNil {_victim getVariable "ownerSide"}) then {
@@ -460,9 +477,9 @@ savingServer = false;           // enable saving
     while {true} do
     {
         //Sleep if no player is online
-        if (count (allPlayers - (entities "HeadlessClient_F")) == 0) then
+        if ((allPlayers - (entities "HeadlessClient_F")) isEqualTo []) then
         {
-            waitUntil {sleep 10; (count (allPlayers - (entities "HeadlessClient_F")) > 0)};
+            waitUntil {sleep 10; ((allPlayers - (entities "HeadlessClient_F")) isNotEqualTo [])};
         };
 
         [] call A3A_fnc_logPerformance;
@@ -470,8 +487,8 @@ savingServer = false;           // enable saving
     };
 };
 
-if (!TEH_enableLambs && (isClass (configfile >> "CBA_Extended_EventHandlers")) && (
-    isClass (configfile >> "CfgPatches" >> "lambs_danger"))) then {
+if (!TEH_enableLambs && (isClass (configFile >> "CBA_Extended_EventHandlers")) && (
+    isClass (configFile >> "CfgPatches" >> "lambs_danger"))) then {
     // disable lambs danger fsm entrypoint
     ["CAManBase", "InitPost", {
         params ["_unit"];
@@ -493,6 +510,7 @@ if(A3A_hasZen) then
 
             //now add the logging to the module
             [[getAssignedCuratorLogic _unit]] remoteExecCall ["A3A_fnc_initZeusLogging",0];
+            [[getAssignedCuratorLogic _unit]] remoteExecCall ["SCRT_fnc_build_initZeusPersistence", 0, true];
         };
     }] call CBA_fnc_addEventHandler;
 };
@@ -508,6 +526,7 @@ if(A3A_hasACE) then
 
             //now add the logging to the module
             [[getAssignedCuratorLogic _unit]] remoteExecCall ["A3A_fnc_initZeusLogging",0];
+            [[getAssignedCuratorLogic _unit]] remoteExecCall ["SCRT_fnc_build_initZeusPersistence", 0, true];
         };
     }] call CBA_fnc_addEventHandler;
 };

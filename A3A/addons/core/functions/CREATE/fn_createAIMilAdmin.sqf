@@ -8,7 +8,7 @@ if (!isServer and hasInterface) exitWith {};
 private _milAdministrationPos = getMarkerPos _marker;
 private _milAdministrationIndex = A3A_milAdministrations findIf { _milAdministrationPos distance2D _x < 30 };
 if (_milAdministrationIndex isEqualTo -1) exitWith {
-	Error_1("For some reason %1 mil administration has no corresponding building, aborting.", _marker);
+	Error_1("For some reason %1 mil administration has no corresponding building, aborting.",_marker);
 };
 
 private _milAdministration = A3A_milAdministrations select _milAdministrationIndex;
@@ -17,19 +17,19 @@ if (_marker in townSkirmishes) exitWith {
 	Info("Aborting mil admin spawn; is in town skirmish");
 };
 if (_milAdministration isEqualTo objNull) exitWith {
-	Error_1("For some reason mil administration %1 object is null, aborting.", _marker);
+	Error_1("For some reason mil administration %1 object is null, aborting.",_marker);
 };
 if (!alive _milAdministration) exitWith {
-	Warning_1("Mil Admin building %1 was destroyed before (should not spawn at all, suspicious), aborting.", _marker);
+	Warning_1("Mil Admin building %1 was destroyed before (should not spawn at all, suspicious), aborting.",_marker);
 };
 
 private _side = sidesX getVariable [_marker, sideUnknown];
 
 if (_side isEqualTo sideUnknown) exitWith {
-	Error_2("For some reason mil administration %1 side is %2, aborting.", _marker, str _side);
+	Error_2("For some reason mil administration %1 side is %2, aborting.",_marker,str _side);
 };
 
-Info_2("Spawning military administration personel for %1 marker on %2 position.", _marker, str _milAdministrationPos);
+Info_2("Spawning military administration personel for %1 marker on %2 position.",_marker,str _milAdministrationPos);
 
 private _vehicles = [];
 private _groups = [];
@@ -96,10 +96,11 @@ private _cratePositions = _positionsTuple select 2;
 private _leaderPositions = _positionsTuple select 3;
 private _powPositions = _positionsTuple select 4;
 
-private _soilderCount = if (_isDifficult) then {round (random [4, 6, 8])} else {round (random [3, 5, 7])};
+private _soldierCount = if (_isDifficult) then {round (random [4, 6, 8])} else {round (random [3, 5, 7])};
 private _garrisonGroup = createGroup _side;
 private _pickedIndexes = [];
-for "_i" from 0 to _soilderCount do {
+private _protectedSoldiers = [];
+for "_i" from 0 to _soldierCount do {
 	private _buildingPosIndex = selectRandom _soldierPositions;
 	private _findIndex = _pickedIndexes find _buildingPosIndex;
 	while {_findIndex != -1} do {
@@ -114,13 +115,17 @@ for "_i" from 0 to _soilderCount do {
 	};
 	private _soldier = [_garrisonGroup, (selectRandom _unitPool), _buildingPosition, [], 0, "NONE"] call A3A_fnc_createUnit;
 	_soldier allowDamage false;
-	_soldier setunitpos "UP";
+	_soldier setUnitPos "UP";
 	_soldier disableAI "PATH";
 	[_soldier] call A3A_fnc_NATOinit;
-	sleep 0.5;
-	_soldier allowDamage true;
 	_soldiers pushBack _soldier;
+	_protectedSoldiers pushBack _soldier;
 };
+
+// ? Assuming the old sleep before allowing damage was to protect against building collisions on spawn?
+// Not sure it's needed, but let's just sleep once for the whole garrison since they should spawn pretty quickly.
+sleep 0.5;
+{ _x allowDamage true } forEach _protectedSoldiers;
 _groups pushBack _garrisonGroup;
 
 /////////////
@@ -174,12 +179,12 @@ private _radiusX = 5;
 
 while {true} do {
 	_road = _milAdministrationPos nearRoads _radiusX;
-	if (count _road > 0) exitWith {};
+	if (_road isNotEqualTo []) exitWith {};
 	_radiusX = _radiusX + 5;
 };
 
-private _roadcon = roadsConnectedto (_road select 0);
-private _dirveh = if(count _roadcon > 0) then {[_road select 0, _roadcon select 0] call BIS_fnc_DirTo} else {random 360};
+private _roadcon = roadsConnectedTo (_road select 0);
+private _dirveh = if(_roadcon isNotEqualTo []) then {[_road select 0, _roadcon select 0] call BIS_fnc_DirTo} else {random 360};
 private _roadPosition = getPos (_road select 0);
 
 private _vehClass = selectRandom _carPool;
@@ -210,7 +215,7 @@ private _buildingPosition = _buildingPositions select _buildingPosIndex;
 
 private _collaborant = [_groupCollaborant, (_faction get "unitOfficial"), _buildingPosition, [], 0, "NONE"] call A3A_fnc_createUnit;
 _collaborant setPosATL _buildingPosition;
-_collaborant setunitpos "UP";
+_collaborant setUnitPos "UP";
 _collaborant disableAI "PATH";
 [_collaborant] call A3A_fnc_NATOinit;
 
@@ -280,8 +285,11 @@ private _ammoBox = if (garrison getVariable [_marker + "_lootCD", 0] == 0) then 
 	//[_ammoBox, nil, true] call A3A_Logistics_fnc_addLoadAction;
 	//[_ammoBox] remoteExec ["SCRT_fnc_common_addActionMove", [teamPlayer, civilian], _ammoBox];
 
-	sleep 2;
-	_ammoBox allowDamage true;
+	[_ammoBox] spawn {
+		// Here too, not sure why we need to sleep before allowing damage, but let's do it in the background instead of blocking the garrison creation script for an entire 2s
+		sleep 2;
+		(_this#0) allowDamage true;
+	};
 
 	_ammoBox;
 };
@@ -311,13 +319,13 @@ waitUntil {
 
 switch (true) do {
     case (!alive _collaborant): {
-        Info_1("Military Administration %1 was captured - collaborant has been killed.", _marker);
+        Info_1("Military Administration %1 was captured - collaborant has been killed.",_marker);
         [_milAdministration, "CAPTURE"] call SCRT_fnc_location_removeMilAdmin;
         sleep 1;
         [_marker] call A3A_fnc_mrkUpdate;
     };
     case (!alive _milAdministration): {
-        Info_1("Military Administration %1 was destroyed.", _marker);
+        Info_1("Military Administration %1 was destroyed.",_marker);
         [_milAdministration, "DESTROY"] call SCRT_fnc_location_removeMilAdmin;
         destroyedSites pushBackUnique _marker;
         publicVariable "destroyedSites";
@@ -334,7 +342,7 @@ waitUntil {sleep 1; (spawner getVariable _marker == 2)};
 {
 	// delete all vehicles that haven't been stolen
 	if (_x getVariable ["ownerSide", _side] == _side) then {
-		if (_x distance2d (_x getVariable "originalPos") < 100) then { deleteVehicle _x }
+		if (_x distance2D (_x getVariable "originalPos") < 100) then { deleteVehicle _x }
 		else { if !(_x isKindOf "StaticWeapon") then { [_x] spawn A3A_fnc_VEHdespawner } };
 	};
 } forEach _vehicles;

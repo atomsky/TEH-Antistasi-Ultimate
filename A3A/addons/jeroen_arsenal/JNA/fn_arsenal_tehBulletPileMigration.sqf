@@ -8,7 +8,7 @@
     - If count != -1 → calculate magazine capacity from config, convert into total bullets,
       remove excessive mags, then add bullets.
 */
-#include "\A3\Ui_f\hpp\defineResinclDesign.inc"
+#include "\a3\ui_f\hpp\defineresincldesign.inc"
 #include "tehBulletPile.inc" 
 
 private _magList = jna_dataList # IDC_RSCDISPLAYARSENAL_TAB_CARGOMAGALL;

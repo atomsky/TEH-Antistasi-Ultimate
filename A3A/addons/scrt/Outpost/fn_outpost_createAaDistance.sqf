@@ -29,7 +29,7 @@ private _veh = objNull;
 
 //overriden static position and direction
 private _staticPositionInfo = staticPositions getVariable [_markerX, []];
-if (!(_staticPositionInfo isEqualTo [])) then {
+if (_staticPositionInfo isNotEqualTo []) then {
     private _staticPosition = _staticPositionInfo select 0;
     private _staticDirection = _staticPositionInfo select 1;
     _veh = createVehicle [_aaClass, _positionX, [], 0, "CAN_COLLIDE"];
@@ -73,7 +73,7 @@ if ({alive _x} count units _groupX == 0) then {
 	aapostsFIA = aapostsFIA - [_markerX]; publicVariable "aapostsFIA";
 	markersX = markersX - [_markerX]; publicVariable "markersX";
 	sidesX setVariable [_markerX,nil,true];
-	_nul = [5,-5,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
+	_nul = [5,0,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
 	deleteMarker _markerX;
 	["TaskFailed", ["", (localize "STR_notifiers_emplacement_lost")]] remoteExec ["BIS_fnc_showNotification", 0];
 };

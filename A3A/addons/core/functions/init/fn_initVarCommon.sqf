@@ -31,10 +31,6 @@ colorRivals = "ColorBrown";
 respawnTeamPlayer = "respawn_guerrila";
 posHQ = getMarkerPos respawnTeamPlayer;
 
-// Town Data
-
-private _cityData = ([false] call A3A_fnc_getCityData);
-A3A_townData = createHashMapFromArray (_cityData#1);
 
 ////////////////////////////////////////
 //     DECLARING PATCOM VARIABLES    ///
@@ -89,7 +85,7 @@ allCategories = allCategoriesExceptSpecial + specialCategories;
 Info("Starting mod detection");
 
 // Load the climate here for the moment, because we need it early and globally
-private _worldName = toLowerAnsi worldName;
+private _worldName = toLowerANSI worldName;
 A3A_climate = toLower (if (isText (missionConfigFile/"A3A"/"mapInfo"/_worldName/"climate")) then {
     getText (missionConfigFile/"A3A"/"mapInfo"/_worldName/"climate")
 } else {
@@ -103,6 +99,8 @@ A3A_loadedTemplateInfoXML = [];
 //Radio Detection
 A3A_hasTFAR = isClass (configFile >> "CfgPatches" >> "task_force_radio");
 A3A_hasACRE = isClass (configFile >> "cfgPatches" >> "acre_main");
+// TRE also registers acre_main and uses the ACRE radio API.
+A3A_hasTRE = isClass (configFile >> "CfgPatches" >> "tre_main");
 A3A_hasTFARBeta = isClass (configFile >> "CfgPatches" >> "tfar_static_radios");
 if (A3A_hasTFARBeta) then {A3A_hasTFAR = false};
 //ACE Detection

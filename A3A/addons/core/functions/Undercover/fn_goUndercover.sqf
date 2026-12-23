@@ -64,7 +64,7 @@ player setCaptive true;
 if (player == leader group player) then
 {
     {
-        if ((!isplayer _x) && {local _x} && {_x getVariable["owner", _x] == player || {_x isEqualTo petros}}) then
+        if ((!isPlayer _x) && {local _x} && {_x getVariable["owner", _x] == player || {_x isEqualTo petros}}) then
         {
             [_x] spawn A3A_fnc_undercoverAI;
         };
@@ -124,12 +124,12 @@ while {_reason == ""} do
         
         if (_primary isEqualTo "" or _primary isEqualTo "sgun_HunterShotgun_01_sawedoff_F") then { _visiblePrimary = false; };
 
-        private _barrel = getNumber(configfile >> "CfgWeapons" >> _primary >> "ACE_barrelLength");
+        private _barrel = getNumber(configFile >> "CfgWeapons" >> _primary >> "ACE_barrelLength");
 
         if (!isNil "_barrel") then {
             if (_barrel < 222) exitWith { _visiblePrimary = false; };
 
-            private _reload = getText(configfile >> "CfgWeapons" >> _primary >> "reloadAction");
+            private _reload = getText(configFile >> "CfgWeapons" >> _primary >> "reloadAction");
             //P90 and bullpup rifles
             if (_barrel < 333 and _reload in ["GestureReload_smg_03","GestureReloadTRG"]) exitWith { _visiblePrimary = false; };
         };
@@ -199,7 +199,7 @@ while {_reason == ""} do
 
         if (_vehType isKindOf "Land") then
         {
-            if (!(isOnRoad position _veh) && {count (_veh nearRoads 50) == 0}) then
+            if (!(isOnRoad position _veh) && {(_veh nearRoads 50) isEqualTo []}) then
             {
                 private _checkOccDistance = 75 * aggressionLevelOccupants;
                 private _checkInvDistance = 100 * aggressionLevelInvaders;
@@ -352,7 +352,7 @@ switch (_reason) do
     case "Reported":
     {
         ["Undercover", localize "STR_A3A_fn_undercover_goUn_reported"] call A3A_fnc_customHint;
-        if (vehicle player != player) then
+        if (!isNull objectParent player) then
         {
             (objectParent player) setVariable ["A3A_reported", true, true];
         }
@@ -416,7 +416,7 @@ switch (_reason) do
         private _text = switch (_reason) do {
             case "Airport": {localize "STR_A3A_fn_undercover_goUn_trespass"};
             case "Outpost": {localize "STR_A3A_fn_undercover_goUn_detect_outp"};
-            case "Milbase": {localize"STR_A3A_fn_undercover_goUn_detect_milb"};
+            case "Milbase": {localize "STR_A3A_fn_undercover_goUn_detect_milb"};
             case "Seaport": {localize "STR_A3A_fn_undercover_goUn_detect_outp"};
             case "Roadblock": {localize "STR_A3A_fn_undercover_goUn_detect_roadb"};
             case "Roadblock2": {localize "STR_A3A_fn_undercover_goUn_detect_roadb_contraband"};
@@ -442,7 +442,7 @@ switch (_reason) do
     };
     default
     {
-        Error_1("Unknown reason given, was %1", _reason);
+        Error_1("Unknown reason given, was %1",_reason);
         ["Undercover", "STR_A3A_fn_undercover_goUn_Error"] call A3A_fnc_customHint;
     };
 };

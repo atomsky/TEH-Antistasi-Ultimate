@@ -4,10 +4,12 @@
 
 #include "ids.inc"
 
+class RscCombo;
+
 class RscMagConvertDialog {
     idd = A3A_IDD_MAGCONVERTDIALOG;
-    movingEnable = false;
-    enableSimulation = true;
+    movingEnable = 0;
+    enableSimulation = 1;
 
     class controlsBackground {
         class Background: RscText {

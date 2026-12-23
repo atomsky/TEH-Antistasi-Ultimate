@@ -7,7 +7,7 @@ if (isNil "logLevel") then { logLevel = 2; A3A_logDebugConsole = 1 };
 
 Info("initClient started");
 A3A_clientVersion = QUOTE(VERSION);
-Info_1("Client version: %1", QUOTE(VERSION_FULL));
+Info_1("Client version: %1",QUOTE(VERSION_FULL));
 
 // *************************** Client pre-setup init *******************************
 
@@ -30,8 +30,8 @@ hasHeadlessClients = false;     //check if has headless clients
 //enables Discord Rich Presence if game client uses English language and mod is turned on
 private _richPresenceFunc = missionNamespace getVariable "DiscordRichPresence_fnc_update";
 private _isEnglish = ((localize "STR_antistasi_dialogs_generic_button_yes_text") isEqualTo "Yes");
-isDiscordRichPresenceActive = if (isNil "_richPresenceFunc") then {false} else {true};
-Info_1("Discord Rich Presence: %1", str isDiscordRichPresenceActive);
+isDiscordRichPresenceActive = !(isNil "_richPresenceFunc");
+Info_1("Discord Rich Presence: %1",str isDiscordRichPresenceActive);
 
 //Disables rabbits and snakes, because they cause the log to be filled with "20:06:39 Ref to nonnetwork object Agent 0xf3b4a0c0"
 //Can re-enable them if we find the source of the bug.
@@ -58,8 +58,8 @@ if !(isServer) then {
         call A3A_fnc_addNodesNearMarkers;
     };
 
-    if (!TEH_enableLambs && (isClass (configfile >> "CBA_Extended_EventHandlers")) && (
-        isClass (configfile >> "CfgPatches" >> "lambs_danger"))) then {
+    if (!TEH_enableLambs && (isClass (configFile >> "CBA_Extended_EventHandlers")) && (
+        isClass (configFile >> "CfgPatches" >> "lambs_danger"))) then {
         // disable lambs danger fsm entrypoint
         ["CAManBase", "InitPost", {
             params ["_unit"];
@@ -180,7 +180,7 @@ if (!A3A_hasACE) then {
 };
 
 
-stragglers = creategroup teamPlayer;
+stragglers = createGroup teamPlayer;
 (group player) enableAttack false;
 
 if (isNil "ace_noradio_enabled" or {!ace_noradio_enabled}) then {
@@ -202,7 +202,7 @@ private _loadout =  switch (typeOf player) do {
 
 [player,"spotting"] call A3A_fnc_flagaction;
 
-player setvariable ["compromised",0];
+player setVariable ["compromised",0];
 player addEventHandler ["FiredMan", {
     _player = _this select 0;
     if (captive _player) then {
@@ -219,7 +219,7 @@ player addEventHandler ["FiredMan", {
                 if (_player distance getMarkerPos _city < _size * 1.5) then {
                     [_player,false] remoteExec ["setCaptive",0,_player];
                     _player setCaptive false;
-                    if (vehicle _player != _player) then {
+                    if (!isNull objectParent _player) then {
                         {if (isPlayer _x) then {[_x,false] remoteExec ["setCaptive",0,_x]; _x setCaptive false}} forEach ((assignedCargo (vehicle _player)) + (crew (vehicle _player)) - [player]);
                     };
                 };
@@ -339,7 +339,7 @@ private _blackMarketStock = call A3U_fnc_grabBlackMarketVehicles;
 if ((_blackMarketStock get "ARTILLERY") isNotEqualTo createHashMap) then {
 	player addEventHandler ["GetInMan", {
 		params ["_unit", "_role", "_vehicle"];
-		private _artyTypes = keys (_blackMarketStock get "ARTILLERY");
+		private _artyTypes = keys ((call A3U_fnc_grabBlackMarketVehicles) get "ARTILLERY");
 
 		if ((typeOf _vehicle) in _artyTypes) then {
 			enableEngineArtillery false;
@@ -348,7 +348,7 @@ if ((_blackMarketStock get "ARTILLERY") isNotEqualTo createHashMap) then {
 
 	player addEventHandler ["GetOutMan", {
 		params ["_unit", "_role", "_vehicle"];
-        private _artyTypes = keys (_blackMarketStock get "ARTILLERY");
+        private _artyTypes = keys ((call A3U_fnc_grabBlackMarketVehicles) get "ARTILLERY");
 
 		if ((typeOf _vehicle) in _artyTypes) then {
 			enableEngineArtillery true;
@@ -360,15 +360,15 @@ if(isDiscordRichPresenceActive) then {
 	player addEventHandler ["GetInMan", {
 		params ["_unit", "_role", "_vehicle", "_turret"];
 
-		private _vehicleName = getText (configFile >> "CfgVehicles" >> typeOf _vehicle >> "displayName");
+		private _vehicleName = getText (configOf _vehicle >> "displayName");
 
 		switch (true) do {
 			case (_vehicle isKindOf "StaticWeapon"): {
 				[["UpdateState", format ["Operates %1", _vehicleName]]] call SCRT_fnc_misc_updateRichPresence;
 			};
 			case (_vehicle isKindOf "Air"): {
-				private _isDriver = if ((driver (vehicle player)) isEqualTo player) then {true} else {false};
-				private _isGunner = if ((gunner (vehicle player)) isEqualTo player) then {true} else {false};
+				private _isDriver = (driver (vehicle player)) isEqualTo player;
+				private _isGunner = (gunner (vehicle player)) isEqualTo player;
 
 				switch (true) do {
 					case (_isDriver): {
@@ -383,8 +383,8 @@ if(isDiscordRichPresenceActive) then {
 				};
 			};
 			default {
-				private _isDriver = if ((driver (vehicle player)) isEqualTo player) then {true} else {false};
-				private _isGunner = if ((gunner (vehicle player)) isEqualTo player) then {true} else {false};
+				private _isDriver = (driver (vehicle player)) isEqualTo player;
+				private _isGunner = (gunner (vehicle player)) isEqualTo player;
 
 				switch (true) do {
 					case (_isDriver): {
@@ -433,7 +433,7 @@ player addEventHandler ["HandleRating", {0}];
 //simulates storing of empty magazine by creating one after reload from empty
 player addEventHandler ["Reloaded", { 
     params ["_unit", "_weapon", "_muzzle", "_newMagazine", "_oldMagazine"];
-    private _ammoCapacity = getNumber (configfile >> "CfgMagazines" >> _oldMagazine#0 >> "count");
+    private _ammoCapacity = getNumber (configFile >> "CfgMagazines" >> _oldMagazine#0 >> "count");
     if (_oldMagazine # 1 == 0 && _ammoCapacity > 1) then { player addMagazine[_oldMagazine#0,0]; };
 }];
 
@@ -476,7 +476,8 @@ if !(isPlayer leader group player) then {
 if (isServer || (!isNil "theBoss" && {player isEqualTo theBoss}) || (call BIS_fnc_admin) > 0) then {  // Local Host || Commander || Dedicated Admin
     private _modsAndLoadText = [
         [A3A_hasTFAR || A3A_hasTFARBeta,"TFAR",localize "STR_A3A_initClient_mods_TFAR"],
-        [A3A_hasACRE,"ACRE",localize "STR_A3A_initClient_mods_ACRE"],
+        [A3A_hasACRE && !A3A_hasTRE,"ACRE",localize "STR_A3A_initClient_mods_ACRE"],
+        [A3A_hasTRE,"TRE",localize "STR_A3A_initClient_mods_TRE"],
         [A3A_hasACE,"ACE 3",localize "STR_A3A_initClient_mods_ACE"],
         [A3A_hasACEMedical,"ACE 3 Medical",localize "STR_A3A_initClient_mods_ACEMedical"]
     ] select {_x#0};
@@ -490,7 +491,7 @@ if (isServer || (!isNil "theBoss" && {player isEqualTo theBoss}) || (call BIS_fn
 };
 
 // uh, what's this for exactly? What are we doing that needs the main display?
-waituntil {!isnull (finddisplay 46)};
+waitUntil {!isNull (findDisplay 46)};
 GVAR(keys_battleMenu) = false; //initilize key flags to false
 
 
@@ -634,43 +635,7 @@ if (magRepack) then {
 	[missionNamespace, "paradropAttendants", _paradropAttendants] call BIS_fnc_setServerVariable;
 };
 
-if (saveZeusBuildings) then {
-    Info("Initializing Curator Persistent Save.");
-	{
-		_x addEventHandler ["CuratorObjectPlaced", {
-			params ["_curator", "_entity"];
-			if !(_entity isKindOf "ThingX" || _entity isKindOf "Thing" || _entity isKindOf "Building" || _entity isKindOf "Static") exitWith {};
-			if (_entity isKindOf "Land_Scaffolding_New_F") then {
-				_scaffold = _entity;
-				[_scaffold, [
-					localize "STR_TEH_ACTION_ALIGN_PLATFORMS",                             // Action title
-					{
-						params ["_target", "_caller"];
-						[_target] call A3A_fnc_alignPlatforms;
-					},
-					nil,                                        // Arguments
-					4,                                          // Priority
-					false,                                      // ShowWindow
-					true,                                       // HideOnUse
-					"",                                         // Shortcut
-					"(isPlayer _this) && (_this == vehicle _this)",  // on foot, player only
-					10                                    // Distance to appear
-				]] remoteExec ["addAction", 0, _scaffold];
-			};
-			[_entity] remoteExecCall ["SCRT_fnc_build_saveConstruction", 2];
-		}];
-		_x addEventHandler ["CuratorObjectEdited", {
-			params ["_curator", "_entity"];
-			if !(_entity isKindOf "ThingX" || _entity isKindOf "Thing" || _entity isKindOf "Building" || _entity isKindOf "Static") exitWith {};
-			[_entity] remoteExecCall ["SCRT_fnc_build_updateConstruction", 2];
-		}];
-		_x addEventHandler ["CuratorObjectDeleted", {
-			params ["_curator", "_entity"];
-			if !(_entity isKindOf "ThingX" || _entity isKindOf "Thing" || _entity isKindOf "Building" || _entity isKindOf "Static") exitWith {};
-			[_entity] remoteExecCall ["SCRT_fnc_build_removeConstruction", 2];
-		}];
-	} forEach (allCurators);
-};
+[allCurators] call SCRT_fnc_build_initZeusPersistence;
 
 [allCurators] remoteExecCall ["A3A_fnc_initZeusLogging",0];
 

@@ -2,1579 +2,1579 @@
 		{
 			displayName = __EVAL(formatText ["%1 %2", localize "STR_A3AU_niarms", localize "STR_A3AU_rifles"]);
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\primaryWeapon_ca.paa";
-			ITEM(hlc_rifle_416C, MOD556, 100);
-			ITEM(hlc_rifle_416D10, MOD556, 100);
-			ITEM(hlc_rifle_416D10_geissele, MOD556, 100);
-			ITEM(hlc_rifle_416D10_ptato, MOD556, 100);
-			ITEM(hlc_rifle_416D10_RAHG, MOD556, 100);
-			ITEM(hlc_rifle_416D10_st6, MOD556, 100);
-			ITEM(hlc_rifle_416D10_tan, MOD556, 100);
-			ITEM(hlc_rifle_416D10_wdl, MOD556, 100);
-			ITEM(hlc_rifle_416D10_gl, MODGL556, 100);
-			ITEM(hlc_rifle_416D10C, MOD556, 100);
-			ITEM(hlc_rifle_416D10C_PTC, MOD556, 100);
-			ITEM(hlc_rifle_416D145, MOD556, 100);
-			ITEM(hlc_rifle_416D145_CAG, MOD556, 100);
-			ITEM(hlc_rifle_416D145_tan, MOD556, 100);
-			ITEM(hlc_rifle_416D145_wdl, MOD556, 100);
-			ITEM(hlc_rifle_416D145_gl, MODGL556, 100);
-			ITEM(hlc_rifle_416D145C, MOD556, 100);
-			ITEM(hlc_rifle_416D165, MOD556, 100);
-			ITEM(hlc_rifle_416D165_tan, MOD556, 100);
-			ITEM(hlc_rifle_416D165_wdl, MOD556, 100);
-			ITEM(hlc_rifle_416D165_gl, MODGL556, 100);
-			ITEM(hlc_rifle_416D20, MOD556, 100);
-			ITEM(hlc_rifle_416D20_tan, MOD556, 100);
-			ITEM(hlc_rifle_416D20_wdl, MOD556, 100);
-			ITEM(hlc_rifle_416N, MOD556, 100);
-			ITEM(hlc_rifle_416N_gl, MODGL556, 100);
-			ITEM(hlc_rifle_ACR68_aron, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_Carb_black, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_Carb_green, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_Carb_tan, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_full_black, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_full_green, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_full_tan, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_GL_Carb_black, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_GL_Carb_green, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_GL_Carb_tan, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_GL_mid_black, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_GL_mid_green, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_GL_mid_tan, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_GL_SBR_black, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_GL_SBR_green, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_GL_SBR_tan, MODGL65, 100);
-			ITEM(hlc_rifle_ACR68_MID_black, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_MID_green, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_MID_tan, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_SBR_black, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_SBR_green, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_SBR_tan, MOD65, 100);
-			ITEM(hlc_rifle_ACR68_Squant, MOD65, 100);
-			ITEM(hlc_rifle_ACR_Carb_black, MOD556, 100);
-			ITEM(hlc_rifle_ACR_Carb_green, MOD556, 100);
-			ITEM(hlc_rifle_ACR_Carb_tan, MOD556, 100);
-			ITEM(hlc_rifle_ACR_full_black, MOD556, 100);
-			ITEM(hlc_rifle_ACR_full_green, MOD556, 100);
-			ITEM(hlc_rifle_ACR_full_tan, MOD556, 100);
-			ITEM(hlc_rifle_ACR_GL_Carb_black, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_Carb_green, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_Carb_tan, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_mid_black, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_mid_green, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_mid_tan, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_SBR_black, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_SBR_cliffhanger, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_SBR_green, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_GL_SBR_tan, MODGL556, 100);
-			ITEM(hlc_rifle_ACR_MID_black, MOD556, 100);
-			ITEM(hlc_rifle_ACR_MID_green, MOD556, 100);
-			ITEM(hlc_rifle_ACR_MID_tan, MOD556, 100);
-			ITEM(hlc_rifle_ACR_SBR_black, MOD556, 100);
-			ITEM(hlc_rifle_ACR_SBR_cliffhanger, MOD556, 100);
-			ITEM(hlc_rifle_ACR_SBR_green, MOD556, 100);
-			ITEM(hlc_rifle_ACR_SBR_tan, MOD556, 100);
-			ITEM(hlc_rifle_aek971, OLD545, 100);
-			ITEM(hlc_rifle_aek971_mtk, OLD545, 100);
-			ITEM(hlc_rifle_aek971worn, OLD545, 100);
-			ITEM(hlc_rifle_ak12, MOD545, 100);
-			ITEM(hlc_rifle_ak12GL, MOD545, 100);
-			ITEM(hlc_rifle_ak47, OLD762, 100);
-			ITEM(hlc_rifle_ak74, OLD545, 100);
-			ITEM(hlc_rifle_ak74_dirty, OLD545, 100);
-			ITEM(hlc_rifle_ak74_dirty2, OLD545, 100);
-			ITEM(hlc_rifle_ak74_MTK, OLD545, 100);
-			ITEM(hlc_rifle_ak74m, OLD545, 100);
-			ITEM(hlc_rifle_ak74m_MTK, OLD545, 100);
-			ITEM(hlc_rifle_ak74m_gl, OLDGL545, 100);
-			ITEM(hlc_rifle_akm, OLD762, 100);
-			ITEM(hlc_rifle_akm_MTK, OLD762, 100);
-			ITEM(hlc_rifle_akmgl, OLDGL762, 100);
-			ITEM(hlc_rifle_aks74, OLD545, 100);
-			ITEM(hlc_rifle_aks74_MTK, OLD545, 100);
-			ITEM(hlc_rifle_aks74_GL, OLDGL545, 100);
-			ITEM(hlc_rifle_aks74u, OLD545, 100);
-			ITEM(hlc_rifle_aks74u_MTK, OLD545, 100);
-			ITEM(hlc_rifle_aku12, MOD545, 100);
-			ITEM(hlc_rifle_amt, OLD762, 100);
-			ITEM(hlc_rifle_aug, MOD556, 100);
-			ITEM(hlc_rifle_auga1_b, MOD556, 100);
-			ITEM(hlc_rifle_auga1_t, MOD556, 100);
-			ITEM(hlc_rifle_auga1carb, MOD556, 100);
-			ITEM(hlc_rifle_auga1carb_B, MOD556, 100);
-			ITEM(hlc_rifle_auga1carb_t, MOD556, 100);
-			ITEM(hlc_rifle_auga2, MOD556, 100);
-			ITEM(hlc_rifle_auga2_b, MOD556, 100);
-			ITEM(hlc_rifle_auga2_t, MOD556, 100);
-			ITEM(hlc_rifle_auga2carb, MOD556, 100);
-			ITEM(hlc_rifle_auga2carb_b, MOD556, 100);
-			ITEM(hlc_rifle_auga2carb_t, MOD556, 100);
-			ITEM(hlc_rifle_auga2lsw, MOD556, 100);
-			ITEM(hlc_rifle_auga2lsw_b, MOD556, 100);
-			ITEM(hlc_rifle_auga2lsw_t, MOD556, 100);
-			ITEM(hlc_rifle_auga2para, MOD556, 100);
-			ITEM(hlc_rifle_auga2para_b, MOD556, 100);
-			ITEM(hlc_rifle_auga2para_t, MOD556, 100);
-			ITEM(hlc_rifle_auga3, MOD556, 100);
-			ITEM(hlc_rifle_auga3_b, MOD556, 100);
-			ITEM(hlc_rifle_auga3_bl, MOD556, 100);
-			ITEM(hlc_rifle_auga3_GL, MODGL556, 100);
-			ITEM(hlc_rifle_aughbar, MOD556, 100);
-			ITEM(hlc_rifle_aughbar_B, MOD556, 100);
-			ITEM(hlc_rifle_aughbar_t, MOD556, 100);
-			ITEM(hlc_rifle_augpara, MOD556, 100);
-			ITEM(hlc_rifle_augpara_b, MOD556, 100);
-			ITEM(hlc_rifle_augpara_t, MOD556, 100);
-			ITEM(hlc_rifle_augsr, MOD556, 100);
-			ITEM(hlc_rifle_augsr_b, MOD556, 100);
-			ITEM(hlc_rifle_augsr_t, MOD556, 100);
-			ITEM(hlc_rifle_augsrcarb, MOD556, 100);
-			ITEM(hlc_rifle_augsrcarb_b, MOD556, 100);
-			ITEM(hlc_rifle_augsrcarb_t, MOD556, 100);
-			ITEM(hlc_rifle_augsrhbar, MOD556, 100);
-			ITEM(hlc_rifle_augsrhbar_b, MOD556, 100);
-			ITEM(hlc_rifle_augsrhbar_t, MOD556, 100);
+			ITEM(hlc_rifle_416C, MOD556, 100)
+			ITEM(hlc_rifle_416D10, MOD556, 100)
+			ITEM(hlc_rifle_416D10_geissele, MOD556, 100)
+			ITEM(hlc_rifle_416D10_ptato, MOD556, 100)
+			ITEM(hlc_rifle_416D10_RAHG, MOD556, 100)
+			ITEM(hlc_rifle_416D10_st6, MOD556, 100)
+			ITEM(hlc_rifle_416D10_tan, MOD556, 100)
+			ITEM(hlc_rifle_416D10_wdl, MOD556, 100)
+			ITEM(hlc_rifle_416D10_gl, MODGL556, 100)
+			ITEM(hlc_rifle_416D10C, MOD556, 100)
+			ITEM(hlc_rifle_416D10C_PTC, MOD556, 100)
+			ITEM(hlc_rifle_416D145, MOD556, 100)
+			ITEM(hlc_rifle_416D145_CAG, MOD556, 100)
+			ITEM(hlc_rifle_416D145_tan, MOD556, 100)
+			ITEM(hlc_rifle_416D145_wdl, MOD556, 100)
+			ITEM(hlc_rifle_416D145_gl, MODGL556, 100)
+			ITEM(hlc_rifle_416D145C, MOD556, 100)
+			ITEM(hlc_rifle_416D165, MOD556, 100)
+			ITEM(hlc_rifle_416D165_tan, MOD556, 100)
+			ITEM(hlc_rifle_416D165_wdl, MOD556, 100)
+			ITEM(hlc_rifle_416D165_gl, MODGL556, 100)
+			ITEM(hlc_rifle_416D20, MOD556, 100)
+			ITEM(hlc_rifle_416D20_tan, MOD556, 100)
+			ITEM(hlc_rifle_416D20_wdl, MOD556, 100)
+			ITEM(hlc_rifle_416N, MOD556, 100)
+			ITEM(hlc_rifle_416N_gl, MODGL556, 100)
+			ITEM(hlc_rifle_ACR68_aron, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_Carb_black, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_Carb_green, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_Carb_tan, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_full_black, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_full_green, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_full_tan, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_GL_Carb_black, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_GL_Carb_green, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_GL_Carb_tan, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_GL_mid_black, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_GL_mid_green, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_GL_mid_tan, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_GL_SBR_black, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_GL_SBR_green, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_GL_SBR_tan, MODGL65, 100)
+			ITEM(hlc_rifle_ACR68_MID_black, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_MID_green, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_MID_tan, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_SBR_black, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_SBR_green, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_SBR_tan, MOD65, 100)
+			ITEM(hlc_rifle_ACR68_Squant, MOD65, 100)
+			ITEM(hlc_rifle_ACR_Carb_black, MOD556, 100)
+			ITEM(hlc_rifle_ACR_Carb_green, MOD556, 100)
+			ITEM(hlc_rifle_ACR_Carb_tan, MOD556, 100)
+			ITEM(hlc_rifle_ACR_full_black, MOD556, 100)
+			ITEM(hlc_rifle_ACR_full_green, MOD556, 100)
+			ITEM(hlc_rifle_ACR_full_tan, MOD556, 100)
+			ITEM(hlc_rifle_ACR_GL_Carb_black, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_Carb_green, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_Carb_tan, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_mid_black, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_mid_green, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_mid_tan, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_SBR_black, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_SBR_cliffhanger, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_SBR_green, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_GL_SBR_tan, MODGL556, 100)
+			ITEM(hlc_rifle_ACR_MID_black, MOD556, 100)
+			ITEM(hlc_rifle_ACR_MID_green, MOD556, 100)
+			ITEM(hlc_rifle_ACR_MID_tan, MOD556, 100)
+			ITEM(hlc_rifle_ACR_SBR_black, MOD556, 100)
+			ITEM(hlc_rifle_ACR_SBR_cliffhanger, MOD556, 100)
+			ITEM(hlc_rifle_ACR_SBR_green, MOD556, 100)
+			ITEM(hlc_rifle_ACR_SBR_tan, MOD556, 100)
+			ITEM(hlc_rifle_aek971, OLD545, 100)
+			ITEM(hlc_rifle_aek971_mtk, OLD545, 100)
+			ITEM(hlc_rifle_aek971worn, OLD545, 100)
+			ITEM(hlc_rifle_ak12, MOD545, 100)
+			ITEM(hlc_rifle_ak12GL, MOD545, 100)
+			ITEM(hlc_rifle_ak47, OLD762, 100)
+			ITEM(hlc_rifle_ak74, OLD545, 100)
+			ITEM(hlc_rifle_ak74_dirty, OLD545, 100)
+			ITEM(hlc_rifle_ak74_dirty2, OLD545, 100)
+			ITEM(hlc_rifle_ak74_MTK, OLD545, 100)
+			ITEM(hlc_rifle_ak74m, OLD545, 100)
+			ITEM(hlc_rifle_ak74m_MTK, OLD545, 100)
+			ITEM(hlc_rifle_ak74m_gl, OLDGL545, 100)
+			ITEM(hlc_rifle_akm, OLD762, 100)
+			ITEM(hlc_rifle_akm_MTK, OLD762, 100)
+			ITEM(hlc_rifle_akmgl, OLDGL762, 100)
+			ITEM(hlc_rifle_aks74, OLD545, 100)
+			ITEM(hlc_rifle_aks74_MTK, OLD545, 100)
+			ITEM(hlc_rifle_aks74_GL, OLDGL545, 100)
+			ITEM(hlc_rifle_aks74u, OLD545, 100)
+			ITEM(hlc_rifle_aks74u_MTK, OLD545, 100)
+			ITEM(hlc_rifle_aku12, MOD545, 100)
+			ITEM(hlc_rifle_amt, OLD762, 100)
+			ITEM(hlc_rifle_aug, MOD556, 100)
+			ITEM(hlc_rifle_auga1_b, MOD556, 100)
+			ITEM(hlc_rifle_auga1_t, MOD556, 100)
+			ITEM(hlc_rifle_auga1carb, MOD556, 100)
+			ITEM(hlc_rifle_auga1carb_B, MOD556, 100)
+			ITEM(hlc_rifle_auga1carb_t, MOD556, 100)
+			ITEM(hlc_rifle_auga2, MOD556, 100)
+			ITEM(hlc_rifle_auga2_b, MOD556, 100)
+			ITEM(hlc_rifle_auga2_t, MOD556, 100)
+			ITEM(hlc_rifle_auga2carb, MOD556, 100)
+			ITEM(hlc_rifle_auga2carb_b, MOD556, 100)
+			ITEM(hlc_rifle_auga2carb_t, MOD556, 100)
+			ITEM(hlc_rifle_auga2lsw, MOD556, 100)
+			ITEM(hlc_rifle_auga2lsw_b, MOD556, 100)
+			ITEM(hlc_rifle_auga2lsw_t, MOD556, 100)
+			ITEM(hlc_rifle_auga2para, MOD556, 100)
+			ITEM(hlc_rifle_auga2para_b, MOD556, 100)
+			ITEM(hlc_rifle_auga2para_t, MOD556, 100)
+			ITEM(hlc_rifle_auga3, MOD556, 100)
+			ITEM(hlc_rifle_auga3_b, MOD556, 100)
+			ITEM(hlc_rifle_auga3_bl, MOD556, 100)
+			ITEM(hlc_rifle_auga3_GL, MODGL556, 100)
+			ITEM(hlc_rifle_aughbar, MOD556, 100)
+			ITEM(hlc_rifle_aughbar_B, MOD556, 100)
+			ITEM(hlc_rifle_aughbar_t, MOD556, 100)
+			ITEM(hlc_rifle_augpara, MOD556, 100)
+			ITEM(hlc_rifle_augpara_b, MOD556, 100)
+			ITEM(hlc_rifle_augpara_t, MOD556, 100)
+			ITEM(hlc_rifle_augsr, MOD556, 100)
+			ITEM(hlc_rifle_augsr_b, MOD556, 100)
+			ITEM(hlc_rifle_augsr_t, MOD556, 100)
+			ITEM(hlc_rifle_augsrcarb, MOD556, 100)
+			ITEM(hlc_rifle_augsrcarb_b, MOD556, 100)
+			ITEM(hlc_rifle_augsrcarb_t, MOD556, 100)
+			ITEM(hlc_rifle_augsrhbar, MOD556, 100)
+			ITEM(hlc_rifle_augsrhbar_b, MOD556, 100)
+			ITEM(hlc_rifle_augsrhbar_t, MOD556, 100)
 
-			ITEM(hlc_rifle_BAB, MOD556, 100);
-			ITEM(hlc_rifle_bcmblackjack, MOD556, 100);
-			ITEM(hlc_rifle_bcmjack, MOD556, 100);
-			ITEM(hlc_rifle_Bushmaster300, MOD762, 100);
-			ITEM(hlc_rifle_c1A1, OLD762, 100);
-			ITEM(hlc_rifle_C2A1, OLD762, 100);
-			ITEM(hlc_wp_C7, OLD556, 100);
-			ITEM(HLC_wp_C7_M203, OLDGL556, 100);
-			ITEM(hlc_wp_C8, OLD556, 100);
-			ITEM(hlc_wp_C8_M203, OLDGL556, 100);
-			ITEM(hlc_rifle_CQBR, OLD556, 100);
-			ITEM(hlc_rifle_FAL5000, OLD762, 100);
-			ITEM(hlc_rifle_FAL5061, OLD762, 100);
-			ITEM(hlc_rifle_falosw, OLD762, 100);
-			ITEM(hlc_rifle_G36A1, MOD556, 100);
-			ITEM(hlc_rifle_G36A1AG36, MOD556, 100);
-			ITEM(hlc_rifle_G36C, MOD556, 100);
-			ITEM(hlc_rifle_G36CMLIC, MOD556, 100);
-			ITEM(hlc_rifle_G36CTac, MOD556, 100);
-			ITEM(hlc_rifle_G36CV, MOD556, 100);
-			ITEM(hlc_rifle_G36E1, MOD556, 100);
-			ITEM(hlc_rifle_G36E1AG36, MOD556, 100);
-			ITEM(hlc_rifle_G36E1AG36_Romi, MOD556, 100);
-			ITEM(hlc_rifle_G36KA1, MOD556, 100);
-			ITEM(hlc_rifle_G36KA1KSK, MOD556, 100);
-			ITEM(hlc_rifle_G36KE1, MOD556, 100);
-			ITEM(hlc_rifle_G36KMLIC, MOD556, 100);
-			ITEM(HLC_Rifle_G36KSKAG36, MOD556, 100);
-			ITEM(hlc_rifle_g36KTac, MOD556, 100);
-			ITEM(hlc_rifle_G36KV, MOD556, 100);
-			ITEM(hlc_rifle_G36MLIAG36, MOD556, 100);
-			ITEM(hlc_rifle_G36MLIC, MOD556, 100);
-			ITEM(hlc_rifle_G36TAC, MOD556, 100);
-			ITEM(hlc_rifle_G36V, MOD556, 100);
-			ITEM(hlc_rifle_G36VAG36, MOD556, 100);
-			ITEM(hlc_rifle_g3a3, OLD762, 100);
-			ITEM(hlc_rifle_g3a3ris, OLD762 * RAIL * RAIL, 100);
-			ITEM(hlc_rifle_g3a3v, OLD762, 100);
-			ITEM(hlc_rifle_g3a3vris, OLD762 * RAIL, 100);
-			ITEM(hlc_rifle_g3ka4, OLD762, 100);
-			ITEM(HLC_Rifle_g3ka4_GL, OLDGL762, 100);
-			ITEM(hlc_rifle_hk33a2, MOD556, 100);
-			ITEM(hlc_rifle_hk33a2RIS, MOD556, 100);
-			ITEM(hlc_rifle_hk33a2RIS_GL, MODGL556, 100);
-			ITEM(hlc_rifle_hk33ka3, MOD556, 100);
+			ITEM(hlc_rifle_BAB, MOD556, 100)
+			ITEM(hlc_rifle_bcmblackjack, MOD556, 100)
+			ITEM(hlc_rifle_bcmjack, MOD556, 100)
+			ITEM(hlc_rifle_Bushmaster300, MOD762, 100)
+			ITEM(hlc_rifle_c1A1, OLD762, 100)
+			ITEM(hlc_rifle_C2A1, OLD762, 100)
+			ITEM(hlc_wp_C7, OLD556, 100)
+			ITEM(HLC_wp_C7_M203, OLDGL556, 100)
+			ITEM(hlc_wp_C8, OLD556, 100)
+			ITEM(hlc_wp_C8_M203, OLDGL556, 100)
+			ITEM(hlc_rifle_CQBR, OLD556, 100)
+			ITEM(hlc_rifle_FAL5000, OLD762, 100)
+			ITEM(hlc_rifle_FAL5061, OLD762, 100)
+			ITEM(hlc_rifle_falosw, OLD762, 100)
+			ITEM(hlc_rifle_G36A1, MOD556, 100)
+			ITEM(hlc_rifle_G36A1AG36, MOD556, 100)
+			ITEM(hlc_rifle_G36C, MOD556, 100)
+			ITEM(hlc_rifle_G36CMLIC, MOD556, 100)
+			ITEM(hlc_rifle_G36CTac, MOD556, 100)
+			ITEM(hlc_rifle_G36CV, MOD556, 100)
+			ITEM(hlc_rifle_G36E1, MOD556, 100)
+			ITEM(hlc_rifle_G36E1AG36, MOD556, 100)
+			ITEM(hlc_rifle_G36E1AG36_Romi, MOD556, 100)
+			ITEM(hlc_rifle_G36KA1, MOD556, 100)
+			ITEM(hlc_rifle_G36KA1KSK, MOD556, 100)
+			ITEM(hlc_rifle_G36KE1, MOD556, 100)
+			ITEM(hlc_rifle_G36KMLIC, MOD556, 100)
+			ITEM(HLC_Rifle_G36KSKAG36, MOD556, 100)
+			ITEM(hlc_rifle_g36KTac, MOD556, 100)
+			ITEM(hlc_rifle_G36KV, MOD556, 100)
+			ITEM(hlc_rifle_G36MLIAG36, MOD556, 100)
+			ITEM(hlc_rifle_G36MLIC, MOD556, 100)
+			ITEM(hlc_rifle_G36TAC, MOD556, 100)
+			ITEM(hlc_rifle_G36V, MOD556, 100)
+			ITEM(hlc_rifle_G36VAG36, MOD556, 100)
+			ITEM(hlc_rifle_g3a3, OLD762, 100)
+			ITEM(hlc_rifle_g3a3ris, OLD762 * RAIL * RAIL, 100)
+			ITEM(hlc_rifle_g3a3v, OLD762, 100)
+			ITEM(hlc_rifle_g3a3vris, OLD762 * RAIL, 100)
+			ITEM(hlc_rifle_g3ka4, OLD762, 100)
+			ITEM(HLC_Rifle_g3ka4_GL, OLDGL762, 100)
+			ITEM(hlc_rifle_hk33a2, MOD556, 100)
+			ITEM(hlc_rifle_hk33a2RIS, MOD556, 100)
+			ITEM(hlc_rifle_hk33a2RIS_GL, MODGL556, 100)
+			ITEM(hlc_rifle_hk33ka3, MOD556, 100)
 
-			ITEM(hlc_rifle_hk53, MOD556, 100);
-			ITEM(hlc_rifle_hk53RAS, MOD556, 100);
-			ITEM(hlc_rifle_honeybase, MOD556, 100);
-			ITEM(hlc_rifle_L1A1SLR, OLD762, 100);
-
-
-			ITEM(hlc_rifle_LAR, OLD762, 100);
-
-			ITEM(hlc_wp_M16A1, OLD556, 100);
-			ITEM(hlc_wp_m16A2_Early, OLD556, 100);
-			ITEM(hlc_rifle_M16A1_m203, OLDGL556, 100);
+			ITEM(hlc_rifle_hk53, MOD556, 100)
+			ITEM(hlc_rifle_hk53RAS, MOD556, 100)
+			ITEM(hlc_rifle_honeybase, MOD556, 100)
+			ITEM(hlc_rifle_L1A1SLR, OLD762, 100)
 
 
-			ITEM(hlc_rifle_m203, OLDGL556, 100);
-			ITEM(hlc_rifle_M21, OLD762, 100);
-			ITEM(hlc_rifle_M27IAR, MOD556, 100);
-			ITEM(hlc_rifle_M4, OLD556, 100);
-			ITEM(hlc_wp_M4, OLD556, 100);
-			ITEM(hlc_wp_M4_M203, OLDGL556, 100);
-			ITEM(hlc_rifle_M4a1carryhandle, OLD556, 100);
-			ITEM(hlc_rifle_m4m203, OLD556, 100);
+			ITEM(hlc_rifle_LAR, OLD762, 100)
 
-			ITEM(hlc_rifle_mk18mod0, MOD556, 100);
-			ITEM(hlc_wp_mod653, MOD556, 100);
-			ITEM(hlc_wp_mod723, MOD556, 100);
-			ITEM(hlc_wp_mod723_delta, MOD556, 100);
-			ITEM(hlc_wp_mod727, MOD556, 100);
-			ITEM(hlc_wp_mod727_M203, MODGL556, 100);
-			ITEM(hlc_wp_mod727_SF, MOD556, 100);
-			ITEM(hlc_wp_mod733, MOD556, 100);
-			ITEM(hlc_wp_mod733_Late, MOD556, 100);
-			ITEM(hlc_rifle_osw_GL, OLDGL762, 100);
-
-			ITEM(hlc_rifle_RK62, OLD762, 100);
-			ITEM(hlc_rifle_RU556, MOD556, 100);
-			ITEM(hlc_rifle_RU5562, MOD556, 100);
-			ITEM(hlc_rifle_saiga12k, 1000, 100);
-			ITEM(hlc_rifle_SAMR, OLD556, 100);
-			ITEM(hlc_rifle_samr2, OLD556, 100);
+			ITEM(hlc_wp_M16A1, OLD556, 100)
+			ITEM(hlc_wp_m16A2_Early, OLD556, 100)
+			ITEM(hlc_rifle_M16A1_m203, OLDGL556, 100)
 
 
-			ITEM(hlc_WP_SCARH_CQC, MOD762, 100);
-			ITEM(hlc_wp_SCARH_CQC_Blk, MOD762, 100);
-			ITEM(hlc_wp_SCARH_CQC_camo, MOD762, 100);
-			ITEM(hlc_wp_SCARH_cqc_EGLM, MODGL762, 100);
-			ITEM(hlc_wp_SCARH_CQC_EGLM_Blk, MODGL762, 100);
-			ITEM(hlc_wp_SCARH_CQC_EGLM_camo, MODGL762, 100);
-			ITEM(hlc_wp_SCARH_CQC_SRX, MOD762, 100);
-			ITEM(hlc_wp_SCARH_CQC_SRX_Blk, MOD762, 100);
-			ITEM(hlc_wp_SCARH_CQC_SRX_camo, MOD762, 100);
-			ITEM(hlc_wp_SCARH_CQC_SRX_tranoflage, MOD762, 100);
-			ITEM(hlc_wp_SCARH_STD, MOD762, 100);
-			ITEM(hlc_wp_SCARH_STD_Blk, MOD762, 100);
-			ITEM(hlc_wp_SCARH_STD_camo, MOD762, 100);
-			ITEM(hlc_wp_SCARH_STD_EGLM, MODGL762, 100);
-			ITEM(hlc_wp_SCARH_STD_EGLM_Blk, MODGL762, 100);
-			ITEM(hlc_wp_SCARH_STD_EGLM_camo, MODGL762, 100);
-			ITEM(hlc_wp_SCARH_STD_SRX, MOD762, 100);
-			ITEM(hlc_wp_SCARH_STD_SRX_Blk, MOD762, 100);
-			ITEM(hlc_wp_SCARH_STD_SRX_camo, MOD762, 100);
-			ITEM(hlc_WP_SCARL_CQC, MOD556, 100);
-			ITEM(hlc_WP_SCARL_CQC_300AAC, MOD556, 100);
-			ITEM(hlc_wp_SCARL_CQC_300AAC_Blk, MOD556, 100);
-			ITEM(hlc_wp_SCARL_CQC_300AAC_camo, MOD556, 100);
-			ITEM(hlc_wp_SCARL_CQC_300AAC_EGLM, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_CQC_300AAC_EGLM_Blk, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_CQC_300AAC_EGLM_camo, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_CQC_Blk, MOD556, 100);
-			ITEM(hlc_wp_SCARL_CQC_camo, MOD556, 100);
-			ITEM(hlc_wp_SCARL_CQC_EGLM, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_CQC_EGLM_Blk, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_CQC_EGLM_camo, MODGL556, 100);
+			ITEM(hlc_rifle_m203, OLDGL556, 100)
+			ITEM(hlc_rifle_M21, OLD762, 100)
+			ITEM(hlc_rifle_M27IAR, MOD556, 100)
+			ITEM(hlc_rifle_M4, OLD556, 100)
+			ITEM(hlc_wp_M4, OLD556, 100)
+			ITEM(hlc_wp_M4_M203, OLDGL556, 100)
+			ITEM(hlc_rifle_M4a1carryhandle, OLD556, 100)
+			ITEM(hlc_rifle_m4m203, OLD556, 100)
 
-			ITEM(hlc_wp_SCARL_STD, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_Blk, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_camo, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_EGLM, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_EGLM_Blk, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_EGLM_camo, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_SRX, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_SRX_Blk, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_SRX_camo, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_300AAC_SRX_muddy, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_blk, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_camo, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_EGLM, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_STD_EGLM_Blk, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_STD_EGLM_camo, MODGL556, 100);
-			ITEM(hlc_wp_SCARL_STD_SRX, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_SRX_Blk, MOD556, 100);
-			ITEM(hlc_wp_SCARL_STD_SRX_camo, MOD556, 100);
-			ITEM(hlc_rifle_SG550, MOD556, 100);
-			ITEM(hlc_rifle_SG550_RIS, MOD556, 100);
-			ITEM(hlc_rifle_SG550_TAC, MOD556, 100);
-			ITEM(hlc_rifle_SG550_TAC_GL, MODGL556, 100);
-			ITEM(hlc_rifle_SG550_GL, MODGL556, 100);
-			ITEM(hlc_rifle_SG551LB, MOD556, 100);
-			ITEM(hlc_rifle_SG551LB_RIS, MOD556, 100);
-			ITEM(hlc_rifle_SG551LB_TAC, MOD556, 100);
-			ITEM(hlc_rifle_SG551LB_TAC_GL, MODGL556, 100);
-			ITEM(hlc_rifle_SG551SB, MOD556, 100);
-			ITEM(hlc_rifle_SG551SB_RIS, MOD556, 100);
-			ITEM(hlc_rifle_SG551SB_TAC, MOD556, 100);
-			ITEM(hlc_rifle_SG551SB_TAC_GL, MODGL556, 100);
-			ITEM(hlc_rifle_SG553LB, MOD556, 100);
-			ITEM(hlc_rifle_SG553LB_RIS, MOD556, 100);
-			ITEM(hlc_rifle_SG553LB_TAC, MOD556, 100);
-			ITEM(hlc_rifle_sg553RLB, MOD762, 100);
-			ITEM(hlc_rifle_sg553RLB_TAC, MOD762, 100);
-			ITEM(hlc_rifle_sg553RSB, MOD762, 100);
-			ITEM(hlc_rifle_sg553RSB_TAC, MOD762, 100);
-			ITEM(hlc_rifle_SG553SB, MOD556, 100);
-			ITEM(hlc_rifle_SG553SB_RIS, MOD556, 100);
-			ITEM(hlc_rifle_SG553SB_TAC, MOD556, 100);
-			ITEM(hlc_rifle_sig5104, OLD762, 100);
-			ITEM(hlc_rifle_SLR, OLD762, 100);
-			ITEM(hlc_rifle_slr107u, OLD762, 100);
-			ITEM(hlc_rifle_slr107u_MTK, OLD762, 100);
-			ITEM(hlc_rifle_SLRchopmod, OLD762, 100);
+			ITEM(hlc_rifle_mk18mod0, MOD556, 100)
+			ITEM(hlc_wp_mod653, MOD556, 100)
+			ITEM(hlc_wp_mod723, MOD556, 100)
+			ITEM(hlc_wp_mod723_delta, MOD556, 100)
+			ITEM(hlc_wp_mod727, MOD556, 100)
+			ITEM(hlc_wp_mod727_M203, MODGL556, 100)
+			ITEM(hlc_wp_mod727_SF, MOD556, 100)
+			ITEM(hlc_wp_mod733, MOD556, 100)
+			ITEM(hlc_wp_mod733_Late, MOD556, 100)
+			ITEM(hlc_rifle_osw_GL, OLDGL762, 100)
 
-			ITEM(hlc_rifle_STG58F, OLD762, 100);
-			ITEM(hlc_rifle_STGW57, OLD762, 100);
-			ITEM(hlc_rifle_STGW57_RG, OLD762, 100);
-			ITEM(hlc_rifle_stgw57_commando, OLD762, 100);
-			ITEM(hlc_rifle_stgw57_RIS, OLD762 * RAIL, 100);
-			ITEM(hlc_rifle_stgw57_RIS_RG, OLD762 * RAIL, 100);
-			ITEM(hlc_rifle_vendimus, MOD762, 100);
-			ITEM(hlc_wp_XM16E1, OLD556, 100);
-			ITEM(hlc_wp_XM177E1, OLD556, 100);
-			ITEM(hlc_wp_XM177E2, OLD556, 100);
-			ITEM(hlc_wp_XM177E2_M203, OLDGL556, 100);
-			ITEM(HLC_rifle_XM8_Carbine, MOD556, 100);
-			ITEM(HLC_rifle_XM8_Carbine_Fish, MOD556, 100);
-			ITEM(HLC_rifle_XM8_Carbine_GL, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_Carbine_GL_green, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_Carbine_GL_OD, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_Carbine_GL_Tan, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_Carbine_Green, MOD556, 100);
-			ITEM(HLC_rifle_XM8_Carbine_OD, MOD556, 100);
-			ITEM(HLC_rifle_XM8_Carbine_Tan, MOD556, 100);
+			ITEM(hlc_rifle_RK62, OLD762, 100)
+			ITEM(hlc_rifle_RU556, MOD556, 100)
+			ITEM(hlc_rifle_RU5562, MOD556, 100)
+			ITEM(hlc_rifle_saiga12k, 1000, 100)
+			ITEM(hlc_rifle_SAMR, OLD556, 100)
+			ITEM(hlc_rifle_samr2, OLD556, 100)
 
 
-			ITEM(HLC_Rifle_XM8_MWSF_Carbine, MOD556, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_Carbine_GL, MODGL556, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_Carbine_GL_Green, MODGL556, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_Carbine_GL_OD, MODGL556, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_Carbine_GL_Tan, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_MWSF_Carbine_Green, MOD556, 100);
-			ITEM(HLC_rifle_XM8_MWSF_Carbine_OD, MOD556, 100);
-			ITEM(HLC_rifle_XM8_MWSF_Carbine_Tan, MOD556, 100);
+			ITEM(hlc_WP_SCARH_CQC, MOD762, 100)
+			ITEM(hlc_wp_SCARH_CQC_Blk, MOD762, 100)
+			ITEM(hlc_wp_SCARH_CQC_camo, MOD762, 100)
+			ITEM(hlc_wp_SCARH_cqc_EGLM, MODGL762, 100)
+			ITEM(hlc_wp_SCARH_CQC_EGLM_Blk, MODGL762, 100)
+			ITEM(hlc_wp_SCARH_CQC_EGLM_camo, MODGL762, 100)
+			ITEM(hlc_wp_SCARH_CQC_SRX, MOD762, 100)
+			ITEM(hlc_wp_SCARH_CQC_SRX_Blk, MOD762, 100)
+			ITEM(hlc_wp_SCARH_CQC_SRX_camo, MOD762, 100)
+			ITEM(hlc_wp_SCARH_CQC_SRX_tranoflage, MOD762, 100)
+			ITEM(hlc_wp_SCARH_STD, MOD762, 100)
+			ITEM(hlc_wp_SCARH_STD_Blk, MOD762, 100)
+			ITEM(hlc_wp_SCARH_STD_camo, MOD762, 100)
+			ITEM(hlc_wp_SCARH_STD_EGLM, MODGL762, 100)
+			ITEM(hlc_wp_SCARH_STD_EGLM_Blk, MODGL762, 100)
+			ITEM(hlc_wp_SCARH_STD_EGLM_camo, MODGL762, 100)
+			ITEM(hlc_wp_SCARH_STD_SRX, MOD762, 100)
+			ITEM(hlc_wp_SCARH_STD_SRX_Blk, MOD762, 100)
+			ITEM(hlc_wp_SCARH_STD_SRX_camo, MOD762, 100)
+			ITEM(hlc_WP_SCARL_CQC, MOD556, 100)
+			ITEM(hlc_WP_SCARL_CQC_300AAC, MOD556, 100)
+			ITEM(hlc_wp_SCARL_CQC_300AAC_Blk, MOD556, 100)
+			ITEM(hlc_wp_SCARL_CQC_300AAC_camo, MOD556, 100)
+			ITEM(hlc_wp_SCARL_CQC_300AAC_EGLM, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_CQC_300AAC_EGLM_Blk, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_CQC_300AAC_EGLM_camo, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_CQC_Blk, MOD556, 100)
+			ITEM(hlc_wp_SCARL_CQC_camo, MOD556, 100)
+			ITEM(hlc_wp_SCARL_CQC_EGLM, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_CQC_EGLM_Blk, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_CQC_EGLM_camo, MODGL556, 100)
+
+			ITEM(hlc_wp_SCARL_STD, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_Blk, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_camo, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_EGLM, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_EGLM_Blk, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_EGLM_camo, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_SRX, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_SRX_Blk, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_SRX_camo, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_300AAC_SRX_muddy, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_blk, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_camo, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_EGLM, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_STD_EGLM_Blk, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_STD_EGLM_camo, MODGL556, 100)
+			ITEM(hlc_wp_SCARL_STD_SRX, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_SRX_Blk, MOD556, 100)
+			ITEM(hlc_wp_SCARL_STD_SRX_camo, MOD556, 100)
+			ITEM(hlc_rifle_SG550, MOD556, 100)
+			ITEM(hlc_rifle_SG550_RIS, MOD556, 100)
+			ITEM(hlc_rifle_SG550_TAC, MOD556, 100)
+			ITEM(hlc_rifle_SG550_TAC_GL, MODGL556, 100)
+			ITEM(hlc_rifle_SG550_GL, MODGL556, 100)
+			ITEM(hlc_rifle_SG551LB, MOD556, 100)
+			ITEM(hlc_rifle_SG551LB_RIS, MOD556, 100)
+			ITEM(hlc_rifle_SG551LB_TAC, MOD556, 100)
+			ITEM(hlc_rifle_SG551LB_TAC_GL, MODGL556, 100)
+			ITEM(hlc_rifle_SG551SB, MOD556, 100)
+			ITEM(hlc_rifle_SG551SB_RIS, MOD556, 100)
+			ITEM(hlc_rifle_SG551SB_TAC, MOD556, 100)
+			ITEM(hlc_rifle_SG551SB_TAC_GL, MODGL556, 100)
+			ITEM(hlc_rifle_SG553LB, MOD556, 100)
+			ITEM(hlc_rifle_SG553LB_RIS, MOD556, 100)
+			ITEM(hlc_rifle_SG553LB_TAC, MOD556, 100)
+			ITEM(hlc_rifle_sg553RLB, MOD762, 100)
+			ITEM(hlc_rifle_sg553RLB_TAC, MOD762, 100)
+			ITEM(hlc_rifle_sg553RSB, MOD762, 100)
+			ITEM(hlc_rifle_sg553RSB_TAC, MOD762, 100)
+			ITEM(hlc_rifle_SG553SB, MOD556, 100)
+			ITEM(hlc_rifle_SG553SB_RIS, MOD556, 100)
+			ITEM(hlc_rifle_SG553SB_TAC, MOD556, 100)
+			ITEM(hlc_rifle_sig5104, OLD762, 100)
+			ITEM(hlc_rifle_SLR, OLD762, 100)
+			ITEM(hlc_rifle_slr107u, OLD762, 100)
+			ITEM(hlc_rifle_slr107u_MTK, OLD762, 100)
+			ITEM(hlc_rifle_SLRchopmod, OLD762, 100)
+
+			ITEM(hlc_rifle_STG58F, OLD762, 100)
+			ITEM(hlc_rifle_STGW57, OLD762, 100)
+			ITEM(hlc_rifle_STGW57_RG, OLD762, 100)
+			ITEM(hlc_rifle_stgw57_commando, OLD762, 100)
+			ITEM(hlc_rifle_stgw57_RIS, OLD762 * RAIL, 100)
+			ITEM(hlc_rifle_stgw57_RIS_RG, OLD762 * RAIL, 100)
+			ITEM(hlc_rifle_vendimus, MOD762, 100)
+			ITEM(hlc_wp_XM16E1, OLD556, 100)
+			ITEM(hlc_wp_XM177E1, OLD556, 100)
+			ITEM(hlc_wp_XM177E2, OLD556, 100)
+			ITEM(hlc_wp_XM177E2_M203, OLDGL556, 100)
+			ITEM(HLC_rifle_XM8_Carbine, MOD556, 100)
+			ITEM(HLC_rifle_XM8_Carbine_Fish, MOD556, 100)
+			ITEM(HLC_rifle_XM8_Carbine_GL, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_Carbine_GL_green, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_Carbine_GL_OD, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_Carbine_GL_Tan, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_Carbine_Green, MOD556, 100)
+			ITEM(HLC_rifle_XM8_Carbine_OD, MOD556, 100)
+			ITEM(HLC_rifle_XM8_Carbine_Tan, MOD556, 100)
 
 
-			ITEM(HLC_Rifle_XM8_Proto_Carbine, MOD556, 100);
-			ITEM(HLC_rifle_XM8_Proto_Carbine_GL, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_Proto_Carbine_GL_Green, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_Proto_Carbine_GL_OD, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_Proto_Carbine_GL_Tan, MODGL556, 100);
-			ITEM(HLC_rifle_XM8_Proto_Carbine_Green, MOD556, 100);
-			ITEM(HLC_rifle_XM8_Proto_Carbine_OD, MOD556, 100);
-			ITEM(HLC_rifle_XM8_Proto_Carbine_Tan, MOD556, 100);
+			ITEM(HLC_Rifle_XM8_MWSF_Carbine, MOD556, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_Carbine_GL, MODGL556, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_Carbine_GL_Green, MODGL556, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_Carbine_GL_OD, MODGL556, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_Carbine_GL_Tan, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_MWSF_Carbine_Green, MOD556, 100)
+			ITEM(HLC_rifle_XM8_MWSF_Carbine_OD, MOD556, 100)
+			ITEM(HLC_rifle_XM8_MWSF_Carbine_Tan, MOD556, 100)
+
+
+			ITEM(HLC_Rifle_XM8_Proto_Carbine, MOD556, 100)
+			ITEM(HLC_rifle_XM8_Proto_Carbine_GL, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_Proto_Carbine_GL_Green, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_Proto_Carbine_GL_OD, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_Proto_Carbine_GL_Tan, MODGL556, 100)
+			ITEM(HLC_rifle_XM8_Proto_Carbine_Green, MOD556, 100)
+			ITEM(HLC_rifle_XM8_Proto_Carbine_OD, MOD556, 100)
+			ITEM(HLC_rifle_XM8_Proto_Carbine_Tan, MOD556, 100)
 		};
 		class sniperRiflesNIArms 
 		{
 			displayName = __EVAL(formatText ["%1 %2", localize "STR_A3AU_niarms", localize "STR_A3AU_sniperRifles"]);
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\primaryWeapon_ca.paa";
-			ITEM(hlc_rifle_M1903A1_unertl, OLD762, RIFLE_STOCK); // hlc_5rnd_3006_1903
-			ITEM(hlc_rifle_M1903A1, OLD762 * 2, 100);
-			ITEM(hlc_rifle_M1903A1OMR, OLD762 * 2, 100);
-			ITEM(hlc_rifle_g3sg1, OLD762 * 2, 100);
-			ITEM(hlc_rifle_g3sg1ris, OLD762 * RAIL * 2, 100);
-			ITEM(hlc_WP_SSR, MOD762 * 2, 100);
-			ITEM(hlc_wp_SSR_Blk, MOD762 * 2, 100);
-			ITEM(hlc_wp_SSR_camo, MOD762 * 2, 100);
-			ITEM(hlc_rifle_FN3011, MOD762 * 2, 100);
-			ITEM(hlc_rifle_FN3011_WDL, MOD762 * 2, 100);
-			ITEM(hlc_rifle_FN3011Lynx, MOD762 * 2, 100);
-			ITEM(hlc_rifle_FN3011Modern, MOD762 * 2, 100);
-			ITEM(hlc_rifle_FN3011Modern_camo, MOD762 * 2, 100);
-			ITEM(hlc_rifle_FN3011Tactical, MOD762 * 2, 100);
-			ITEM(hlc_rifle_FN3011Tactical_green, MOD762 * 2, 100);
-			ITEM(hlc_rifle_FN3011Tactical_grey, MOD762 * 2, 100);
-			ITEM(hlc_rifle_awcovert, MOD762 * 2, 100);
-			ITEM(hlc_rifle_awcovert_BL, MOD762 * 2, 100);
-			ITEM(hlc_rifle_awcovert_FDE, MOD762 * 2, 100);
-			ITEM(hlc_rifle_awmagnum, MOD762 * 2, 100);
-			ITEM(hlc_rifle_awmagnum_BL, MOD762 * 2, 100);
-			ITEM(hlc_rifle_awmagnum_FDE, MOD762 * 2, 100);
-			ITEM(hlc_rifle_SG550Sniper, MOD556, RIFLE_STOCK);
-			ITEM(hlc_rifle_SG550Sniper_RIS, MOD556, RIFLE_STOCK);
-			ITEM(hlc_WP_SCARH_DMR, MOD762 * 2, 100);
-			ITEM(hlc_wp_SCARH_DMR_Blk, MOD762 * 2, 100);
-			ITEM(hlc_wp_SCARH_DMR_camo, MOD762 * 2, 100);
-			ITEM(hlc_WP_SCARL_DMR, MOD556 * 2, 100);
-			ITEM(hlc_wp_SCARL_DMR_Blk, MOD556 * 2, 100);
-			ITEM(hlc_wp_SCARL_DMR_camo, MOD556 * 2, 100);
-			ITEM(hlc_rifle_XM8_DMAR, MOD556 * 2, 100);
-			ITEM(HLC_rifle_XM8_DMAR_Custom, MOD556 * 2, 100);
-			ITEM(HLC_rifle_XM8_DMAR_Green, MOD556 * 2, 100);
-			ITEM(HLC_rifle_XM8_DMAR_OD, MOD556 * 2, 100);
-			ITEM(HLC_rifle_XM8_DMAR_Tan, MOD556 * 2, 100);
-			ITEM(hlc_rifle_M14, OLD762 * 2, 100);
-			ITEM(hlc_rifle_m14dmr, OLD762 * 2, 100);
-			ITEM(hlc_rifle_XM8_MWSF_DMAR, MOD556 * 2, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_DMAR_Green, MOD556 * 2, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_DMAR_OD, MOD556 * 2, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_DMAR_Tan, MOD556 * 2, 100);
-			ITEM(hlc_rifle_XM8_Proto_DMAR, MOD556 * 2, 100);
-			ITEM(HLC_rifle_XM8_Proto_DMAR_Green, MOD556 * 2, 100);
-			ITEM(HLC_rifle_XM8_Proto_DMAR_OD, MOD556 * 2, 100);
-			ITEM(HLC_rifle_XM8_Proto_DMAR_Tan, MOD556 * 2, 100);
-			ITEM(hlc_rifle_psg1, OLD762 * 2, 100);
-			ITEM(hlc_rifle_PSG1A1_RIS, OLD762 * RAIL * 2, 100);
-			ITEM(hlc_rifle_psg1A1, OLD762 * 2, 100);
+			ITEM(hlc_rifle_M1903A1_unertl, OLD762, RIFLE_STOCK) // hlc_5rnd_3006_1903
+			ITEM(hlc_rifle_M1903A1, OLD762 * 2, 100)
+			ITEM(hlc_rifle_M1903A1OMR, OLD762 * 2, 100)
+			ITEM(hlc_rifle_g3sg1, OLD762 * 2, 100)
+			ITEM(hlc_rifle_g3sg1ris, OLD762 * RAIL * 2, 100)
+			ITEM(hlc_WP_SSR, MOD762 * 2, 100)
+			ITEM(hlc_wp_SSR_Blk, MOD762 * 2, 100)
+			ITEM(hlc_wp_SSR_camo, MOD762 * 2, 100)
+			ITEM(hlc_rifle_FN3011, MOD762 * 2, 100)
+			ITEM(hlc_rifle_FN3011_WDL, MOD762 * 2, 100)
+			ITEM(hlc_rifle_FN3011Lynx, MOD762 * 2, 100)
+			ITEM(hlc_rifle_FN3011Modern, MOD762 * 2, 100)
+			ITEM(hlc_rifle_FN3011Modern_camo, MOD762 * 2, 100)
+			ITEM(hlc_rifle_FN3011Tactical, MOD762 * 2, 100)
+			ITEM(hlc_rifle_FN3011Tactical_green, MOD762 * 2, 100)
+			ITEM(hlc_rifle_FN3011Tactical_grey, MOD762 * 2, 100)
+			ITEM(hlc_rifle_awcovert, MOD762 * 2, 100)
+			ITEM(hlc_rifle_awcovert_BL, MOD762 * 2, 100)
+			ITEM(hlc_rifle_awcovert_FDE, MOD762 * 2, 100)
+			ITEM(hlc_rifle_awmagnum, MOD762 * 2, 100)
+			ITEM(hlc_rifle_awmagnum_BL, MOD762 * 2, 100)
+			ITEM(hlc_rifle_awmagnum_FDE, MOD762 * 2, 100)
+			ITEM(hlc_rifle_SG550Sniper, MOD556, RIFLE_STOCK)
+			ITEM(hlc_rifle_SG550Sniper_RIS, MOD556, RIFLE_STOCK)
+			ITEM(hlc_WP_SCARH_DMR, MOD762 * 2, 100)
+			ITEM(hlc_wp_SCARH_DMR_Blk, MOD762 * 2, 100)
+			ITEM(hlc_wp_SCARH_DMR_camo, MOD762 * 2, 100)
+			ITEM(hlc_WP_SCARL_DMR, MOD556 * 2, 100)
+			ITEM(hlc_wp_SCARL_DMR_Blk, MOD556 * 2, 100)
+			ITEM(hlc_wp_SCARL_DMR_camo, MOD556 * 2, 100)
+			ITEM(hlc_rifle_XM8_DMAR, MOD556 * 2, 100)
+			ITEM(HLC_rifle_XM8_DMAR_Custom, MOD556 * 2, 100)
+			ITEM(HLC_rifle_XM8_DMAR_Green, MOD556 * 2, 100)
+			ITEM(HLC_rifle_XM8_DMAR_OD, MOD556 * 2, 100)
+			ITEM(HLC_rifle_XM8_DMAR_Tan, MOD556 * 2, 100)
+			ITEM(hlc_rifle_M14, OLD762 * 2, 100)
+			ITEM(hlc_rifle_m14dmr, OLD762 * 2, 100)
+			ITEM(hlc_rifle_XM8_MWSF_DMAR, MOD556 * 2, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_DMAR_Green, MOD556 * 2, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_DMAR_OD, MOD556 * 2, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_DMAR_Tan, MOD556 * 2, 100)
+			ITEM(hlc_rifle_XM8_Proto_DMAR, MOD556 * 2, 100)
+			ITEM(HLC_rifle_XM8_Proto_DMAR_Green, MOD556 * 2, 100)
+			ITEM(HLC_rifle_XM8_Proto_DMAR_OD, MOD556 * 2, 100)
+			ITEM(HLC_rifle_XM8_Proto_DMAR_Tan, MOD556 * 2, 100)
+			ITEM(hlc_rifle_psg1, OLD762 * 2, 100)
+			ITEM(hlc_rifle_PSG1A1_RIS, OLD762 * RAIL * 2, 100)
+			ITEM(hlc_rifle_psg1A1, OLD762 * 2, 100)
 
 		};
 		class mgNIArms
 		{
 			displayName = __EVAL(formatText ["%1 %2", localize "STR_A3AU_niarms", localize "STR_A3AU_mgs"]);
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\primaryWeapon_ca.paa";
-			ITEM(hlc_lmg_M249E1, MOD556 * 1.5, 100);
-			ITEM(hlc_rifle_M1941LMG, OLD762 * 1.5, 100);
-			ITEM(hlc_lmg_M249E2, MOD556 * 1.5, 100);
-			ITEM(hlc_rifle_L4A3, OLD762 * 1.5, 100);
-			ITEM(hlc_lmg_m249para, MOD556 * 1.5, 100);
-			ITEM(hlc_rifle_rpk, OLD545 * 1.5, 100);
-			ITEM(hlc_rifle_RPK12, OLD545 * 1.5, 100);
-			ITEM(hlc_rifle_rpk74n, OLD545 * 1.5, 100);
-			ITEM(hlc_rifle_MG36, MOD556 * 1.5, 100);
-			ITEM(hlc_lmg_m60, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_M249E1, MOD556 * 1.5, 100)
+			ITEM(hlc_rifle_M1941LMG, OLD762 * 1.5, 100)
+			ITEM(hlc_lmg_M249E2, MOD556 * 1.5, 100)
+			ITEM(hlc_rifle_L4A3, OLD762 * 1.5, 100)
+			ITEM(hlc_lmg_m249para, MOD556 * 1.5, 100)
+			ITEM(hlc_rifle_rpk, OLD545 * 1.5, 100)
+			ITEM(hlc_rifle_RPK12, OLD545 * 1.5, 100)
+			ITEM(hlc_rifle_rpk74n, OLD545 * 1.5, 100)
+			ITEM(hlc_rifle_MG36, MOD556 * 1.5, 100)
+			ITEM(hlc_lmg_m60, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_M60E4, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_M60E4, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_MG3, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_MG3, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_MG3_optic, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_MG3_optic, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_MG3KWS, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_MG3KWS, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_MG3KWS_b, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_MG3KWS_b, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_MG3KWS_g, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_MG3KWS_g, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_MG42, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_MG42, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_mg42_bakelite, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_mg42_bakelite, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_mg42kws_b, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_mg42kws_b, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_mg42kws_g, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_mg42kws_g, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_MG42KWS_t, OLD762 * 1.5, 100);
+			ITEM(hlc_lmg_MG42KWS_t, OLD762 * 1.5, 100)
 
-			ITEM(hlc_lmg_minimi, MOD556 * 1.5, 100);
+			ITEM(hlc_lmg_minimi, MOD556 * 1.5, 100)
 
-			ITEM(hlc_lmg_minimi_railed, MOD556 * 1.5, 100);
+			ITEM(hlc_lmg_minimi_railed, MOD556 * 1.5, 100)
 
-			ITEM(hlc_lmg_minimipara, MOD556 * 1.5, 100);
+			ITEM(hlc_lmg_minimipara, MOD556 * 1.5, 100)
 
-			ITEM(hlc_lmg_minimipara_long, MOD556 * 1.5, 100);
+			ITEM(hlc_lmg_minimipara_long, MOD556 * 1.5, 100)
 
-			ITEM(hlc_lmg_minimipara_long_railed, MOD556 * 1.5, 100);
+			ITEM(hlc_lmg_minimipara_long_railed, MOD556 * 1.5, 100)
 
-			ITEM(hlc_lmg_minimipara_railed, MOD556 * 1.5, 100);
+			ITEM(hlc_lmg_minimipara_railed, MOD556 * 1.5, 100)
 
-			ITEM(hlc_lmg_mk46, MOD556 * 1.5, 100);
-			ITEM(hlc_lmg_mk46mod1, MOD556 * 1.5, 100);
-			ITEM(hlc_lmg_mk48, MOD762 * 1.5, 100);
-			ITEM(hlc_lmg_mk48mod1, MOD762 * 1.5, 100);
-			ITEM(hlc_m249_pip1, MOD556 * 1.5, 100);
+			ITEM(hlc_lmg_mk46, MOD556 * 1.5, 100)
+			ITEM(hlc_lmg_mk46mod1, MOD556 * 1.5, 100)
+			ITEM(hlc_lmg_mk48, MOD762 * 1.5, 100)
+			ITEM(hlc_lmg_mk48mod1, MOD762 * 1.5, 100)
+			ITEM(hlc_m249_pip1, MOD556 * 1.5, 100)
 
-			ITEM(hlc_m249_pip2, MOD556 * 1.5, 100);
+			ITEM(hlc_m249_pip2, MOD556 * 1.5, 100)
 
-			ITEM(hlc_m249_pip3, MOD556 * 1.5, 100);
+			ITEM(hlc_m249_pip3, MOD556 * 1.5, 100)
 
-			ITEM(hlc_m249_pip4, MOD556 * 1.5, 100);
+			ITEM(hlc_m249_pip4, MOD556 * 1.5, 100)
 
-			ITEM(hlc_m249_SQuantoon, MOD556 * 1.5, 100);
+			ITEM(hlc_m249_SQuantoon, MOD556 * 1.5, 100)
 
 		};
 		class smgNIArms
 		{
 			displayName = __EVAL(formatText ["%1 %2", localize "STR_A3AU_niarms", localize "STR_A3AU_smgs"]);
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\primaryWeapon_ca.paa";
-			ITEM(hlc_smg_9mmar, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp510, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5a2, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5A2_Sfire, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5a2_tac, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5a3, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5a3_tac, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5a4, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5a4_tac, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5k, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5k_PDW, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_MP5N, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5N_tac, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5sd5, MOD556 * 0.6, 100);
-			ITEM(hlc_smg_mp5sd6, MOD556 * 0.6, 100);
-			ITEM(hlc_rifle_hk51, OLD762 * 0.6, 100);
-			ITEM(hlc_wp_SCAR_PDW, MOD556 * 0.6, 100);
-			ITEM(hlc_wp_SCAR_PDW_Blk, MOD556 * 0.6, 100);
-			ITEM(hlc_wp_SCAR_PDW_camo, MOD556 * 0.6, 100);
-			ITEM(hlc_rifle_XM8_Compact, MOD556 * 0.6, 100);
-			ITEM(HLC_rifle_XM8_Compact_Green, MOD556 * 0.6, 100);
-			ITEM(HLC_rifle_XM8_Compact_OD, MOD556 * 0.6, 100);
-			ITEM(HLC_rifle_XM8_Compact_Tan, MOD556 * 0.6, 100);
-			ITEM(hlc_rifle_XM8_Proto_Compact, MOD556 * 0.6, 100);
-			ITEM(HLC_rifle_XM8_Proto_Compact_Green, MOD556 * 0.6, 100);
-			ITEM(HLC_rifle_XM8_Proto_Compact_OD, MOD556 * 0.6, 100);
-			ITEM(HLC_rifle_XM8_Proto_Compact_Tan, MOD556 * 0.6, 100);
-			ITEM(hlc_rifle_XM8_MWSF_Compact, MOD556 * 0.6, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_Compact_Green, MOD556 * 0.6, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_Compact_OD, MOD556 * 0.6, 100);
-			ITEM(HLC_Rifle_XM8_MWSF_Compact_Tan, MOD556 * 0.6, 100);
+			ITEM(hlc_smg_9mmar, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp510, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5a2, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5A2_Sfire, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5a2_tac, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5a3, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5a3_tac, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5a4, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5a4_tac, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5k, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5k_PDW, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_MP5N, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5N_tac, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5sd5, MOD556 * 0.6, 100)
+			ITEM(hlc_smg_mp5sd6, MOD556 * 0.6, 100)
+			ITEM(hlc_rifle_hk51, OLD762 * 0.6, 100)
+			ITEM(hlc_wp_SCAR_PDW, MOD556 * 0.6, 100)
+			ITEM(hlc_wp_SCAR_PDW_Blk, MOD556 * 0.6, 100)
+			ITEM(hlc_wp_SCAR_PDW_camo, MOD556 * 0.6, 100)
+			ITEM(hlc_rifle_XM8_Compact, MOD556 * 0.6, 100)
+			ITEM(HLC_rifle_XM8_Compact_Green, MOD556 * 0.6, 100)
+			ITEM(HLC_rifle_XM8_Compact_OD, MOD556 * 0.6, 100)
+			ITEM(HLC_rifle_XM8_Compact_Tan, MOD556 * 0.6, 100)
+			ITEM(hlc_rifle_XM8_Proto_Compact, MOD556 * 0.6, 100)
+			ITEM(HLC_rifle_XM8_Proto_Compact_Green, MOD556 * 0.6, 100)
+			ITEM(HLC_rifle_XM8_Proto_Compact_OD, MOD556 * 0.6, 100)
+			ITEM(HLC_rifle_XM8_Proto_Compact_Tan, MOD556 * 0.6, 100)
+			ITEM(hlc_rifle_XM8_MWSF_Compact, MOD556 * 0.6, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_Compact_Green, MOD556 * 0.6, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_Compact_OD, MOD556 * 0.6, 100)
+			ITEM(HLC_Rifle_XM8_MWSF_Compact_Tan, MOD556 * 0.6, 100)
 		};
 		class underbarrelNIArms
 		{
 			displayName = __EVAL(formatText ["%1 %2 %3 %4", localize "STR_A3AU_niarms", localize "STR_A3AU_bipods", localize "STR_A3AU_and", localize "STR_A3AU_grips"]);
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\itemBipod_ca.paa";
-			ITEM(hlc_acc_AIM1D_Generic, 1000, 100);
-			ITEM(hlc_acc_AIM1D_M16, 100, 100);
-			ITEM(HLC_Acc_AMO_PCAP_Laser, 100, 100);
-			ITEM(hlc_acc_DBALPL, 100, 100);
-			ITEM(hlc_acc_DBALPL_FL, 100, 100);
-			ITEM(hlc_acc_DBALPL_Side, 100, 100);
-			ITEM(hlc_acc_DBALPL_side_FL, 100, 100);
-			ITEM(HLC_Acc_Flashlight_PCAP, 100, 100);
-			ITEM(HLC_Acc_ISM_PCAP_Laser, 100, 100);
-			ITEM(hlc_acc_LS321G, 100, 100);
-			ITEM(hlc_acc_SF660, 100, 100);
-			ITEM(hlc_acc_SF660_Barrel, 100, 100);
-			ITEM(hlc_acc_SF660_Barrel_Pad, 100, 100);
-			ITEM(hlc_acc_TLR1, 100, 100);
-			ITEM(hlc_acc_TLR1_Side, 100, 100);
-			ITEM(HLC_Acc_VFG_PCAP, 100, 100);
-			ITEM(HLC_Acc_VFG_PCAP_green, 100, 100);
-			ITEM(HLC_Acc_VFG_PCAP_OD, 100, 100);
-			ITEM(HLC_Acc_VFG_PCAP_Tan, 100, 100);
-			ITEM(hlc_grip_AFG, 100, 100);
-			ITEM(hlc_grip_AFG2, 100, 100);
-			ITEM(hlc_grip_PMVFG, 100, 100);
-			ITEM(hlc_grip_PMVFG_Black, 100, 100);
-			ITEM(hlc_grip_PMVFG_Tan, 100, 100);
-			ITEM(hlc_grip_SAW_Grip1, 100, 100);
-			ITEM(hlc_bipod_utgshooters, 100, 50);
+			ITEM(hlc_acc_AIM1D_Generic, 1000, 100)
+			ITEM(hlc_acc_AIM1D_M16, 100, 100)
+			ITEM(HLC_Acc_AMO_PCAP_Laser, 100, 100)
+			ITEM(hlc_acc_DBALPL, 100, 100)
+			ITEM(hlc_acc_DBALPL_FL, 100, 100)
+			ITEM(hlc_acc_DBALPL_Side, 100, 100)
+			ITEM(hlc_acc_DBALPL_side_FL, 100, 100)
+			ITEM(HLC_Acc_Flashlight_PCAP, 100, 100)
+			ITEM(HLC_Acc_ISM_PCAP_Laser, 100, 100)
+			ITEM(hlc_acc_LS321G, 100, 100)
+			ITEM(hlc_acc_SF660, 100, 100)
+			ITEM(hlc_acc_SF660_Barrel, 100, 100)
+			ITEM(hlc_acc_SF660_Barrel_Pad, 100, 100)
+			ITEM(hlc_acc_TLR1, 100, 100)
+			ITEM(hlc_acc_TLR1_Side, 100, 100)
+			ITEM(HLC_Acc_VFG_PCAP, 100, 100)
+			ITEM(HLC_Acc_VFG_PCAP_green, 100, 100)
+			ITEM(HLC_Acc_VFG_PCAP_OD, 100, 100)
+			ITEM(HLC_Acc_VFG_PCAP_Tan, 100, 100)
+			ITEM(hlc_grip_AFG, 100, 100)
+			ITEM(hlc_grip_AFG2, 100, 100)
+			ITEM(hlc_grip_PMVFG, 100, 100)
+			ITEM(hlc_grip_PMVFG_Black, 100, 100)
+			ITEM(hlc_grip_PMVFG_Tan, 100, 100)
+			ITEM(hlc_grip_SAW_Grip1, 100, 100)
+			ITEM(hlc_bipod_utgshooters, 100, 50)
 		};
 		class pointersNIArms 
 		{
 			displayName = __EVAL(formatText ["%1 %2", localize "STR_A3AU_niarms", localize "STR_A3AU_pointers"]);
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\itemAcc_ca.paa";
-			ITEM(HLC_Panel_Side_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_416_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_416_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_416_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_416_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_416_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_416_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_ACR_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_ACR_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_ACR_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_ACR_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_ACR_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_ACR_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_AK12_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_AK12_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AK12_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_AK12_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_AK12_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_AK12_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AK12_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_AK12_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_AK12_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_AK12_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_AK12_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AK12_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_AK12_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_AUGA3_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_CQBR_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36Tac_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G36V_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G36V_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_G36V_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G36V_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G36V_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G36V_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G3K_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_G3K_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_G3K_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_G3K_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_G3K_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_G3K_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_HK33_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_HK33_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK33_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK33_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK33_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK33_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_HK53_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_HK53_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_HK53_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_HK53_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_HK53_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_HK53_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_L_Pride2, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_M_Pride2, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_S_Pride2, 50, 100);
-ITEM(HLC_Panel_Side_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_MagpulXT_Pride2, 50, 100);
-ITEM(HLC_Panel_Side_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_Mk48Mod1_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_MP5TAC_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SA58_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SA58_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_SA58_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SA58_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SA58_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SA58_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SAW_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SAW_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_SAW_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SAW_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SAW_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SAW_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_Long_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SCAR_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SG550_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SG550_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Side_SG550_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SG550_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SG550_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SG550_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_SLR107U_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Side_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Side_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Side_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Side_XTME_RG, 50, 100);
-ITEM(HLC_Panel_Under_2xFN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Under_2xFN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Under_2xFN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Under_2xFN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Under_2xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Under_2xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Under_2xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Under_2xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Under_4xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Under_4xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Under_4xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Under_4xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Under_6xXTME_Black, 50, 100);
-ITEM(HLC_Panel_Under_6xXTME_Desert, 50, 100);
-ITEM(HLC_Panel_Under_6xXTME_OD, 50, 100);
-ITEM(HLC_Panel_Under_6xXTME_RG, 50, 100);
-ITEM(HLC_Panel_Under_base, 50, 100);
-ITEM(HLC_Panel_Under_FN10cm_Black, 50, 100);
-ITEM(HLC_Panel_Under_FN10cm_Desert, 50, 100);
-ITEM(HLC_Panel_Under_FN10cm_OD, 50, 100);
-ITEM(HLC_Panel_Under_FN10cm_RG, 50, 100);
-ITEM(HLC_Panel_Under_FN15cm_Black, 50, 100);
-ITEM(HLC_Panel_Under_FN15cm_Desert, 50, 100);
-ITEM(HLC_Panel_Under_FN15cm_OD, 50, 100);
-ITEM(HLC_Panel_Under_FN15cm_RG, 50, 100);
-ITEM(HLC_Panel_Under_FN5cm_Black, 50, 100);
-ITEM(HLC_Panel_Under_FN5cm_Desert, 50, 100);
-ITEM(HLC_Panel_Under_FN5cm_OD, 50, 100);
-ITEM(HLC_Panel_Under_FN5cm_RG, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_L_Black, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_L_Desert, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_L_OD, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_L_Pride, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_L_RG, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_M_Black, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_M_Desert, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_M_OD, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_M_Pride, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_M_RG, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_S_Black, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_S_Desert, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_S_OD, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_S_Pride, 50, 100);
-ITEM(HLC_Panel_Under_Ladder_S_RG, 50, 100);
-ITEM(HLC_Panel_Under_MagpulXT_Black, 50, 100);
-ITEM(HLC_Panel_Under_MagpulXT_Desert, 50, 100);
-ITEM(HLC_Panel_Under_MagpulXT_OD, 50, 100);
-ITEM(HLC_Panel_Under_MagpulXT_Pride, 50, 100);
-ITEM(HLC_Panel_Under_MagpulXT_RG, 50, 100);
-ITEM(HLC_Panel_Under_XTME_Black, 50, 100);
-ITEM(HLC_Panel_Under_XTME_Desert, 50, 100);
-ITEM(HLC_Panel_Under_XTME_OD, 50, 100);
-ITEM(HLC_Panel_Under_XTME_RG, 50, 100);
+			ITEM(HLC_Panel_Side_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_416_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_416_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_416_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_416_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_416_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_416_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_ACR_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_ACR_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_ACR_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_ACR_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_ACR_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_ACR_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_AK12_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_AK12_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AK12_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_AK12_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_AK12_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_AK12_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AK12_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_AK12_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_AK12_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_AK12_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_AK12_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AK12_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_AK12_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_AUGA3_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_CQBR_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36Tac_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G36V_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G36V_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_G36V_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G36V_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G36V_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G36V_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G3K_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_G3K_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_G3K_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_G3K_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_G3K_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_G3K_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_HK33_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_HK33_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK33_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK33_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK33_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK33_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_HK53_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_HK53_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_HK53_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_HK53_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_HK53_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_HK53_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_L_Pride2, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_M_Pride2, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_S_Pride2, 50, 100)
+ITEM(HLC_Panel_Side_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_MagpulXT_Pride2, 50, 100)
+ITEM(HLC_Panel_Side_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_Mk48Mod1_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_MP5TAC_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SA58_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SA58_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_SA58_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SA58_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SA58_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SA58_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SAW_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SAW_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_SAW_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SAW_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SAW_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SAW_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_Long_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SCAR_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SG550_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SG550_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Side_SG550_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SG550_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SG550_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SG550_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_SLR107U_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Side_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Side_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Side_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Side_XTME_RG, 50, 100)
+ITEM(HLC_Panel_Under_2xFN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Under_2xFN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Under_2xFN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Under_2xFN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Under_2xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Under_2xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Under_2xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Under_2xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Under_4xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Under_4xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Under_4xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Under_4xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Under_6xXTME_Black, 50, 100)
+ITEM(HLC_Panel_Under_6xXTME_Desert, 50, 100)
+ITEM(HLC_Panel_Under_6xXTME_OD, 50, 100)
+ITEM(HLC_Panel_Under_6xXTME_RG, 50, 100)
+ITEM(HLC_Panel_Under_base, 50, 100)
+ITEM(HLC_Panel_Under_FN10cm_Black, 50, 100)
+ITEM(HLC_Panel_Under_FN10cm_Desert, 50, 100)
+ITEM(HLC_Panel_Under_FN10cm_OD, 50, 100)
+ITEM(HLC_Panel_Under_FN10cm_RG, 50, 100)
+ITEM(HLC_Panel_Under_FN15cm_Black, 50, 100)
+ITEM(HLC_Panel_Under_FN15cm_Desert, 50, 100)
+ITEM(HLC_Panel_Under_FN15cm_OD, 50, 100)
+ITEM(HLC_Panel_Under_FN15cm_RG, 50, 100)
+ITEM(HLC_Panel_Under_FN5cm_Black, 50, 100)
+ITEM(HLC_Panel_Under_FN5cm_Desert, 50, 100)
+ITEM(HLC_Panel_Under_FN5cm_OD, 50, 100)
+ITEM(HLC_Panel_Under_FN5cm_RG, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_L_Black, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_L_Desert, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_L_OD, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_L_Pride, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_L_RG, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_M_Black, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_M_Desert, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_M_OD, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_M_Pride, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_M_RG, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_S_Black, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_S_Desert, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_S_OD, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_S_Pride, 50, 100)
+ITEM(HLC_Panel_Under_Ladder_S_RG, 50, 100)
+ITEM(HLC_Panel_Under_MagpulXT_Black, 50, 100)
+ITEM(HLC_Panel_Under_MagpulXT_Desert, 50, 100)
+ITEM(HLC_Panel_Under_MagpulXT_OD, 50, 100)
+ITEM(HLC_Panel_Under_MagpulXT_Pride, 50, 100)
+ITEM(HLC_Panel_Under_MagpulXT_RG, 50, 100)
+ITEM(HLC_Panel_Under_XTME_Black, 50, 100)
+ITEM(HLC_Panel_Under_XTME_Desert, 50, 100)
+ITEM(HLC_Panel_Under_XTME_OD, 50, 100)
+ITEM(HLC_Panel_Under_XTME_RG, 50, 100)
 		};
 		class muzzlesNIArms 
 		{
 			displayName = __EVAL(formatText ["%1 %2", localize "STR_A3AU_niarms", localize "STR_A3AU_muzzles"]);
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\itemMuzzle_ca.paa";
-			ITEM(hlc_muzzle_17SBrake, 1000, 100);
-ITEM(hlc_muzzle_300blk_KAC, 200, 100);
-ITEM(hlc_muzzle_545SUP_AK, 200, 100);
-ITEM(hlc_muzzle_556NATO_KAC, 200, 100);
-ITEM(hlc_muzzle_556NATO_M42000, 200, 100);
-ITEM(hlc_muzzle_556NATO_OpsInc12th, 200, 100);
-ITEM(hlc_muzzle_556NATO_OpsInc12th_DT, 200, 100);
-ITEM(hlc_muzzle_556NATO_rotexiiic_grey, 200, 100);
-ITEM(hlc_muzzle_556NATO_rotexiiic_tan, 200, 100);
-ITEM(hlc_muzzle_762SUP_AK, 200, 100);
-ITEM(hlc_muzzle_A1_FlashHider, 200, 100);
-ITEM(hlc_muzzle_A2_FlashHider, 200, 100);
-ITEM(hlc_muzzle_AAC_762SDN6, 200, 100);
-ITEM(hlc_muzzle_AAC_SCARH, 200, 100);
-ITEM(hlc_muzzle_Agendasix, 200, 100);
-ITEM(hlc_muzzle_Agendasix10mm, 200, 100);
-ITEM(hlc_muzzle_apology, 200, 100);
-ITEM(hlc_muzzle_Brevis, 200, 100);
-ITEM(hlc_muzzle_Cherrybomb, 200, 100);
-ITEM(hlc_muzzle_E1_FlashHider, 200, 100);
-ITEM(hlc_muzzle_Evo40, 200, 100);
-ITEM(hlc_muzzle_Evo9, 200, 100);
-ITEM(hlc_muzzle_FSC30, 200, 100);
-ITEM(hlc_muzzle_Gunfighter_comp, 200, 100);
-ITEM(hlc_muzzle_KX3_comp, 200, 100);
-ITEM(hlc_muzzle_MAG58_Brake, 200, 100);
-ITEM(hlc_muzzle_Miter18T, 200, 100);
-ITEM(hlc_muzzle_Octane45, 200, 100);
-ITEM(hlc_muzzle_Octane9, 200, 100);
-ITEM(hlc_muzzle_OEMDevice, 200, 100);
-ITEM(hlc_muzzle_OEMDevice_556, 200, 100);
-ITEM(hlc_muzzle_SF3P_556, 200, 100);
-ITEM(hlc_muzzle_SF3P_68, 200, 100);
-ITEM(hlc_muzzle_SF3P_762, 200, 100);
-ITEM(hlc_muzzle_SF3P_762R, 200, 100);
-ITEM(hlc_muzzle_snds_a6AUG, 200, 100);
-ITEM(hlc_muzzle_snds_ArsenalComp, 200, 100);
-ITEM(hlc_muzzle_snds_M14, 200, 100);
-ITEM(hlc_muzzle_snds_ROTEX3P, 200, 100);
-ITEM(hlc_muzzle_ThunderChicken, 200, 100);
-ITEM(hlc_muzzle_TiRant9, 200, 100);
-ITEM(hlc_muzzle_TiRant9S, 200, 100);
-ITEM(hlc_muzzle_Tundra, 200, 100);
-ITEM(hlc_muzzle_XM177E1_Moderator, 200, 100);
-ITEM(hlc_muzzle_XM177E2_Moderator, 200, 100);
+			ITEM(hlc_muzzle_17SBrake, 1000, 100)
+ITEM(hlc_muzzle_300blk_KAC, 200, 100)
+ITEM(hlc_muzzle_545SUP_AK, 200, 100)
+ITEM(hlc_muzzle_556NATO_KAC, 200, 100)
+ITEM(hlc_muzzle_556NATO_M42000, 200, 100)
+ITEM(hlc_muzzle_556NATO_OpsInc12th, 200, 100)
+ITEM(hlc_muzzle_556NATO_OpsInc12th_DT, 200, 100)
+ITEM(hlc_muzzle_556NATO_rotexiiic_grey, 200, 100)
+ITEM(hlc_muzzle_556NATO_rotexiiic_tan, 200, 100)
+ITEM(hlc_muzzle_762SUP_AK, 200, 100)
+ITEM(hlc_muzzle_A1_FlashHider, 200, 100)
+ITEM(hlc_muzzle_A2_FlashHider, 200, 100)
+ITEM(hlc_muzzle_AAC_762SDN6, 200, 100)
+ITEM(hlc_muzzle_AAC_SCARH, 200, 100)
+ITEM(hlc_muzzle_Agendasix, 200, 100)
+ITEM(hlc_muzzle_Agendasix10mm, 200, 100)
+ITEM(hlc_muzzle_apology, 200, 100)
+ITEM(hlc_muzzle_Brevis, 200, 100)
+ITEM(hlc_muzzle_Cherrybomb, 200, 100)
+ITEM(hlc_muzzle_E1_FlashHider, 200, 100)
+ITEM(hlc_muzzle_Evo40, 200, 100)
+ITEM(hlc_muzzle_Evo9, 200, 100)
+ITEM(hlc_muzzle_FSC30, 200, 100)
+ITEM(hlc_muzzle_Gunfighter_comp, 200, 100)
+ITEM(hlc_muzzle_KX3_comp, 200, 100)
+ITEM(hlc_muzzle_MAG58_Brake, 200, 100)
+ITEM(hlc_muzzle_Miter18T, 200, 100)
+ITEM(hlc_muzzle_Octane45, 200, 100)
+ITEM(hlc_muzzle_Octane9, 200, 100)
+ITEM(hlc_muzzle_OEMDevice, 200, 100)
+ITEM(hlc_muzzle_OEMDevice_556, 200, 100)
+ITEM(hlc_muzzle_SF3P_556, 200, 100)
+ITEM(hlc_muzzle_SF3P_68, 200, 100)
+ITEM(hlc_muzzle_SF3P_762, 200, 100)
+ITEM(hlc_muzzle_SF3P_762R, 200, 100)
+ITEM(hlc_muzzle_snds_a6AUG, 200, 100)
+ITEM(hlc_muzzle_snds_ArsenalComp, 200, 100)
+ITEM(hlc_muzzle_snds_M14, 200, 100)
+ITEM(hlc_muzzle_snds_ROTEX3P, 200, 100)
+ITEM(hlc_muzzle_ThunderChicken, 200, 100)
+ITEM(hlc_muzzle_TiRant9, 200, 100)
+ITEM(hlc_muzzle_TiRant9S, 200, 100)
+ITEM(hlc_muzzle_Tundra, 200, 100)
+ITEM(hlc_muzzle_XM177E1_Moderator, 200, 100)
+ITEM(hlc_muzzle_XM177E2_Moderator, 200, 100)
 		};
 		class opticsNIArms
 		{
@@ -1614,454 +1614,454 @@ ITEM(hlc_muzzle_XM177E2_Moderator, 200, 100);
 			displayName = __EVAL(formatText ["%1 %2", localize "STR_A3AU_niarms", localize "STR_A3AU_magazines"]);
 			picture = "a3\ui_f\data\gui\Rsc\RscDisplayArsenal\cargoMag_ca.paa";
 
-ITEM( hlc_100rnd_556x45_EPR_G36, 20 + BULPRICE*100, 100);
-ITEM( hlc_100rnd_556x45_M_G36, 20 + BULPRICE*100, 100);
-ITEM( hlc_100rnd_556x45_Mdim_G36, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_B_M60E4, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_B_MG3, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_Barrier_M60E4, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_Barrier_MG3, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_M_M60E4, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_M_MG3, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_Mdim_M60E4, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_mdim_MG3, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_T_M60E4, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_762x51_T_MG3, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_792x57_AP_MG42, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_792x57_B_MG42, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_792x57_M_MG42, 20 + BULPRICE*100, 100);
-ITEM( hlc_100Rnd_792x57_T_MG42, 20 + BULPRICE*100, 100);
-ITEM( hlc_10rnd_12g_buck_S12, 20 + BULPRICE*10, 100);
-ITEM( hlc_10rnd_12g_slug_S12, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_357SIG_B_P229, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_357SIG_JHP_P229, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_40SW_B_P229, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_40sw_JHP_P229, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_40sw_JHP_P239, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_40sw_SD_P229, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_40sw_SD_P239, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_B_fal, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_B_SCARH, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_B_SCARH_camo, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_B_SCARH_Tan, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_barrier_fal, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_barrier_SCARH, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_barrier_SCARH_camo, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_barrier_SCARH_tan, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_mk316_fal, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_mk316_SCARH, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_mk316_SCARH_camo, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_mk316_SCARH_tan, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_S_fal, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_S_SCARH, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_S_SCARH_camo, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_S_SCARH_tan, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_T_fal, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_T_SCARH, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_T_SCARH_camo, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_T_SCARH_tan, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_TDim_fal, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_TDim_SCARH, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_TDim_SCARH_camo, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_762x51_TDim_SCARH_tan, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_763x25_B_C96, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_763x25_B_M712, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_763x25_JHP_C96, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_763x25_JHP_M712, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_9x19_B_C96, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_9x19_B_P239, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_9x19_JHP_C96, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_9x19_JHP_P239, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_9x19_SD_C96, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_9x19_SD_P239, 20 + BULPRICE*10, 100);
-ITEM( hlc_10Rnd_BLASTER_B_DL44, 20 + BULPRICE*10, 100);
-ITEM( hlc_12Rnd_357SIG_B_P226, 20 + BULPRICE*12, 100);
-ITEM( hlc_12Rnd_357SIG_JHP_P226, 20 + BULPRICE*12, 100);
-ITEM( hlc_12Rnd_40SW_B_P226, 20 + BULPRICE*12, 100);
-ITEM( hlc_12Rnd_40sw_JHP_P226, 20 + BULPRICE*12, 100);
-ITEM( hlc_12Rnd_40sw_SD_P226, 20 + BULPRICE*12, 100);
-ITEM( hlc_13Rnd_9x19_B_P228, 20 + BULPRICE*13, 100);
-ITEM( hlc_13Rnd_9x19_JHP_P228, 20 + BULPRICE*13, 100);
-ITEM( hlc_13Rnd_9x19_SD_P228, 20 + BULPRICE*13, 100);
-ITEM( hlc_15Rnd_9x19_B_P226, 20 + BULPRICE*15, 100);
-ITEM( hlc_15Rnd_9x19_JHP_P226, 20 + BULPRICE*15, 100);
-ITEM( hlc_15Rnd_9x19_SD_P226, 20 + BULPRICE*15, 100);
-ITEM( hlc_200rnd_556x45_B_SAW, 20 + BULPRICE*200, 100);
-ITEM( hlc_200rnd_556x45_M_SAW, 20 + BULPRICE*200, 100);
-ITEM( hlc_200rnd_556x45_Mdim_SAW, 20 + BULPRICE*200, 100);
-ITEM( hlc_200rnd_556x45_T_SAW, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_762x51_B_M60E4, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_762x51_Barrier_M60E4, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_762x51_M_M60E4, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_762x51_Mdim_M60E4, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_762x51_T_M60E4, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_792x57_AP_MG42, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_792x57_B_MG42, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_792x57_M_MG42, 20 + BULPRICE*200, 100);
-ITEM( hlc_200Rnd_792x57_T_MG42, 20 + BULPRICE*200, 100);
-ITEM( hlc_20Rnd_762x51_b_amt, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_B_fal, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_b_G3, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_B_M14, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_B_M1941, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_B_SCARH, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_B_SCARH_camo, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_B_SCARH_MW2, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_B_SCARH_Tan, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_barrier_fal, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_barrier_G3, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_barrier_M14, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_barrier_SCARH, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_barrier_SCARH_camo, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_barrier_SCARH_MW2, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_barrier_SCARH_tan, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_bball_amt, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_IRDim_G3, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_M_amt, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_M_FAL, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_M_M1941, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_M_SCARH, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_M_SCARH_camo, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_M_SCARH_MW2, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_M_SCARH_tan, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_MDIM_amt, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_MDIM_FAL, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_MDim_G3, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_Mdim_M14, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_MDIM_SCARH, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_MDIM_SCARH_camo, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_MDIM_SCARH_MW2, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_MDIM_SCARH_tan, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_mk316_amt, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_mk316_fal, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_Mk316_G3, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_mk316_M14, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_mk316_SCARH, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_mk316_SCARH_camo, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_mk316_SCARH_MW2, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_mk316_SCARH_tan, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_S_amt, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_S_fal, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_S_G3, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_S_M14, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_S_SCARH, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_S_SCARH_camo, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_S_SCARH_MW2, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_S_SCARH_tan, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_T_amt, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_T_fal, 20 + BULPRICE*20, 100);
-ITEM( hlc_20rnd_762x51_T_G3, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_T_M14, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_T_M1941, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_T_SCARH, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_T_SCARH_camo, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_T_SCARH_MW2, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_T_SCARH_tan, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_TDim_amt, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_TDim_fal, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_Tdim_M14, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_TDim_SCARH, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_TDim_SCARH_camo, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_TDIM_SCARH_MW2, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_762x51_TDim_SCARH_tan, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_763x25_B_M712, 20 + BULPRICE*20, 100);
-ITEM( hlc_20Rnd_763x25_JHP_M712, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_556x45_EPR, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_556x45_M, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_556x45_MDim, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_556x45_S, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_556x45_SOST, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_556x45_SPR, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_556x45_t, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_556x45_TDim, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_Worn_556x45_EPR, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_Worn_556x45_M, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_Worn_556x45_MDim, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_Worn_556x45_S, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_Worn_556x45_SOST, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_Worn_556x45_SPR, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_Worn_556x45_t, 20 + BULPRICE*20, 100);
-ITEM( hlc_20RndSTANAG_Worn_556x45_TDim, 20 + BULPRICE*20, 100);
-ITEM( hlc_24Rnd_75x55_ap_stgw, 20 + BULPRICE*24, 100);
-ITEM( hlc_24Rnd_75x55_B_stgw, 20 + BULPRICE*24, 100);
-ITEM( hlc_24Rnd_75x55_T_stgw, 20 + BULPRICE*24, 100);
-ITEM( hlc_250Rnd_762x51_B_MG3, 20 + BULPRICE*250, 100);
-ITEM( hlc_250Rnd_762x51_Barrier_MG3, 20 + BULPRICE*250, 100);
-ITEM( hlc_250Rnd_762x51_M_MG3, 20 + BULPRICE*250, 100);
-ITEM( hlc_250Rnd_762x51_mdim_MG3, 20 + BULPRICE*250, 100);
-ITEM( hlc_250Rnd_762x51_T_MG3, 20 + BULPRICE*250, 100);
-ITEM( hlc_25Rnd_9x19mm_JHP_AUG, 20 + BULPRICE*25, 100);
-ITEM( hlc_25Rnd_9x19mm_M882_AUG, 20 + BULPRICE*25, 100);
-ITEM( hlc_25Rnd_9x19mm_subsonic_AUG, 20 + BULPRICE*25, 100);
-ITEM( hlc_29rnd_300BLK_STANAG, 20 + BULPRICE*29, 100);
-ITEM( hlc_29rnd_300BLK_STANAG_S, 20 + BULPRICE*29, 100);
-ITEM( hlc_29rnd_300BLK_STANAG_T, 20 + BULPRICE*29, 100);
-ITEM( hlc_30Rnd_10mm_B_MP5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_10mm_JHP_MP5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_EMAG_S, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_EMAG_T, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_PMAG_S, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_PMAG_T, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_SCAR_S, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_SCAR_T, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_STANAGHD_S, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_300BLK_STANAGHD_T, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_B_AK, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_B_AK_Black, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_B_AK_Plum, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_EP_ak, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_EP_ak_Black, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_EP_ak_Plum, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_m_ak, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_m_ak_Black, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_m_ak_Plum, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_S_AK, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_S_AK_Black, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_S_AK_Plum, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_t_ak, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_t_ak_Black, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_545x39_t_ak_Plum, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_B_AUG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_b_HK33, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_EPR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_EPR_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_EPR_G36, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_EPR_HK33, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_EPR_L5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_EPR_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_EPR_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_EPR_sg550, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_EPR_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_M_AUG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M_G36, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M_HK33, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M_L5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M_sg550, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_M_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_MDim, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_MDIM_AUG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_MDim_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_MDIM_G36, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_mdim_HK33, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_MDim_L5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_MDim_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_MDim_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_MDIM_sg550, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_MDim_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_S, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_S_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_S_G36, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_S_L5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_S_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_S_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_S_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SOST, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_SOST_AUG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SOST_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SOST_G36, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SOST_HK33, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SOST_L5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SOST_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SOST_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_SOST_sg550, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SOST_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SPR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_SPR_AUG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SPR_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SPR_G36, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SPR_HK33, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SPR_L5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SPR_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SPR_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_SPR_sg550, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_SPR_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_t, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_T_AUG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_t_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_t_HK33, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_t_L5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_t_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_t_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_T_sg550, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_t_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_TDim, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_TDIM_AUG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_TDim_EMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_TDIM_G36, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_tdim_HK33, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_TDim_L5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_TDim_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_TDim_SCAR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_556x45_TDIM_sg550, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_TDim_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_556x45_Tracers_G36, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_FMJ, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_FMJ_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_FMJ_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_IRDIM, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_IRDIM_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_IRDIM_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_MFMJ, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_MFMJ_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_MFMJ_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_MIRDIM, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_MIRDIM_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_MIRDIM_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_OTM, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_OTM_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_OTM_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_Sub, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_Sub_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_Sub_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_Tracer, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_Tracer_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_68x43_Tracer_STANAGHD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_AP_ak, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_AP_ak_6L10, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_AP_ak_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_AP_ak_PMAGD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_AP_ak_Valmet, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_b_ak, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_b_ak_6L10, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_b_ak_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_b_ak_PMAGD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_b_ak_Valmet, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_m_ak, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_m_ak_6L10, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_m_ak_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_m_ak_PMAGD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_m_ak_Valmet, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_762x39_s_ak, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_762x39_s_ak_6L10, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_762x39_s_ak_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_S_ak_PMAGD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_762x39_s_ak_Valmet, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_t_ak, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_t_ak_6L10, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_t_ak_PMAG, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_t_ak_PMAGD, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x39_t_ak_Valmet, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_B_fal, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_B_L4, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_barrier_fal, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_barrier_L4, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_762x51_M_FAL, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_762x51_M_L4, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_762x51_MDIM_FAL, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_762x51_MDIM_L4, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_mk316_fal, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_mk316_L4, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_T_fal, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_T_L4, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_TDim_fal, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_762x51_TDim_L4, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_9x19_B_MP5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_9x19_GD_MP5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30Rnd_9x19_SD_MP5, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Paracord_556x45_EPR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Paracord_556x45_M, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Paracord_556x45_MDim, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Paracord_556x45_S, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Paracord_556x45_SOST, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Paracord_556x45_SPR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Paracord_556x45_t, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Paracord_556x45_TDim, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Worn_556x45_EPR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Worn_556x45_M, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Worn_556x45_MDim, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Worn_556x45_S, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Worn_556x45_SOST, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Worn_556x45_SPR, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Worn_556x45_t, 20 + BULPRICE*30, 100);
-ITEM( hlc_30rnd_Worn_556x45_TDim, 20 + BULPRICE*30, 100);
-ITEM( hlc_40Rnd_556x45_B_AUG, 20 + BULPRICE*40, 100);
-ITEM( hlc_40Rnd_556x45_M_AUG, 20 + BULPRICE*40, 100);
-ITEM( hlc_40Rnd_556x45_MDIM_AUG, 20 + BULPRICE*40, 100);
-ITEM( hlc_40Rnd_556x45_SOST_AUG, 20 + BULPRICE*40, 100);
-ITEM( hlc_40Rnd_556x45_SPR_AUG, 20 + BULPRICE*40, 100);
-ITEM( hlc_40Rnd_556x45_T_AUG, 20 + BULPRICE*40, 100);
-ITEM( hlc_40Rnd_556x45_TDIM_AUG, 20 + BULPRICE*40, 100);
-ITEM( hlc_40Rnd_762x39_b_rpk, 20 + BULPRICE*40, 100);
-ITEM( hlc_45Rnd_545x39_b_rpk, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_545x39_b_rpkm, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_545x39_EP_rpk, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_545x39_EP_rpkm, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_545x39_m_rpk, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_545x39_m_rpkm, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_545x39_t_rpk, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_545x39_t_rpkm, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_762x39_AP_rpk, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_762x39_m_rpk, 20 + BULPRICE*45, 100);
-ITEM( hlc_45Rnd_762x39_t_rpk, 20 + BULPRICE*45, 100);
-ITEM( hlc_500rnd_762x51_Belt, 20 + BULPRICE*500, 100);
-ITEM( hlc_500rnd_762x51_Cinematic, 20 + BULPRICE*500, 100);
-ITEM( hlc_50rnd_300BLK_STANAG_EPR, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_45ACP_B_1921, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_45ACP_T_1921, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_556x45_EPR, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_556x45_M, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_556x45_MDim, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_556x45_SOST, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_556x45_SPR, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_B_fal, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_B_G3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_B_M14, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_B_MG3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_Barrier_MG3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_762x51_M_FAL, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_762x51_M_G3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_M_M14, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_M_MG3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_762x51_MDIM_FAL, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_762x51_MDIM_G3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_MDIM_M14, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_mdim_MG3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_T_fal, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_T_G3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_T_M14, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_T_MG3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_TDim_fal, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_TDim_G3, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_762x51_TDIM_M14, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_792x57_AP_MG42, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_792x57_B_MG42, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_792x57_M_MG42, 20 + BULPRICE*50, 100);
-ITEM( hlc_50Rnd_792x57_T_MG42, 20 + BULPRICE*50, 100);
-ITEM( hlc_50rnd_9x19_B_9mmar, 20 + BULPRICE*50, 100);
-ITEM( hlc_5rnd_3006_1903, 20 + BULPRICE*5, 100);
-ITEM( hlc_5rnd_3006_T_1903, 20 + BULPRICE*5, 100);
-ITEM( hlc_5rnd_300WM_AP_AWM, 20 + BULPRICE*5, 100);
-ITEM( hlc_5rnd_300WM_BTSP_AWM, 20 + BULPRICE*5, 100);
-ITEM( hlc_5rnd_300WM_FMJ_AWM, 20 + BULPRICE*5, 100);
-ITEM( hlc_5rnd_300WM_mk248_AWM, 20 + BULPRICE*5, 100);
-ITEM( hlc_5rnd_300WM_SBT_AWM, 20 + BULPRICE*5, 100);
-ITEM( hlc_5rnd_300WM_T_AWM, 20 + BULPRICE*5, 100);
-ITEM( hlc_60Rnd_545x39_b_rpk, 20 + BULPRICE*60, 100);
-ITEM( hlc_60Rnd_545x39_EP_rpk, 20 + BULPRICE*60, 100);
-ITEM( hlc_60Rnd_545x39_m_rpk, 20 + BULPRICE*60, 100);
-ITEM( hlc_60Rnd_545x39_t_rpk, 20 + BULPRICE*60, 100);
-ITEM( hlc_75Rnd_762x39_AP_rpk, 20 + BULPRICE*75, 100);
-ITEM( hlc_75Rnd_762x39_b_rpk, 20 + BULPRICE*75, 100);
-ITEM( hlc_75Rnd_762x39_m_rpk, 20 + BULPRICE*75, 100);
-ITEM( hlc_75Rnd_762x39_t_rpk, 20 + BULPRICE*75, 100);
-ITEM( hlc_8Rnd_357SIG_B_P239, 20 + BULPRICE*8, 100);
-ITEM( hlc_8Rnd_357SIG_JHP_P239, 20 + BULPRICE*8, 100);
-ITEM( hlc_8Rnd_40SW_B_P239, 20 + BULPRICE*8, 100);
+ITEM( hlc_100rnd_556x45_EPR_G36, 20 + BULPRICE*100, 100)
+ITEM( hlc_100rnd_556x45_M_G36, 20 + BULPRICE*100, 100)
+ITEM( hlc_100rnd_556x45_Mdim_G36, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_B_M60E4, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_B_MG3, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_Barrier_M60E4, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_Barrier_MG3, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_M_M60E4, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_M_MG3, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_Mdim_M60E4, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_mdim_MG3, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_T_M60E4, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_762x51_T_MG3, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_792x57_AP_MG42, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_792x57_B_MG42, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_792x57_M_MG42, 20 + BULPRICE*100, 100)
+ITEM( hlc_100Rnd_792x57_T_MG42, 20 + BULPRICE*100, 100)
+ITEM( hlc_10rnd_12g_buck_S12, 20 + BULPRICE*10, 100)
+ITEM( hlc_10rnd_12g_slug_S12, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_357SIG_B_P229, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_357SIG_JHP_P229, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_40SW_B_P229, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_40sw_JHP_P229, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_40sw_JHP_P239, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_40sw_SD_P229, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_40sw_SD_P239, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_B_fal, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_B_SCARH, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_B_SCARH_camo, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_B_SCARH_Tan, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_barrier_fal, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_barrier_SCARH, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_barrier_SCARH_camo, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_barrier_SCARH_tan, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_mk316_fal, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_mk316_SCARH, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_mk316_SCARH_camo, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_mk316_SCARH_tan, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_S_fal, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_S_SCARH, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_S_SCARH_camo, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_S_SCARH_tan, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_T_fal, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_T_SCARH, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_T_SCARH_camo, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_T_SCARH_tan, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_TDim_fal, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_TDim_SCARH, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_TDim_SCARH_camo, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_762x51_TDim_SCARH_tan, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_763x25_B_C96, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_763x25_B_M712, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_763x25_JHP_C96, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_763x25_JHP_M712, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_9x19_B_C96, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_9x19_B_P239, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_9x19_JHP_C96, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_9x19_JHP_P239, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_9x19_SD_C96, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_9x19_SD_P239, 20 + BULPRICE*10, 100)
+ITEM( hlc_10Rnd_BLASTER_B_DL44, 20 + BULPRICE*10, 100)
+ITEM( hlc_12Rnd_357SIG_B_P226, 20 + BULPRICE*12, 100)
+ITEM( hlc_12Rnd_357SIG_JHP_P226, 20 + BULPRICE*12, 100)
+ITEM( hlc_12Rnd_40SW_B_P226, 20 + BULPRICE*12, 100)
+ITEM( hlc_12Rnd_40sw_JHP_P226, 20 + BULPRICE*12, 100)
+ITEM( hlc_12Rnd_40sw_SD_P226, 20 + BULPRICE*12, 100)
+ITEM( hlc_13Rnd_9x19_B_P228, 20 + BULPRICE*13, 100)
+ITEM( hlc_13Rnd_9x19_JHP_P228, 20 + BULPRICE*13, 100)
+ITEM( hlc_13Rnd_9x19_SD_P228, 20 + BULPRICE*13, 100)
+ITEM( hlc_15Rnd_9x19_B_P226, 20 + BULPRICE*15, 100)
+ITEM( hlc_15Rnd_9x19_JHP_P226, 20 + BULPRICE*15, 100)
+ITEM( hlc_15Rnd_9x19_SD_P226, 20 + BULPRICE*15, 100)
+ITEM( hlc_200rnd_556x45_B_SAW, 20 + BULPRICE*200, 100)
+ITEM( hlc_200rnd_556x45_M_SAW, 20 + BULPRICE*200, 100)
+ITEM( hlc_200rnd_556x45_Mdim_SAW, 20 + BULPRICE*200, 100)
+ITEM( hlc_200rnd_556x45_T_SAW, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_762x51_B_M60E4, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_762x51_Barrier_M60E4, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_762x51_M_M60E4, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_762x51_Mdim_M60E4, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_762x51_T_M60E4, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_792x57_AP_MG42, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_792x57_B_MG42, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_792x57_M_MG42, 20 + BULPRICE*200, 100)
+ITEM( hlc_200Rnd_792x57_T_MG42, 20 + BULPRICE*200, 100)
+ITEM( hlc_20Rnd_762x51_b_amt, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_B_fal, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_b_G3, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_B_M14, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_B_M1941, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_B_SCARH, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_B_SCARH_camo, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_B_SCARH_MW2, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_B_SCARH_Tan, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_barrier_fal, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_barrier_G3, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_barrier_M14, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_barrier_SCARH, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_barrier_SCARH_camo, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_barrier_SCARH_MW2, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_barrier_SCARH_tan, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_bball_amt, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_IRDim_G3, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_M_amt, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_M_FAL, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_M_M1941, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_M_SCARH, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_M_SCARH_camo, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_M_SCARH_MW2, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_M_SCARH_tan, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_MDIM_amt, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_MDIM_FAL, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_MDim_G3, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_Mdim_M14, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_MDIM_SCARH, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_MDIM_SCARH_camo, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_MDIM_SCARH_MW2, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_MDIM_SCARH_tan, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_mk316_amt, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_mk316_fal, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_Mk316_G3, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_mk316_M14, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_mk316_SCARH, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_mk316_SCARH_camo, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_mk316_SCARH_MW2, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_mk316_SCARH_tan, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_S_amt, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_S_fal, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_S_G3, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_S_M14, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_S_SCARH, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_S_SCARH_camo, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_S_SCARH_MW2, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_S_SCARH_tan, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_T_amt, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_T_fal, 20 + BULPRICE*20, 100)
+ITEM( hlc_20rnd_762x51_T_G3, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_T_M14, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_T_M1941, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_T_SCARH, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_T_SCARH_camo, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_T_SCARH_MW2, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_T_SCARH_tan, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_TDim_amt, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_TDim_fal, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_Tdim_M14, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_TDim_SCARH, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_TDim_SCARH_camo, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_TDIM_SCARH_MW2, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_762x51_TDim_SCARH_tan, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_763x25_B_M712, 20 + BULPRICE*20, 100)
+ITEM( hlc_20Rnd_763x25_JHP_M712, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_556x45_EPR, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_556x45_M, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_556x45_MDim, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_556x45_S, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_556x45_SOST, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_556x45_SPR, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_556x45_t, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_556x45_TDim, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_Worn_556x45_EPR, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_Worn_556x45_M, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_Worn_556x45_MDim, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_Worn_556x45_S, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_Worn_556x45_SOST, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_Worn_556x45_SPR, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_Worn_556x45_t, 20 + BULPRICE*20, 100)
+ITEM( hlc_20RndSTANAG_Worn_556x45_TDim, 20 + BULPRICE*20, 100)
+ITEM( hlc_24Rnd_75x55_ap_stgw, 20 + BULPRICE*24, 100)
+ITEM( hlc_24Rnd_75x55_B_stgw, 20 + BULPRICE*24, 100)
+ITEM( hlc_24Rnd_75x55_T_stgw, 20 + BULPRICE*24, 100)
+ITEM( hlc_250Rnd_762x51_B_MG3, 20 + BULPRICE*250, 100)
+ITEM( hlc_250Rnd_762x51_Barrier_MG3, 20 + BULPRICE*250, 100)
+ITEM( hlc_250Rnd_762x51_M_MG3, 20 + BULPRICE*250, 100)
+ITEM( hlc_250Rnd_762x51_mdim_MG3, 20 + BULPRICE*250, 100)
+ITEM( hlc_250Rnd_762x51_T_MG3, 20 + BULPRICE*250, 100)
+ITEM( hlc_25Rnd_9x19mm_JHP_AUG, 20 + BULPRICE*25, 100)
+ITEM( hlc_25Rnd_9x19mm_M882_AUG, 20 + BULPRICE*25, 100)
+ITEM( hlc_25Rnd_9x19mm_subsonic_AUG, 20 + BULPRICE*25, 100)
+ITEM( hlc_29rnd_300BLK_STANAG, 20 + BULPRICE*29, 100)
+ITEM( hlc_29rnd_300BLK_STANAG_S, 20 + BULPRICE*29, 100)
+ITEM( hlc_29rnd_300BLK_STANAG_T, 20 + BULPRICE*29, 100)
+ITEM( hlc_30Rnd_10mm_B_MP5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_10mm_JHP_MP5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_EMAG_S, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_EMAG_T, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_PMAG_S, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_PMAG_T, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_SCAR_S, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_SCAR_T, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_STANAGHD_S, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_300BLK_STANAGHD_T, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_B_AK, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_B_AK_Black, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_B_AK_Plum, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_EP_ak, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_EP_ak_Black, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_EP_ak_Plum, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_m_ak, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_m_ak_Black, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_m_ak_Plum, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_S_AK, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_S_AK_Black, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_S_AK_Plum, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_t_ak, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_t_ak_Black, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_545x39_t_ak_Plum, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_B_AUG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_b_HK33, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_EPR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_EPR_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_EPR_G36, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_EPR_HK33, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_EPR_L5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_EPR_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_EPR_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_EPR_sg550, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_EPR_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_M_AUG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M_G36, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M_HK33, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M_L5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M_sg550, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_M_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_MDim, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_MDIM_AUG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_MDim_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_MDIM_G36, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_mdim_HK33, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_MDim_L5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_MDim_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_MDim_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_MDIM_sg550, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_MDim_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_S, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_S_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_S_G36, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_S_L5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_S_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_S_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_S_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SOST, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_SOST_AUG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SOST_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SOST_G36, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SOST_HK33, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SOST_L5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SOST_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SOST_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_SOST_sg550, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SOST_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SPR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_SPR_AUG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SPR_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SPR_G36, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SPR_HK33, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SPR_L5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SPR_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SPR_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_SPR_sg550, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_SPR_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_t, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_T_AUG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_t_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_t_HK33, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_t_L5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_t_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_t_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_T_sg550, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_t_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_TDim, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_TDIM_AUG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_TDim_EMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_TDIM_G36, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_tdim_HK33, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_TDim_L5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_TDim_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_TDim_SCAR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_556x45_TDIM_sg550, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_TDim_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_556x45_Tracers_G36, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_FMJ, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_FMJ_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_FMJ_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_IRDIM, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_IRDIM_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_IRDIM_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_MFMJ, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_MFMJ_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_MFMJ_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_MIRDIM, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_MIRDIM_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_MIRDIM_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_OTM, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_OTM_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_OTM_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_Sub, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_Sub_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_Sub_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_Tracer, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_Tracer_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_68x43_Tracer_STANAGHD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_AP_ak, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_AP_ak_6L10, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_AP_ak_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_AP_ak_PMAGD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_AP_ak_Valmet, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_b_ak, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_b_ak_6L10, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_b_ak_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_b_ak_PMAGD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_b_ak_Valmet, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_m_ak, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_m_ak_6L10, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_m_ak_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_m_ak_PMAGD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_m_ak_Valmet, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_762x39_s_ak, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_762x39_s_ak_6L10, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_762x39_s_ak_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_S_ak_PMAGD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_762x39_s_ak_Valmet, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_t_ak, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_t_ak_6L10, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_t_ak_PMAG, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_t_ak_PMAGD, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x39_t_ak_Valmet, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_B_fal, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_B_L4, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_barrier_fal, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_barrier_L4, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_762x51_M_FAL, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_762x51_M_L4, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_762x51_MDIM_FAL, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_762x51_MDIM_L4, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_mk316_fal, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_mk316_L4, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_T_fal, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_T_L4, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_TDim_fal, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_762x51_TDim_L4, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_9x19_B_MP5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_9x19_GD_MP5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30Rnd_9x19_SD_MP5, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Paracord_556x45_EPR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Paracord_556x45_M, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Paracord_556x45_MDim, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Paracord_556x45_S, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Paracord_556x45_SOST, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Paracord_556x45_SPR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Paracord_556x45_t, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Paracord_556x45_TDim, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Worn_556x45_EPR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Worn_556x45_M, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Worn_556x45_MDim, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Worn_556x45_S, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Worn_556x45_SOST, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Worn_556x45_SPR, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Worn_556x45_t, 20 + BULPRICE*30, 100)
+ITEM( hlc_30rnd_Worn_556x45_TDim, 20 + BULPRICE*30, 100)
+ITEM( hlc_40Rnd_556x45_B_AUG, 20 + BULPRICE*40, 100)
+ITEM( hlc_40Rnd_556x45_M_AUG, 20 + BULPRICE*40, 100)
+ITEM( hlc_40Rnd_556x45_MDIM_AUG, 20 + BULPRICE*40, 100)
+ITEM( hlc_40Rnd_556x45_SOST_AUG, 20 + BULPRICE*40, 100)
+ITEM( hlc_40Rnd_556x45_SPR_AUG, 20 + BULPRICE*40, 100)
+ITEM( hlc_40Rnd_556x45_T_AUG, 20 + BULPRICE*40, 100)
+ITEM( hlc_40Rnd_556x45_TDIM_AUG, 20 + BULPRICE*40, 100)
+ITEM( hlc_40Rnd_762x39_b_rpk, 20 + BULPRICE*40, 100)
+ITEM( hlc_45Rnd_545x39_b_rpk, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_545x39_b_rpkm, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_545x39_EP_rpk, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_545x39_EP_rpkm, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_545x39_m_rpk, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_545x39_m_rpkm, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_545x39_t_rpk, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_545x39_t_rpkm, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_762x39_AP_rpk, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_762x39_m_rpk, 20 + BULPRICE*45, 100)
+ITEM( hlc_45Rnd_762x39_t_rpk, 20 + BULPRICE*45, 100)
+ITEM( hlc_500rnd_762x51_Belt, 20 + BULPRICE*500, 100)
+ITEM( hlc_500rnd_762x51_Cinematic, 20 + BULPRICE*500, 100)
+ITEM( hlc_50rnd_300BLK_STANAG_EPR, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_45ACP_B_1921, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_45ACP_T_1921, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_556x45_EPR, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_556x45_M, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_556x45_MDim, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_556x45_SOST, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_556x45_SPR, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_B_fal, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_B_G3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_B_M14, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_B_MG3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_Barrier_MG3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_762x51_M_FAL, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_762x51_M_G3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_M_M14, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_M_MG3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_762x51_MDIM_FAL, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_762x51_MDIM_G3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_MDIM_M14, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_mdim_MG3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_T_fal, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_T_G3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_T_M14, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_T_MG3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_TDim_fal, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_TDim_G3, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_762x51_TDIM_M14, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_792x57_AP_MG42, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_792x57_B_MG42, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_792x57_M_MG42, 20 + BULPRICE*50, 100)
+ITEM( hlc_50Rnd_792x57_T_MG42, 20 + BULPRICE*50, 100)
+ITEM( hlc_50rnd_9x19_B_9mmar, 20 + BULPRICE*50, 100)
+ITEM( hlc_5rnd_3006_1903, 20 + BULPRICE*5, 100)
+ITEM( hlc_5rnd_3006_T_1903, 20 + BULPRICE*5, 100)
+ITEM( hlc_5rnd_300WM_AP_AWM, 20 + BULPRICE*5, 100)
+ITEM( hlc_5rnd_300WM_BTSP_AWM, 20 + BULPRICE*5, 100)
+ITEM( hlc_5rnd_300WM_FMJ_AWM, 20 + BULPRICE*5, 100)
+ITEM( hlc_5rnd_300WM_mk248_AWM, 20 + BULPRICE*5, 100)
+ITEM( hlc_5rnd_300WM_SBT_AWM, 20 + BULPRICE*5, 100)
+ITEM( hlc_5rnd_300WM_T_AWM, 20 + BULPRICE*5, 100)
+ITEM( hlc_60Rnd_545x39_b_rpk, 20 + BULPRICE*60, 100)
+ITEM( hlc_60Rnd_545x39_EP_rpk, 20 + BULPRICE*60, 100)
+ITEM( hlc_60Rnd_545x39_m_rpk, 20 + BULPRICE*60, 100)
+ITEM( hlc_60Rnd_545x39_t_rpk, 20 + BULPRICE*60, 100)
+ITEM( hlc_75Rnd_762x39_AP_rpk, 20 + BULPRICE*75, 100)
+ITEM( hlc_75Rnd_762x39_b_rpk, 20 + BULPRICE*75, 100)
+ITEM( hlc_75Rnd_762x39_m_rpk, 20 + BULPRICE*75, 100)
+ITEM( hlc_75Rnd_762x39_t_rpk, 20 + BULPRICE*75, 100)
+ITEM( hlc_8Rnd_357SIG_B_P239, 20 + BULPRICE*8, 100)
+ITEM( hlc_8Rnd_357SIG_JHP_P239, 20 + BULPRICE*8, 100)
+ITEM( hlc_8Rnd_40SW_B_P239, 20 + BULPRICE*8, 100)
 
-ITEM(hlc_GRD_blue, 20 + GRENPRICE, 100);
-ITEM(hlc_GRD_green, 20 + GRENPRICE, 100);
-ITEM(hlc_GRD_orange, 20 + GRENPRICE, 100);
-ITEM(hlc_GRD_purple, 20 + GRENPRICE, 100);
-ITEM(hlc_GRD_Red, 20 + GRENPRICE, 100);
-ITEM(hlc_GRD_White, 20 + GRENPRICE, 100);
-ITEM(hlc_GRD_yellow, 20 + GRENPRICE, 100);
-ITEM(hlc_VOG25_AK, 20 + GRENPRICE, 100);
+ITEM(hlc_GRD_blue, 20 + GRENPRICE, 100)
+ITEM(hlc_GRD_green, 20 + GRENPRICE, 100)
+ITEM(hlc_GRD_orange, 20 + GRENPRICE, 100)
+ITEM(hlc_GRD_purple, 20 + GRENPRICE, 100)
+ITEM(hlc_GRD_Red, 20 + GRENPRICE, 100)
+ITEM(hlc_GRD_White, 20 + GRENPRICE, 100)
+ITEM(hlc_GRD_yellow, 20 + GRENPRICE, 100)
+ITEM(hlc_VOG25_AK, 20 + GRENPRICE, 100)
 		};

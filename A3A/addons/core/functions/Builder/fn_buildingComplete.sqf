@@ -49,6 +49,7 @@ if (!_finished) exitWith {
 if (!isNull _repairObj) exitWith {
     _repairObj call A3A_fnc_repairRuinedBuilding;
     [_repairObj, QGVAR(onBuildingRepaired)] call _runCallback;
+    [CBA_EVENT_SERVER_BUILDER_OBJECT_REPAIRED, [_repairObj]] call FUNCMAIN(triggerLocalEvent);
 };
 
 // Construction case, spawn the building
@@ -59,23 +60,7 @@ if (typeOf _building  in ["A3AU_RebHelipad_Square_F","A3AU_RebHelipad_Circle_F"]
     [_building] call A3A_fnc_terrainCleaner;
 };
 
-if (_building isKindOf "Land_Scaffolding_New_F") then {
-	_scaffold = _building;
-	[_scaffold, [
-		localize "STR_TEH_ACTION_ALIGN_PLATFORMS",                             // Action title
-		{
-			params ["_target", "_caller"];
-			[_target] call A3A_fnc_alignPlatforms;
-		},
-		nil,                                        // Arguments
-		4,                                          // Priority
-		false,                                      // ShowWindow
-		true,                                       // HideOnUse
-		"",                                         // Shortcut
-		"(isPlayer _this) && (_this == vehicle _this)",  // on foot, player only
-		10                                    // Distance to appear
-	]] remoteExec ["addAction", 0, _scaffold];
-};
+[_building] call A3A_fnc_addScaffoldingAction;
 
 _building setVariable ["A3A_building", true, true];            // Used to identify removable buildings
 
@@ -83,10 +68,11 @@ A3A_buildingsToSave pushBack _building; ///could move terrain smoothing here
 publicVariable "A3A_buildingsToSave";
 
 // Allowing flagpole construction is probably not a good idea due to how markerChange handles flags atm
-if (_className isEqualTo (A3A_faction_reb get "flag")) then {
+if (_buildClass isEqualTo (A3A_faction_reb get "flag")) then {
     _building setFlagTexture (A3A_faction_reb get "flagTexture");
 };
 
 [_building, QGVAR(onBuildingCompleted)] call _runCallback;
+[CBA_EVENT_SERVER_BUILDER_OBJECT_BUILT, [_building]] call FUNCMAIN(triggerLocalEvent);
 
 nil;

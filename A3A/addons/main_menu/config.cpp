@@ -10,7 +10,6 @@ class CfgPatches
 		requiredVersion = REQUIRED_VERSION;
 		requiredAddons[] = {
 			"A3A_core",
-			"A3_UI_F",
 			"A3_Data_F_Enoch_Loadorder",
 			"A3_Map_Data",
 			"A3_Map_Stratis",
@@ -18,8 +17,7 @@ class CfgPatches
 			"A3_Map_VR",
 			"A3_Data_F_Exp",
 			"A3_Map_Malden",
-			"A3_Sounds_F_Enoch",
-			"CBA_Main"
+			"A3_Sounds_F_Enoch"
 		};
 		author = AUTHOR;
 		authors[] = { AUTHORS };
@@ -28,6 +26,7 @@ class CfgPatches
 	};
 };
 
+#pragma hemtt flag pe23_ignore_has_include
 #define A3U_DISABLE_MENU __has_include("\x\A3A\addons\menu\.disable") // Could make this 0/1 if needed internally
 
 #if A3U_DISABLE_MENU != 1

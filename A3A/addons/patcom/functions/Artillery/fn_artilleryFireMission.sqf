@@ -141,13 +141,10 @@ private _batteryArray = [];
         {
             private _veh = vehicle _x;
             private _class = typeOf _veh;
-            if ((_class == "") || {gunner _veh != _x}) then { continue; };
-
-            private _artyChk = getNumber (configFile / "CfgVehicles" / _class / "artilleryScanner");
-            if (_artyChk isEqualTo 1 && {!(_veh in _batteryArray)}) then {
-                _batteryArray pushBack _veh;
-            };
-        } forEach units _x;
+            if ((_class == "") || (gunner _veh != _x)) then { continue; };
+            private _artyChk = getNumber(configFile/"CfgVehicles"/_class/"artilleryScanner");
+            if (_artyChk isEqualTo 1) then { _batteryArray pushBackUnique _veh };
+        } forEach (units _x);
     };
 } forEach ((groups _side) select {_x getVariable ["PATCOM_ArtilleryBattery", false]});
 

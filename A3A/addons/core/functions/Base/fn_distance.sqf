@@ -207,7 +207,7 @@ private _checkNearbyPlayers = {
 
 if !(isServer) exitWith {};
 
-waitUntil { sleep 0.1; if !(isnil "theBoss") exitWith { true }; false };
+waitUntil { sleep 0.1; if !(isNil "theBoss") exitWith { true }; false };
 
 // Prepare spawner values for civ part of city spawning (keeps original init)
 { spawner setVariable [_x + "_civ", 2] } forEach citiesX;

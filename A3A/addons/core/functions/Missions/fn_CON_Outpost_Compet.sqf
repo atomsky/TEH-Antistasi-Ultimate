@@ -1,7 +1,7 @@
 params ["_markerX"];
 //Mission: Conquer the outpost, before other faction will do it.
 if (!isServer and hasInterface) exitWith{};
-private _difficultX = if (random 10 < tierWar) then {true} else {false};
+private _difficultX = random 10 < tierWar;
 private _positionX = getMarkerPos _markerX;
 private _limit = if (_difficultX) then {
 	45 call SCRT_fnc_misc_getTimeLimit
@@ -43,11 +43,7 @@ private _delay = 30 + (round random 20);
 private _targPos = markerPos _markerX;
 private _airbase = [_oppositeside, markerPos _markerX] call A3A_fnc_availableBasesAir;
 
-private _vehCount = if (_difficultX) then {
-	4;
-} else {
-	2;
-};
+private _vehCount = [2, 4] select (_difficultX);
 if (_markerX in (airportsX + milbases)) then {
 	_vehCount = 6;
 };
@@ -63,12 +59,12 @@ waitUntil {sleep 1; dateToNumber date > _dateLimitNum or {sidesX getVariable [_m
 if (dateToNumber date > _dateLimitNum) then { ///here we need to add check if defenders or players in the area are dead or if there are more attackers then defenders
 	[_taskId, "CON", "FAILED"] call A3A_fnc_taskSetState;
 	if (_difficultX) then {
-		[25,0,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
+		[20,0,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
 		[-1200, _markerSide] remoteExec ["A3A_fnc_timingCA",2];
 		[-20,theBoss] call A3A_fnc_addScorePlayer;
 		//[_oppositeside, _markerX] spawn A3A_fnc_markerChange;
 	} else {
-		[5,0,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
+		[10,0,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
 		[-600, _markerSide] remoteExec ["A3A_fnc_timingCA",2];
 		[-10,theBoss] call A3A_fnc_addScorePlayer;
 		//[_oppositeside, _markerX] spawn A3A_fnc_markerChange;
@@ -78,7 +74,7 @@ if (dateToNumber date > _dateLimitNum) then { ///here we need to add check if de
 	[_taskId, "CON", "SUCCEEDED"] call A3A_fnc_taskSetState;
 	if (_difficultX) then {
 		[0,800] remoteExec ["A3A_fnc_resourcesFIA",2];
-		[-25,0,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
+		[0,20,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
 		[1800, _markerSide] remoteExec ["A3A_fnc_timingCA",2];
 		{ 
 			[450, _x] call A3A_fnc_addMoneyPlayer;
@@ -88,7 +84,7 @@ if (dateToNumber date > _dateLimitNum) then { ///here we need to add check if de
         [300,theBoss, true] call A3A_fnc_addMoneyPlayer;
 	} else {
 		[0,600] remoteExec ["A3A_fnc_resourcesFIA",2];
-		[-20,0,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
+		[0,10,_positionX] remoteExec ["A3A_fnc_citySupportChange",2];
 		[1200, _markerSide] remoteExec ["A3A_fnc_timingCA",2];
 		{ 
 			[250, _x] call A3A_fnc_addMoneyPlayer;

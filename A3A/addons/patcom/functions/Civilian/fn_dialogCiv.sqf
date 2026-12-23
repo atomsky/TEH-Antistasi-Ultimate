@@ -6,7 +6,7 @@
         Adds local civilian dialog actions.
 
     Params:
-        _unit <Default: ObjNull>
+        _unit <Default: objNull>
 
     Scope:
         Client

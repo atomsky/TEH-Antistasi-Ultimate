@@ -12,8 +12,8 @@
 */
 
 
-#include "\A3\ui_f\hpp\defineDIKCodes.inc"
-#include "\A3\Ui_f\hpp\defineResinclDesign.inc"
+#include "\a3\ui_f\hpp\definedikcodes.inc"
+#include "\a3\ui_f\hpp\defineresincldesign.inc"
 #include "tehBulletPile.inc"
 
 private["_array","_addToArray","_unloadContainer"];
@@ -104,7 +104,7 @@ _unloadContainer = {
 					[_array,IDC_RSCDISPLAYARSENAL_TAB_CARGOBULLET,_ammo,_ammoCount] call _addToArray;
 				};
 			}else{
-				if!(_x isEqualTo "")then{
+				if(_x isNotEqualTo "")then{
 					_item = _x;
 					_amount = 1;
 					_index = _item call jn_fnc_arsenal_itemType;
@@ -119,8 +119,8 @@ _unloadContainer = {
 					};
 				};
 			};
-		}foreach _x;
-	}foreach _attItems;
+		}forEach _x;
+	}forEach _attItems;
 
 
 
@@ -136,7 +136,7 @@ _unloadContainer = {
 	} else {
 		{
 			_x select 1 call _unloadContainer;
-		} foreach (everyContainer _container_sub);
+		} forEach (everyContainer _container_sub);
 	};
 };
 

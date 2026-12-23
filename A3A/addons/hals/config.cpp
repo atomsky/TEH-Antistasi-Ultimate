@@ -1,4 +1,5 @@
 #include "script_component.hpp"
+#pragma hemtt suppress pw3_padded_arg config
 
 class CfgPatches {
     class ADDON {
@@ -18,10 +19,4 @@ class CfgPatches {
 	#include "Addons\main\config.hpp"
 #undef HALs_DEF_INIT
 
-#if __A3_DEBUG__
-    class A3A {
-        #include "CfgFunctions.hpp"
-    };
-#else
-    #include "CfgFunctions.hpp"
-#endif
+#include "CfgFunctions.hpp"

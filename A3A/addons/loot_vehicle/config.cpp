@@ -7,7 +7,7 @@ class CfgPatches
         name = "Loot Vehicle";
         author = "[1Tac] Bear, dawidseksi, atomsky";
         authorUrl = "http://www.teamonetactical.com/";
-        requiredVersion = 1.0;
+        requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = { "teh_actions", "cba_settings" };
         units[] = {};
         weapons[] = {};

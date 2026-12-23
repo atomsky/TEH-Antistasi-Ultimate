@@ -1,4 +1,4 @@
-#include "\a3\ui_f\hpp\defineDIKCodes.inc"
+#include "\a3\ui_f\hpp\definedikcodes.inc"
 
 /* Enter or Space activates the current row (the first row on open). */
 params ["_display", "_key"];

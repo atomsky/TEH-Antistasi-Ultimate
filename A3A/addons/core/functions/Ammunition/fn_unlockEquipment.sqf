@@ -14,7 +14,7 @@
 		Array of categories for item
 **/
 #include "..\..\script_component.hpp"
-#include "\A3\Ui_f\hpp\defineResinclDesign.inc"
+#include "\a3\ui_f\hpp\defineresincldesign.inc"
 
 FIX_LINE_NUMBERS()
 params ["_className", ["_noPublish", false], ["_dontAddToArsenal", false]];

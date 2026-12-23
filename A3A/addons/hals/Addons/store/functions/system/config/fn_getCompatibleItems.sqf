@@ -17,7 +17,7 @@ params [
 ];
 
 private _attachments = _classname call BIS_fnc_compatibleItems;
-_attachments append (compatibleMagazines  _classname);
+_attachments append (compatibleMagazines _classname);
 
 
 _attachments

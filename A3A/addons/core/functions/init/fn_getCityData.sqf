@@ -13,9 +13,9 @@ private _hardCodedPopulation = _townPopulations isNotEqualTo [];
 
 private _cityConfigs = "(toLower getText (_x >> ""type"") in [""namecitycapital"",""namecity"",""namevillage"",""citycenter""]) &&
 !(getText (_x >> ""Name"") isEqualTo """") && !((configName _x) in _disabledTowns)"
-configClasses (configfile >> "CfgWorlds" >> worldName >> "Names");
+configClasses (configFile >> "CfgWorlds" >> worldName >> "Names");
 if (toLowerANSI worldName isEqualTo "blud_vidda") then {
-	private _rv133 = ("configName _x == 'DefaultKeyPoint32'" configClasses (configfile >> "CfgWorlds" >> worldName >> "Names")) select 0;
+	private _rv133 = ("configName _x == 'DefaultKeyPoint32'" configClasses (configFile >> "CfgWorlds" >> worldName >> "Names")) select 0;
 	_cityConfigs pushBack _rv133; //RV-133, big city without city marker
 };
 
@@ -33,7 +33,7 @@ _cityConfigs apply {
 		_numCiv = server getVariable [_nameX, server getVariable (configName _x)]; //backwards compat to config name based pop defines
 		if (isNil "_numCiv" || {!(_numCiv isEqualType 0)}) then
 		{
-            Error_1("Bad population count data for %1", _nameX);
+            Error_1("Bad population count data for %1",_nameX);
 			_numCiv = (count (nearestObjects [_pos, ["house"], _size]));
 		};
 	}
@@ -42,15 +42,18 @@ _cityConfigs apply {
 	};
 
 	_roads = nearestTerrainObjects [_pos, ["MAIN ROAD", "ROAD", "TRACK"], _size, true, true];
-	if (count _roads > 0) then {
+	if (_roads isNotEqualTo []) then {
 		// Move marker position to the nearest road, if any
 		_pos = _roads select 0;
 	};
 	_numVeh = (count _roads) min (_numCiv / 3);
 
-	private _info = [_numCiv, _numVeh, 75, 0];
+	// Aim here is to give a bit of natural variance to the initial support values, e.g each city will have varying gov/reb support
+	private _supportGov = round (random [90, 95, 100]);
+	private _supportReb = 100 - _supportGov;
+	private _info = [_numCiv, _numVeh, _supportGov, _supportReb];
     _citiesX pushBack _nameX;
-    _citiesXData append [[_nameX, _info]]; // initial 75% gov, 0% rebel support
+    _citiesXData append [[_nameX, _info]]; // initial ~90-100% gov, ~0-10% rebel support
 	server setVariable [_nameX, _info, true];
 
     if (_isInit) then {
