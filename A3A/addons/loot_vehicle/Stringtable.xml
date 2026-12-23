@@ -2472,4 +2472,14 @@
 			</Key>
         </Container>
     </Package>
+    <Package name="Location Scavenging">
+        <Key ID="STR_TEH_SCAVENGE_DELAY">
+            <Original>Location scavenging delay (seconds)</Original>
+            <Russian>Пауза между контейнерами при автосборе (с)</Russian>
+        </Key>
+        <Key ID="STR_TEH_SCAVENGE_DELAY_DESC">
+            <Original>Time between containers scavenged at the same despawned location.</Original>
+            <Russian>Время между обработкой контейнеров на одной деактивированной локации.</Russian>
+        </Key>
+    </Package>
 </Project>

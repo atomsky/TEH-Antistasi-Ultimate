@@ -7788,4 +7788,54 @@
             </Key>
         </Container>
     </Package>
+    <Package name="TEH Campaign Economy">
+        <Key ID="STR_TEH_CAMPAIGN_ECONOMY">
+            <Original>Campaign Economy</Original>
+            <Russian>Экономика кампании</Russian>
+        </Key>
+        <Key ID="STR_TEH_POLICE_RESIDENTS">
+            <Original>Residents per required town garrison member</Original>
+            <Russian>Число жителей на одного бойца гарнизона</Russian>
+        </Key>
+        <Key ID="STR_TEH_POLICE_CAP">
+            <Original>Required town garrison cap when recruitment is unlimited</Original>
+            <Russian>Предел требуемого гарнизона при найме без ограничений</Russian>
+        </Key>
+        <Key ID="STR_TEH_POLICE_LOSS_CHANCE">
+            <Original>Town garrison casualty chance per economy tick (%)</Original>
+            <Russian>Вероятность потери бойца гарнизона за экономический цикл (%)</Russian>
+        </Key>
+        <Key ID="STR_TEH_POLICE_MAX_PENALTY">
+            <Original>Maximum town support loss per economy tick (percentage points)</Original>
+            <Russian>Максимальная потеря поддержки за экономический цикл (п. п.)</Russian>
+        </Key>
+        <Key ID="STR_TEH_POLICE_LOSS">
+            <Original>%1 lost one garrison member to criminal activity.</Original>
+            <Russian>Преступники убили одного бойца гарнизона в городе %1.</Russian>
+        </Key>
+        <Key ID="STR_TEH_POLICE_STAFFING">
+            <Original>&lt;br/&gt;Policing staff %1 / %2 required</Original>
+            <Russian>&lt;br/&gt;Охрана порядка %1 / %2 требуется</Russian>
+        </Key>
+        <Key ID="STR_TEH_TRAINING_CREDITS_SETTING">
+            <Original>Training Credits per outpost garrison member and economy tick</Original>
+            <Russian>Кредиты обучения на бойца гарнизона аванпоста за экономический цикл</Russian>
+        </Key>
+        <Key ID="STR_TEH_TRAINING_CONFIRM">
+            <Original>Upgrade Rebel Training for %1 %2 using %3 Training Credits?</Original>
+            <Russian>Повысить уровень обучения повстанцев за %1 %2 и %3 кредитов обучения?</Russian>
+        </Key>
+        <Key ID="STR_TEH_FACTORY_RESTORE_COST">
+            <Original>Factory restoration cost</Original>
+            <Russian>Стоимость восстановления фабрики</Russian>
+        </Key>
+        <Key ID="STR_TEH_FACTORY_RESTORE_UNAVAILABLE">
+            <Original>The factory must be destroyed and under rebel control.</Original>
+            <Russian>Восстановить можно только разрушенную фабрику под контролем повстанцев.</Russian>
+        </Key>
+        <Key ID="STR_TEH_PURCHASE_RETRY">
+            <Original>The purchase has changed or the treasury is busy. Open the action again.</Original>
+            <Russian>Условия покупки изменились или казна занята. Откройте действие ещё раз.</Russian>
+        </Key>
+    </Package>
 </Project>

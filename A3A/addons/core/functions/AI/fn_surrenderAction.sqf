@@ -55,6 +55,7 @@ private _surrenderCrateType = if (_unit getVariable ["isRival", false]) then {
 	(Faction(_unitSide)) get "surrenderCrate"
 };
 private _boxX = _surrenderCrateType createVehicle position _unit;
+_boxX setVariable ["LV_surrenderLoot", true, true];
 _boxX allowDamage false;
 clearMagazineCargoGlobal _boxX;
 clearWeaponCargoGlobal _boxX;

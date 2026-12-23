@@ -536,7 +536,7 @@ class A3A_HqDialog : A3A_DefaultDialog
                         {
                             idc = -1;
                             text = $STR_antistasi_dialogs_hq_train_button;
-                            onButtonClick = "[] call A3A_fnc_FIAskillAdd; [""updateMainTab""] call A3A_fnc_hqDialog"; // TODO UI-update: Update tooltip with price
+                            onButtonClick = "[] spawn A3A_fnc_FIAskillAdd";
                             x = 60 * GRID_W;
                             y = 7 * GRID_H;
                             w = 22 * GRID_W;

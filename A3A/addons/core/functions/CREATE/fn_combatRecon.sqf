@@ -17,12 +17,30 @@ _spawnPos = getMarkerPos (selectRandom _potentials);
 _spawnPos = [_spawnPos, 0, 50, 5, 0, 20, 0] call BIS_fnc_findSafePos;
 
 // Select and spawn group
-private _composition = [];
-if (random 100 > (15 + 3 * tierWar)) then {
-	_composition = selectRandom (_faction get "groupsMilitiaMedium"); //4 men
-} else { 
-	_composition = selectRandom (_faction get "groupsMilitiaSquads"); //8 men
+private _largeGroup = random 100 <= (15 + 3 * tierWar);
+private _groupSize = [4, 8] select _largeGroup;
+private _militiaKey = ["groupsMilitiaMedium", "groupsMilitiaSquads"] select _largeGroup;
+private _tieredKey = ["groupsTierMedium", "groupsTierSquads"] select _largeGroup;
+private _militaryGroups = (_faction getOrDefault [_tieredKey, []]) apply {_x param [1, []]};
+private _pools = [
+	_faction getOrDefault [_militiaKey, []],
+	_militaryGroups,
+	_faction getOrDefault ["groupSpecOpsRandom", []]
+] apply {
+	(_x select {_x isEqualType [] && {count _x >= _groupSize}}) apply {_x select [0, _groupSize]}
 };
+private _grade = [[0, 1, 2]] call SCRT_fnc_unit_getTiered;
+private _composition = [];
+{
+	private _pool = (_pools # _x) select {
+		_x findIf {
+			!(_x isEqualType "") || {_x == ""} ||
+			{isNil { A3A_customUnitTypes getVariable _x } && {!(_x isKindOf ["CAManBase", configFile >> "CfgVehicles"])}}
+		} == -1
+	};
+	if (_pool isNotEqualTo []) exitWith { _composition = selectRandom _pool };
+} forEach ([_grade] + ([0, 1, 2] - [_grade]));
+if (_composition isEqualTo []) exitWith {};
 private _grp = [_spawnPos, _sideX, _composition] call A3A_fnc_spawnGroup;
 
 // Initialize units

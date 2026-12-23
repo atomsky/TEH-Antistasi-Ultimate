@@ -291,7 +291,8 @@ switch (_mode) do
         private _hrText = _display displayCtrl A3A_IDC_FACTIONHRTEXT;
         private _trainingText = _display displayCtrl A3A_IDC_FACTIONTRAININGTEXT;
         _hrText ctrlSetText str _hr;
-        _trainingText ctrlSetText format ["%1 / 20", _trainingLevel];
+        (call A3A_fnc_rebelTrainingQuote) params ["", "", "_trainingCap"];
+        _trainingText ctrlSetText format ["%1 / %2", _trainingLevel, _trainingCap];
 
         private _factionMoney = server getVariable ["resourcesFIA", 0];
         private _factionMoneyText = _display displayCtrl A3A_IDC_FACTIONMONEYTEXT;

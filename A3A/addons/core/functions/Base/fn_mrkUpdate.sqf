@@ -233,6 +233,11 @@ if (_markerSide == teamPlayer && !(_originalName in milAdministrationsX)) then {
     private _limitStr = if (_garrisonLimit != -1) then {format ["/%1", _garrisonLimit]} else {""};
     
     _additionalDescription = _additionalDescription + format [localize "STR_A3U_HOVER_GARRISON", _numberOfTroops, _limitStr];
+    if (_originalName in citiesX) then {
+        _additionalDescription = _additionalDescription + format [
+            localize "STR_TEH_POLICE_STAFFING", _numberOfTroops, [_originalName] call A3A_fnc_townPoliceRequirement
+        ];
+    };
 };
 
 if (_additionalDescription != "") then {

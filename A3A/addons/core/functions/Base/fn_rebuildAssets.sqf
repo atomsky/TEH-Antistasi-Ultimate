@@ -1,7 +1,22 @@
 #include "..\..\script_component.hpp"
 FIX_LINE_NUMBERS()
 
-params ["_site", "_position"];
+params ["_site", "_position", ["_quotedCost", -1]];
+
+if (_site in factories) exitWith {
+    if (_quotedCost < 0) then {
+        _quotedCost = round (missionNamespace getVariable ["TEH_factoryRestoreCost", 5000]);
+        [_site, _quotedCost] spawn {
+            params ["_site", "_cost"];
+            private _message = format [localize "STR_A3U_CONTEXT_REBUILD_COST", _cost, A3A_faction_civ get "currencySymbol"];
+            if ([_message, localize "STR_notifiers_rebuild_assets_header", true, true] call BIS_fnc_guiMessage) then {
+                [_site, player, _cost] remoteExecCall ["A3A_fnc_rebuildEconomicAssets", 2];
+            };
+        };
+    } else {
+        [_site, player, _quotedCost] remoteExecCall ["A3A_fnc_rebuildEconomicAssets", 2];
+    };
+};
 
 private _nameDest = [_site] call A3A_fnc_localizar;
 
@@ -31,7 +46,7 @@ if (_site in outposts || {_site in mrkAntennas}) then {
 };
 
 // Check for Economic Site
-if ((_site in factories || _site in resourcesX) && _site in destroyedSites) then {
+if (_site in resourcesX && _site in destroyedSites) then {
     _economyDead = _site;
     _cost = 5000; // Economy specific cost
     Debug_1("Rebuilding Economic Site %1", _economyDead);

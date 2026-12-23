@@ -37,6 +37,7 @@ if !(canSuspend) exitWith { _this spawn FUNC(doRebuildAssets) };
 
 private _cost = 5000;
 if (_marker in mrkAntennas) then { _cost = 3500; };
+if (_marker in factories) then { _cost = round (missionNamespace getVariable ["TEH_factoryRestoreCost", 5000]); };
 
 private _civFaction = missionNamespace getVariable ["A3A_faction_civ", createHashMap];
 private _currencySymbol = _civFaction getOrDefault ["currencySymbol", "$"];
@@ -52,7 +53,7 @@ private _result = [
 ] call BIS_fnc_guiMessage;
 
 if (_result) then {
-    [_marker, markerPos _marker] call A3A_fnc_rebuildAssets;
+    [_marker, markerPos _marker, _cost] call A3A_fnc_rebuildAssets;
 };
 
 nil;

@@ -18,6 +18,22 @@
     {}
 ] call CBA_fnc_addSetting;
 
+[
+    "TEH_scavengeDelay", "SLIDER",
+    [localize "STR_TEH_SCAVENGE_DELAY", localize "STR_TEH_SCAVENGE_DELAY_DESC"],
+    "TEH Loot Vehicle", [10, 60, 30, 0], 1
+] call CBA_fnc_addSetting;
+
+if (isServer) then {
+    addMissionEventHandler ["EntityKilled", {
+        params ["_unit"];
+        if (isPlayer _unit || {getPlayerUID _unit != ""}) then {
+            _unit setVariable ["LV_personalLoot", true];
+        };
+    }];
+    [] spawn loot_vehicle_fnc_scavengeLocations;
+};
+
 // The action is client-side, but each casualty must be moved on its owner.
 ["LootVehicle_unloadCasualties", {
     _this call loot_vehicle_fnc_unloadCasualtiesLocal;

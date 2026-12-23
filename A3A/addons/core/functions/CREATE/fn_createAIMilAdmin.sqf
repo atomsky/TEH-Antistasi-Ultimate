@@ -251,14 +251,32 @@ private _ammoBox = if (garrison getVariable [_marker + "_lootCD", 0] == 0) then 
 		-10
 	];
 	
-	private _playerCount = count (allPlayers - entities "HeadlessClient_F");
-	private _crateContents = selectRandom [
-		[_ammoBox, 2, _playerCount, 0, 0, 1, (round random [6,8,9]), 0, 0, 0, 0, 0, 0, 0, 0, 1, _playerCount, 0, 0],
-		[_ammoBox, 3, _playerCount, 0, 0, 1, (round random [4,5,7]), 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-		[_ammoBox, 4, _playerCount, 0, 0, 1, (round random [6,8,9]), 1, 1, 0, 0, 0, 0, 1, 0, 0, _playerCount, 0, 0]
-	];
+	clearWeaponCargoGlobal _ammoBox;
+	clearMagazineCargoGlobal _ammoBox;
+	clearItemCargoGlobal _ammoBox;
+	clearBackpackCargoGlobal _ammoBox;
 
-	_crateContents call A3A_fnc_fillLootCrate;
+	// Like Bob's cache, take the rifle, attachments and loaded magazine from a faction loadout.
+	if (isNil "A3U_forbiddenItems") then { call A3U_fnc_grabForbiddenItems };
+	private _forbidden = A3U_forbiddenItems;
+	private _rifleman = (_faction getOrDefault ["loadouts", createHashMap]) getOrDefault ["military_Rifleman", []];
+	private _rifles = ((_rifleman param [0, [], [[]]]) apply {_x param [0, [], [[]]]}) select {
+		private _weapon = _x param [0, "", [""]];
+		private _magazine = (_x param [4, [], [[]]]) param [0, "", [""]];
+		_weapon != "" && {_magazine != ""} &&
+		{isClass (configFile >> "CfgWeapons" >> _weapon)} &&
+		{isClass (configFile >> "CfgMagazines" >> _magazine)} &&
+		{!(_weapon in _forbidden) && {!((_weapon call BIS_fnc_baseWeapon) in _forbidden)} && {!(_magazine in _forbidden)}}
+	};
+	if (_rifles isNotEqualTo []) then {
+		private _rifle = selectRandom _rifles;
+		private _quantity = crateWepNumMax max 1;
+		_ammoBox addWeaponCargoGlobal [_rifle # 0, _quantity];
+		{
+			_ammoBox addItemCargoGlobal [_x, _quantity];
+		} forEach ((_rifle select [1, 3]) - ([""] + _forbidden));
+		_ammoBox addMagazineCargoGlobal [_rifle # 4 # 0, (_quantity * crateAmmoNumMax) max 3];
+	};
 	//[_ammoBox, nil, true] call A3A_Logistics_fnc_addLoadAction;
 	//[_ammoBox] remoteExec ["SCRT_fnc_common_addActionMove", [teamPlayer, civilian], _ammoBox];
 

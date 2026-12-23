@@ -239,6 +239,7 @@ switch (_mode) do
             ["skillFIA", [0], true],
             ["staticsX", [[]], true],
             ["supportPoints", [0], true],
+            ["TEH_trainingCredits", [0], true],
             ["traderPosition", [[]], true],
             ["unlockedVehicleTypes", [[]], true],
             ["usesWurzelGarrison", [false], true],

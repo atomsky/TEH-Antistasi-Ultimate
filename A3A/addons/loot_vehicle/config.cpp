@@ -22,6 +22,14 @@ class CfgFunctions
         {
             file = QPATHTOFOLDER(functions);
             class transferToVehicle {};
+            class extractLoot {};
+            class isEmptySource {};
+            class isIntelProtected {};
+            class protectPersonalLoot {};
+            class scavengeLocations {};
+            class scavengeArea {};
+            class scavengeSource {};
+            class scavengeSourceClasses {};
             class looterAmbush {};
             class registerActions {};
             class getCargoHolders {};
@@ -39,5 +47,13 @@ class Extended_PostInit_EventHandlers
     class loot_vehicle
     {
         init = "call compile preprocessFileLineNumbers '\x\A3A\addons\loot_vehicle\XEH_postInit.sqf'";
+    };
+};
+
+class Extended_Put_EventHandlers
+{
+    class CAManBase
+    {
+        loot_vehicle_personalLoot = "_this call loot_vehicle_fnc_protectPersonalLoot";
     };
 };

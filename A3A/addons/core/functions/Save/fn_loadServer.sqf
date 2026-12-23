@@ -85,6 +85,7 @@ if (isServer) then {
 		"staticsX",
 		"supportPoints",
 		"tasks",
+		"TEH_trainingCredits",
 		"testingTimerIsActive",
 		"traderDiscount",
 		"traderPosition",

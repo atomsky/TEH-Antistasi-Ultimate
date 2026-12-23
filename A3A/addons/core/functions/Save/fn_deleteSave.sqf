@@ -39,7 +39,7 @@ if (!isNil "_saveDataHM") then {
 		_namespace setVariable [_x + _postfix, nil];
 	} forEach [
 		"countCA", "gameMode", "bombRuns", "membersX", "antennas",
-		"mrkSDK", "mrkCSAT", "posHQ", "dateX", "skillFIA", "destroyedSites", "distanceSPWN",
+		"mrkSDK", "mrkCSAT", "posHQ", "dateX", "skillFIA", "TEH_trainingCredits", "destroyedSites", "distanceSPWN",
 		"chopForest", "weather", "destroyedBuildings", "aggressionOccupants",
 		"aggressionInvaders", "resourcesFIA", "hr", "staticsX", "jna_datalist",
 		"prestigeOPFOR", "prestigeBLUFOR", "garrison", "wurzelGarrison", "usesWurzelGarrison", "minesX",

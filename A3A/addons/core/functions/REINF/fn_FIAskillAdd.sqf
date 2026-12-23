@@ -1,71 +1,23 @@
-#define SKILL_CAP 40
-
 #include "..\..\script_component.hpp"
 FIX_LINE_NUMBERS()
 
+if (!canSuspend) exitWith { _this spawn A3A_fnc_FIAskillAdd };
+
+private _title = format [localize "STR_notifiers_skill_header", FactionGet(reb, "name")];
 if (player != theBoss) exitWith {
-    [
-        localize "STR_notifiers_fail_type",
-        format [localize "STR_notifiers_skill_header", FactionGet(reb, "name")],
-        parseText (localize "STR_notifiers_skill_add_error_no_commander"),
-        30
-    ] spawn SCRT_fnc_ui_showMessage;
+    ["STR_notifiers_skill_add_error_no_commander"] call A3A_fnc_rebelTrainingFeedback;
 };
 
-if (skillFIA >= SKILL_CAP) exitWith {
-    [
-        localize "STR_notifiers_fail_type",
-        format [localize "STR_notifiers_skill_header", FactionGet(reb, "name")],
-        parseText (localize "STR_notifiers_skill_add_error_max"),
-        30
-    ] spawn SCRT_fnc_ui_showMessage;
+private _level = skillFIA;
+(call A3A_fnc_rebelTrainingQuote) params ["_price", "_cash", "_cap"];
+if (_level >= _cap) exitWith {
+    ["STR_notifiers_skill_add_error_max"] call A3A_fnc_rebelTrainingFeedback;
 };
 
-private _resourcesFIA = server getVariable "resourcesFIA";
-private _costs = 1000 + (1.5*(skillFIA *750));
-
-private _result = [(format["Are you sure? Price will be %2%1", _costs, A3A_faction_civ get "currencySymbol"]), "Confirm", true, true] call BIS_fnc_guiMessage;
-
-if (_result isEqualTo false) exitWith {
-    [
-        localize "STR_notifiers_fail_type",
-        format [localize "STR_notifiers_skill_header", FactionGet(reb, "name")],
-        parseText localize "STR_notifiers_skill_cancelled",
-        30
-    ] spawn SCRT_fnc_ui_showMessage;
+private _currency = A3A_faction_civ get "currencySymbol";
+private _message = format [localize "STR_TEH_TRAINING_CONFIRM", _cash, _currency, _price - _cash];
+if !([_message, _title, true, true] call BIS_fnc_guiMessage) exitWith {
+    ["STR_notifiers_skill_cancelled"] call A3A_fnc_rebelTrainingFeedback;
 };
 
-if (_resourcesFIA < _costs) exitWith {
-    [
-        localize "STR_notifiers_fail_type",
-        format [localize "STR_notifiers_skill_header", FactionGet(reb, "name")],
-        parseText format [localize "STR_notifiers_skill_add_no_money", FactionGet(reb, "name"), _costs, A3A_faction_civ get "currencySymbol"],
-        30
-    ] spawn SCRT_fnc_ui_showMessage;
-};
-
-_resourcesFIA = _resourcesFIA - _costs;
-skillFIA = skillFIA + 1;
-
-[
-    localize "STR_notifiers_success_type",
-    format [localize "STR_notifiers_skill_header", FactionGet(reb, "name")],
-    parseText format [(localize "STR_notifiers_skill_success"),skillFIA, FactionGet(reb, "name")],
-    15
-] spawn SCRT_fnc_ui_showMessage;
-
-publicVariable "skillFIA";
-server setVariable ["resourcesFIA",_resourcesFIA,true];
-[] spawn A3A_fnc_statistics;
-{
-    _costs = server getVariable _x;
-    _costs = round (_costs + (_costs * (skillFIA/840)));
-    server setVariable [_x,_costs,true];
-} forEach FactionGet(reb,"unitsSoldiers");
-
-
-private _display = findDisplay 60000;
-if !(str (_display) == "no display") then {
-    private _title = _display displayCtrl 3102;
-    _title ctrlSetText format [localize "STR_commander_menu_skill_level_title", FactionGet(reb, "name"), skillFIA, SKILL_CAP];
-};
+[player, _level, _cash] remoteExecCall ["A3A_fnc_rebelTrainingUpgrade", 2];

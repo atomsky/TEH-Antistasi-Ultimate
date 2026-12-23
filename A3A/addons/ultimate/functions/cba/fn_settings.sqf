@@ -2,6 +2,18 @@
 
 private _settingHeader = ["[Antistasi Ultimate]", "Gameplay"]; // This ensures the main menu setting is at the top
 
+{
+    _x params ["_name", "_label", "_range"];
+    [_name, "SLIDER", localize _label, ["TEH Antistasi Ultimate", localize "STR_TEH_CAMPAIGN_ECONOMY"], _range, 1] call CBA_fnc_addSetting;
+} forEach [
+    ["TEH_policeResidentsPerUnit", "STR_TEH_POLICE_RESIDENTS", [25, 500, 100, 0]],
+    ["TEH_policeUnlimitedCap", "STR_TEH_POLICE_CAP", [1, 100, 20, 0]],
+    ["TEH_policeLossChance", "STR_TEH_POLICE_LOSS_CHANCE", [0, 100, 5, 0]],
+    ["TEH_policeMaxPenalty", "STR_TEH_POLICE_MAX_PENALTY", [0, 20, 3, 1]],
+    ["TEH_trainingCreditsPerUnit", "STR_TEH_TRAINING_CREDITS_SETTING", [0, 250, 100, 0]],
+    ["TEH_factoryRestoreCost", "STR_TEH_FACTORY_RESTORE_COST", [1, 50000, 5000, 0]]
+];
+
 [
     "A3U_setting_enableAdvancedTowing", // Internal setting name, should always contain a tag! This will be the global variable which takes the value of the setting.
     "CHECKBOX", // setting type

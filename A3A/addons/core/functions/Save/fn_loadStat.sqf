@@ -28,7 +28,7 @@ if (isNil "specialVarLoads") then {
     specialVarLoads = [
         "minesX","staticsX","antennas","mrkNATO","mrkSDK",
         "posHQ","hr","dateX","prestigeOPFOR",
-        "prestigeBLUFOR","resourcesFIA","skillFIA","destroyedSites", "occupantsRadioKeys", "invaderRadioKeys",
+        "prestigeBLUFOR","resourcesFIA","skillFIA","TEH_trainingCredits","destroyedSites", "occupantsRadioKeys", "invaderRadioKeys",
         "garrison","tasks","membersX","destroyedBuildings",
         "chopForest","weather","killZones","jna_dataList","controlsSDK","mrkCSAT",
         "bombRuns","wurzelGarrison","aggressionOccupants", "aggressionInvaders", "enemyResources", "HQKnowledge",
@@ -176,6 +176,12 @@ if (_varName in specialVarLoads) then {
                 };
                 server setVariable [_x,_costs,true];
             } forEach FactionGet(reb,"unitsSoldiers");
+        };
+        case "TEH_trainingCredits": {
+            if (_varValue isEqualType 0 && {finite _varValue}) then {
+                TEH_trainingCredits = _varValue max 0;
+                publicVariable "TEH_trainingCredits";
+            };
         };
 
         case 'HR_Garage': {

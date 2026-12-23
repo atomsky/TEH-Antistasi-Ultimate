@@ -1,4 +1,3 @@
-#define SKILL_CAP 40
 
 #include "..\UILayouts\ids.inc"
 #include "..\script_component.hpp"
@@ -244,7 +243,8 @@ private _gameInfoText = format [
 ctrlSetText [A3A_IDC_COMMANDER_MENU_GAME_INFO_DESCRIPTION_TEXT, _gameInfoText];
 ctrlSetText [A3A_IDC_COMMANDER_MENU_GAME_INFO_SERVER_MEMBERS_TEXT, ([] call A3A_fnc_membersList)];
 
-private _fiaTrainingText = format [localize "STR_commander_menu_skill_level_title", A3A_faction_reb get "name", skillFIA, SKILL_CAP];
+(call A3A_fnc_rebelTrainingQuote) params ["", "", "_trainingCap"];
+private _fiaTrainingText = format [localize "STR_commander_menu_skill_level_title", A3A_faction_reb get "name", skillFIA, _trainingCap];
 ctrlSetText [A3A_IDC_COMMANDER_MENU_HQ_REBEL_SKILL_TITLE, _fiaTrainingText];
 
 //showing reroll button if task was completed

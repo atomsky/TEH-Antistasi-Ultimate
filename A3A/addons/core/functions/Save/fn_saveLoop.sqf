@@ -164,8 +164,14 @@ private _antennasDeadPositions = [];
 ["mrkCSAT", (markersX - controlsX) select {sidesX getVariable [_x,sideUnknown] == Invaders}] call A3A_fnc_setStatVariable;
 ["posHQ", [getMarkerPos respawnTeamPlayer,[getDir boxX,getPos boxX],[getDir mapX,getPos mapX],getPos flagX,[getDir vehicleBox,getPos vehicleBox]]] call A3A_fnc_setStatVariable;
 ["dateX", date] call A3A_fnc_setStatVariable;
-["skillFIA", skillFIA] call A3A_fnc_setStatVariable;
-["destroyedSites", destroyedSites] call A3A_fnc_setStatVariable;
+private _economySnapshot = [];
+isNil {
+	_economySnapshot = [skillFIA, TEH_trainingCredits, +destroyedSites, server getVariable "resourcesFIA"];
+};
+_economySnapshot params ["_savedSkill", "_savedCredits", "_savedDestroyedSites", "_savedTreasury"];
+["skillFIA", _savedSkill] call A3A_fnc_setStatVariable;
+["TEH_trainingCredits", _savedCredits] call A3A_fnc_setStatVariable;
+["destroyedSites", _savedDestroyedSites] call A3A_fnc_setStatVariable;
 ["distanceSPWN", distanceSPWN] call A3A_fnc_setStatVariable;		// backwards compatibility
 ["chopForest", chopForest] call A3A_fnc_setStatVariable;
 ["weather",[fogParams,overcast,gusts,humidity,lightnings,rain,rainParams,rainbow,waves,wind,windDir,windStr]] call A3A_fnc_setStatVariable; //rrobably should be rain
@@ -229,7 +235,7 @@ Info_1("Saving occupants radio keys: %1", occupantsRadioKeys);
 private ["_hrBackground","_resourcesBackground","_veh","_typeVehX","_weaponsX","_ammunition","_items","_backpcks","_containers","_arrayEst","_posVeh","_dierVeh","_prestigeOPFOR","_prestigeBLUFOR","_city","_dataX","_markersX","_garrison","_arrayMrkMF","_positionOutpost","_typeMine","_posMine","_detected","_typesX","_exists","_friendX"];
 
 _hrBackground = (server getVariable "hr") + ({(alive _x) and (not isPlayer _x) and (_x getVariable ["spawner",false]) and ((group _x in (hcAllGroups theBoss) or (isPlayer (leader _x))) and (side group _x == teamPlayer))} count allUnits);
-_resourcesBackground = server getVariable "resourcesFIA";
+_resourcesBackground = _savedTreasury;
 {
 	_friendX = _x;
 	if ((_friendX getVariable ["spawner",false]) and (side group _friendX == teamPlayer))then {

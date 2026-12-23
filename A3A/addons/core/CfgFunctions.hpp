@@ -186,6 +186,8 @@ class CfgFunctions
             class rebuildAssets {};
             class rebuildEconomicAssets {};
             class rebuildRadioTower {};
+            class townPoliceRequirement {};
+            class townPoliceTick {};
             class relocateHQObjects {};
             class repairRuinedBuilding {};
             class resourceCheckSkipTime {};
@@ -599,6 +601,9 @@ class CfgFunctions
             class equipRebel {};
             class FIAinit {};
             class FIAskillAdd {};
+            class rebelTrainingFeedback {};
+            class rebelTrainingQuote {};
+            class rebelTrainingUpgrade {};
             class garrisonAdd {};
             class garrisonDialog {};
             class postmortem {};

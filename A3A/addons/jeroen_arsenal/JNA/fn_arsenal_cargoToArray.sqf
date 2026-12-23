@@ -17,7 +17,7 @@
 #include "tehBulletPile.inc"
 
 private["_array","_addToArray","_unloadContainer"];
-params ["_container", ["_isPlayer", false]];
+params ["_container", ["_isPlayer", false], ["_normalizedLoot", false, [false, []]]];
 
 _array = [[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]];
 
@@ -31,6 +31,24 @@ _addToArray = {
 	if!(_index == -1 || _item isEqualTo ""|| _amount == 0)then{
 		_array set [_index,[_array select _index,[_item,_amount]] call jn_fnc_arsenal_addToArray];
 	};
+};
+
+// Loot Vehicle already extracted and normalized these items and partial magazines.
+if (_normalizedLoot isEqualType []) exitWith {
+	_normalizedLoot params ["_items", "_backpacks", "_magazines"];
+	{
+		[_array, _x call jn_fnc_arsenal_itemType, _x, 1] call _addToArray;
+	} forEach _items;
+	{
+		[_array, IDC_RSCDISPLAYARSENAL_TAB_BACKPACK, _x, 1] call _addToArray;
+	} forEach _backpacks;
+	{
+		_x params ["_magazine", "_rounds"];
+		private _ammo = getText (configFile >> "CfgMagazines" >> _magazine >> "ammo");
+		[_array, IDC_RSCDISPLAYARSENAL_TAB_CARGOMAGALL, _magazine, 1] call _addToArray;
+		[_array, IDC_RSCDISPLAYARSENAL_TAB_CARGOBULLET, _ammo, _rounds] call _addToArray;
+	} forEach _magazines;
+	_array
 };
 
 //recursion function to check all sub containers

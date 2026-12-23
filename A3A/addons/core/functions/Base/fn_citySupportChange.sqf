@@ -2,10 +2,7 @@
 FIX_LINE_NUMBERS()
 if (!isServer) exitWith {Error("Server-only function miscalled")};
 
-waitUntil {!cityIsSupportChanging};
-cityIsSupportChanging = true;
-
-params [["_changeGov", ""], ["_changeReb", ""], ["_pos","",["",[]]], ["_scaled", true], ["_isRadio", false]];
+params [["_changeGov", ""], ["_changeReb", ""], ["_pos","",["",[]]], ["_scaled", true], ["_isRadio", false], ["_requiredSide", sideUnknown]];
 
 if !(_changeGov isEqualType 0) exitWith {Error("Function was called incorrectly. First param must be a number.")};
 if !(_changeReb isEqualType 0) exitWith {Error("Function was called incorrectly. Second param must be a number.")};
@@ -14,6 +11,12 @@ if (_pos isEqualTo "" || {_pos isEqualTo []}) exitWith {
 };
 
 private _city = if (_pos isEqualType "") then {_pos} else {[citiesX, _pos] call BIS_fnc_nearestPosition};
+waitUntil {!cityIsSupportChanging};
+cityIsSupportChanging = true;
+if (_requiredSide != sideUnknown && {sidesX getVariable [_city, sideUnknown] != _requiredSide}) exitWith {
+	cityIsSupportChanging = false;
+	false
+};
 private _cityData = A3A_townData get _city;
 if (isNil "_cityData" || {!(_cityData isEqualType [])}) exitWith
 {

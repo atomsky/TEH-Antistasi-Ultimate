@@ -125,6 +125,7 @@ DECLARE_SERVER_VAR(AAFpatrols,0);
 DECLARE_SERVER_VAR(chopForest, false);
 
 DECLARE_SERVER_VAR(skillFIA, 5);																		//Initial skill level for FIA soldiers
+DECLARE_SERVER_VAR(TEH_trainingCredits, 0);
 //Initial Occupant Aggression
 DECLARE_SERVER_VAR(aggressionOccupants, 0);
 DECLARE_SERVER_VAR(aggressionStackOccupants, []);

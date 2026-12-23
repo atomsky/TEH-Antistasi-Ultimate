@@ -197,7 +197,7 @@ _grp setFormation "COLUMN";
 
 // Turn on emergency lights (if supported)
 _veh animateSource ["lights_em_hide", 1];
-[_veh,'CustomSoundController1',1,0.2] remoteExec ['BIS_fnc_setCustomSoundController', 0, ['CustomSoundController1', netID this] joinString ':'];
+[_veh,'CustomSoundController1',1,0.2] remoteExec ['BIS_fnc_setCustomSoundController', 0, ['CustomSoundController1', netID _veh] joinString ':'];
 
 ["TaskSucceeded", ["", format [localize "STR_notifiers_vehicle_spotted","SWAT"]]] spawn BIS_fnc_showNotification;
 
@@ -247,7 +247,7 @@ _wp setWaypointFormation "COLUMN";
 	} forEach _policeUnits;
 
 	//turn off sirens
-	[_veh, 'CustomSoundController1',0,0.4] remoteExec ['BIS_fnc_setCustomSoundController', 0, ['CustomSoundController1', netID this] joinString ':'];
+	[_veh, 'CustomSoundController1',0,0.4] remoteExec ['BIS_fnc_setCustomSoundController', 0, ['CustomSoundController1', netID _veh] joinString ':'];
 
     // Deploy the faction's portable reconnaissance UAV at the usual disembark.
     // Its virtual crew joins the SWAT group to share contact information.

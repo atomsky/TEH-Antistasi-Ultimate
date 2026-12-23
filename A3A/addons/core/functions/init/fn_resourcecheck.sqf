@@ -55,22 +55,23 @@ while {true} do {
 	if (isNil "destroyedSites") then { destroyedSites = []; };
 
 	private _suppBoost = 0.5 * (1+ ({sidesX getVariable [_x,sideUnknown] == teamPlayer} count seaports));
-	private _resBoost = 1 + (0.25*({(sidesX getVariable [_x,sideUnknown] == teamPlayer) and !(_x in destroyedSites)} count factories));
-	// PCF Factory upgrade income boost check start
+	private _workingFactories = factories select {sidesX getVariable [_x, sideUnknown] == teamPlayer && {!(_x in destroyedSites)}};
+	private _resBoost = 1 + 0.25 * count _workingFactories;
 	if (PCF_EnableResourceUpgrade) then {
-		private _currentRebelFactoryUpgrades = missionNamespace getVariable ["A3UE_TotalRebelFactoryUpgrades", 0];
-		_resBoost = 1 + (0.25*({(sidesX getVariable [_x,sideUnknown] == teamPlayer) and !(_x in destroyedSites)} count factories));
-		_resBoost = _resBoost + (0.25 * _currentRebelFactoryUpgrades);
-	} else { // Antistasi default
-		_resBoost = 1 + (0.25*({(sidesX getVariable [_x,sideUnknown] == teamPlayer) and !(_x in destroyedSites)} count factories));
+		{
+			_x params ["_factory", "_level"];
+			if (_factory in _workingFactories) then { _resBoost = _resBoost + 0.25 * _level };
+		} forEach (missionNamespace getVariable ["A3UE_FactoryLevels", []]);
 	};
-	// PCF Factory upgrade income boost check end
 
 	private _resAdd = 25;
 	private _hrAdd = 0;
 
 	{
 		private _city = _x;
+		if (sidesX getVariable [_city, sideUnknown] == teamPlayer) then {
+			[_city] call A3A_fnc_townPoliceTick;
+		};
 		private _resAddCity = 0;
 		private _hrAddCity = 0;
 		private _cityData = A3A_townData get _city;
@@ -187,7 +188,26 @@ while {true} do {
 	if (!finite _resAdd) then { _resAdd = 25000; }; //either number is too large or something is broken
 	if (!finite _hrAdd) then { _hrAdd = 30; };
 	server setVariable ["hr", _hrAdd + _hrCount, true];
-	server setVariable ["resourcesFIA", _resAdd - _hrReserveSalaries + (server getVariable ["resourcesFIA", 0]), true];
+	isNil {
+		server setVariable ["resourcesFIA", _resAdd - _hrReserveSalaries + (server getVariable ["resourcesFIA", 0]), true];
+	};
+
+	isNil {
+		(call A3A_fnc_rebelTrainingQuote) params ["_price"];
+		if (_price == 0) exitWith {};
+		private _outpostStaff = 0;
+		{
+			if (sidesX getVariable [_x, sideUnknown] == teamPlayer) then {
+				_outpostStaff = _outpostStaff + count (garrison getVariable [_x, []]);
+			};
+		} forEach outposts;
+		private _credits = _outpostStaff * round (missionNamespace getVariable ["TEH_trainingCreditsPerUnit", 100]);
+		if (_credits > 0) then {
+			TEH_trainingCredits = TEH_trainingCredits + _credits;
+			publicVariable "TEH_trainingCredits";
+		};
+	};
+	while { [] call A3A_fnc_rebelTrainingUpgrade } do {};
 
 	call A3A_fnc_checkWinCondition;
 
