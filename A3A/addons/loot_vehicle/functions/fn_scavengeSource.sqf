@@ -26,8 +26,10 @@ if (_source getVariable ["LV_scavenged", false]
     || {_source getVariable ["LV_lootWrite", false]}) exitWith { false };
 
 private _position = getPosATL _source;
-if !(_position inArea ([_node] call loot_vehicle_fnc_scavengeArea)) exitWith { false };
-private _overlap = _nodes select { _position inArea ([_x] call loot_vehicle_fnc_scavengeArea) };
+private _area = [_node] call loot_vehicle_fnc_scavengeArea;
+if !(_position inArea _area) exitWith { false };
+private _radius = _area # 1;
+private _overlap = _nodes select { _position distance2D (getMarkerPos _x) <= _radius };
 if (_overlap findIf {
     _x == "Synd_HQ" || {spawner getVariable [_x, 0] != 2}
         || {_x in citiesX && {spawner getVariable [_x + "_civ", 0] != 2}}

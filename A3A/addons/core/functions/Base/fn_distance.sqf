@@ -39,6 +39,7 @@ private _occupants = [];
 private _invaders = [];
 private _players = [];
 private _playerVehicles = [];
+private _scavenging = createHashMap;
 
 /* -------------------------------------------------------------------------- */
 /*                             unified marker processor                       */
@@ -52,24 +53,29 @@ private _processMarker = {
 	// resolve marker state
 	private _state = spawner getVariable [_marker, DESPAWN];
     private _anchored = _forceAnchor;
+    private _isCity = _marker in citiesX;
+    private _spawnKey = _marker + "_civ";
+    private _civState = if (_isCity) then {spawner getVariable [_spawnKey, DESPAWN]} else {DESPAWN};
+    private _wasDespawned = _state == DESPAWN && {_civState == DESPAWN};
        
     /* ---------------------- city civ (timer) handling ---------------------- */
     // This preserves the original _processCityCivMarker behaviour, using nearestObjects
-    if (_marker in citiesX) then {
-        private _spawnKey = _marker + "_civ";
+    if (_isCity) then {
         private _timeKey  = _spawnKey + "_time";
 
         // Check for any (live) player or a player corpse (originalside == teamPlayer)
 
-        switch (spawner getVariable [_spawnKey, DESPAWN]) do {
+        switch (_civState) do {
             case ENABLED: {
                 if (_anchored) exitWith { spawner setVariable [_timeKey, time + 30, false]; };
                 if (spawner getVariable _timeKey > time) exitWith {};
-                spawner setVariable [_spawnKey, DESPAWN, true];
+                _civState = DESPAWN;
+                spawner setVariable [_spawnKey, _civState, true];
             };
             case DESPAWN: {
                 if (!_anchored) exitWith {};
-                spawner setVariable [_spawnKey, ENABLED, true];
+                _civState = ENABLED;
+                spawner setVariable [_spawnKey, _civState, true];
                 spawner setVariable [_timeKey, time + 30, false];
 
                 if !(_marker in destroyedSites) then {
@@ -113,16 +119,19 @@ private _processMarker = {
             // if any hostile or marker forced to spawn -> keep enabled
             if (_anchored) exitWith {};
             // otherwise disable
-            spawner setVariable [_marker, DISABLED, true];
+            _state = DISABLED;
+            spawner setVariable [_marker, _state, true];
         };
 
         case DISABLED: {
             // presence of hostile or forced spawn -> enable
             if (_anchored) then {
-                spawner setVariable [_marker, ENABLED, true];
+                _state = ENABLED;
+                spawner setVariable [_marker, _state, true];
             } else {
                 // no hostiles -> move to DESPAWN state
-                spawner setVariable [_marker, DESPAWN, true];
+                _state = DESPAWN;
+                spawner setVariable [_marker, _state, true];
             };
         };
 
@@ -130,7 +139,8 @@ private _processMarker = {
             // remain despawned unless hostile present or forced spawn
             if (!_anchored) exitWith {};
             // otherwise spawn (enable) and call spawn routines
-            spawner setVariable [_marker, ENABLED, true];
+            _state = ENABLED;
+            spawner setVariable [_marker, _state, true];
 
 			if (_side == teamPlayer) then {
 				switch (true) do {
@@ -194,6 +204,18 @@ private _processMarker = {
 			};
         };
     };
+
+    // Both the garrison and civilian population must be gone before scavenging a town.
+    private _isDespawned = _state == DESPAWN && {_civState == DESPAWN};
+    if (_isDespawned == _wasDespawned) exitWith {};
+    if (_isDespawned) exitWith {
+        if (_marker != "Synd_HQ" && {!isNil "loot_vehicle_fnc_scavengeLocation"}) then {
+            _scavenging set [_marker, [_marker] spawn loot_vehicle_fnc_scavengeLocation];
+        };
+    };
+
+    private _worker = _scavenging deleteAt _marker;
+    if (!isNil "_worker" && {!scriptDone _worker}) then { terminate _worker };
 };
 
 private _checkNearbyPlayers = {

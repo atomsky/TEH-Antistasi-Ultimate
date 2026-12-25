@@ -31,7 +31,6 @@ if (isServer) then {
             _unit setVariable ["LV_personalLoot", true];
         };
     }];
-    [] spawn loot_vehicle_fnc_scavengeLocations;
 };
 
 // The action is client-side, but each casualty must be moved on its owner.

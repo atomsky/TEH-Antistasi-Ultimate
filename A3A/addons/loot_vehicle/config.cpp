@@ -26,7 +26,7 @@ class CfgFunctions
             class isEmptySource {};
             class isIntelProtected {};
             class protectPersonalLoot {};
-            class scavengeLocations {};
+            class scavengeLocation {};
             class scavengeArea {};
             class scavengeSource {};
             class scavengeSourceClasses {};
