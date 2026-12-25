@@ -116,6 +116,7 @@ private _makeUnconscious =
 	params ["_unit", "_injurer"];
    
 	_unit setVariable ["incapacitated",true,true];
+	[_unit, true] call A3A_fnc_enemyRTBRecovery;
 	_unit setVariable ["helpFailed", 0];
 	_unit setUnconscious true;
 	if (!isNull objectParent _unit) then

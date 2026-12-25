@@ -413,13 +413,7 @@ deleteMarker _mrk;
 { deleteVehicle _x } forEach _props;
 
 _sideX = sidesX getVariable [_markerX,sideUnknown]; //captured maybe?
-{
-	// delete all vehicles that haven't been stolen
-	if (_x getVariable ["ownerSide", _sideX] == _sideX) then {
-		if (_x distance2D (_x getVariable "originalPos") < 100) then { deleteVehicle _x }
-		else { if !(_x isKindOf "StaticWeapon") then { [_x] spawn A3A_fnc_VEHdespawner } };
-	};
-} forEach _vehiclesX;
+[_vehiclesX, _positionX, _sideX] call A3A_fnc_cleanupBaseVehicles;
 
 _spawnsUsed call A3A_fnc_freeSpawnPositions;
 

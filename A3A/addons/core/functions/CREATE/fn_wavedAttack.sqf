@@ -50,6 +50,7 @@ private _reveal = call {
 
 // These mostly used for cleanup?
 private _allCargoGroups = [];
+private _retreatGroups = [];
 private _allCrewGroups = [];
 private _allVehicles = [];
 private _attackHelis = [];
@@ -162,6 +163,7 @@ while {_wave <= _maxWaves and !_victory} do
         private _curSoldiers = { !fleeing _x and _x call A3A_fnc_canFight } count _soldiers;
         Debug_2("%1 soldiers remaining out of %2",_curSoldiers,count _soldiers);
         if (_curSoldiers < count _soldiers * 0.25) exitWith {
+            _retreatGroups append (_crewGroups + _cargoGroups);
             ServerInfo_2("Wave %1 against %2 has been defeated",_wave,_mrkDest);
         };
         if(_timeout < time) exitWith {
@@ -198,9 +200,11 @@ if (_victory) then {
 ServerInfo("Reached end of winning conditions. Starting despawn");
 
 { [_x] spawn A3A_fnc_VEHDespawner } forEach _allVehicles;
-{ [_x] spawn A3A_fnc_enemyReturnToBase } forEach _allCrewGroups;
+{ [_x, "", false, _x in _retreatGroups] spawn A3A_fnc_enemyReturnToBase } forEach _allCrewGroups;
 {
-    [_x, [nil, _mrkDest] select _victory] spawn A3A_fnc_enemyReturnToBase;
+    private _retreat = _x in _retreatGroups;
+    private _holdCaptured = _victory && {!_retreat};
+    [_x, ["", _mrkDest] select _holdCaptured, _holdCaptured, _retreat] spawn A3A_fnc_enemyReturnToBase;
     sleep 10;
 } forEach _allCargoGroups;
 

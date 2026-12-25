@@ -35,6 +35,7 @@ _data params ["", "_vehicles", "_crewGroups", "_cargoGroups"];
 // Prepare despawn conditions
 private _endTime = time + 2700;
 private _victory = false;
+private _retreat = false;
 private _soldiers = [];
 { _soldiers append units _x } forEach _cargoGroups;
 
@@ -48,6 +49,7 @@ while {true} do
 
     private _curSoldiers = { !fleeing _x and _x call A3A_fnc_canFight } count _soldiers;
     if (_curSoldiers < count _soldiers * 0.25) exitWith {
+        _retreat = true;
         ServerInfo_1("Small attack to %1 has been defeated, starting despawn routines",_mrkDest);
     };
     if(_endTime < time) exitWith {
@@ -60,10 +62,8 @@ while {true} do
 };
 
 
-{ [_x] spawn A3A_fnc_enemyReturnToBase } forEach _crewGroups;
+{ [_x, "", false, _retreat] spawn A3A_fnc_enemyReturnToBase } forEach _crewGroups;
 {
-    [_x, [nil, _mrkDest] select _victory] spawn A3A_fnc_enemyReturnToBase;
+    [_x, ["", _mrkDest] select _victory, _victory, _retreat] spawn A3A_fnc_enemyReturnToBase;
     sleep 10;
 } forEach _cargoGroups;
-
-{ [_x] spawn A3A_fnc_enemyReturnToBase } forEach _crewGroups;

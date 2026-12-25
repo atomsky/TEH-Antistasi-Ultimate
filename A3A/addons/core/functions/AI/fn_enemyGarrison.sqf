@@ -15,14 +15,22 @@ FIX_LINE_NUMBERS()
 
 params ["_group", "_marker"];
 
+if (isNull _group || {units _group isEqualTo []}) exitWith {};
 if (!local _group) exitWith {
     Error("Called with non-local group");
     _this remoteExec ["A3A_fnc_enemyGarrison", leader _group];
 };
+if (_group getVariable ["A3A_garrisonMarker", ""] != "") exitWith {};
 if (sidesX getVariable _marker != side _group) exitWith {
     Error("Target marker changed side, switching to RTB");
     [_group] spawn A3A_fnc_enemyReturnToBase;
 };
+private _units = units _group select {
+    alive _x && {!isPlayer _x} && {!(_x getVariable ["surrendered", false])} && {!isNil {_x getVariable "unitType"}}
+};
+if (_units isEqualTo []) exitWith {};
+_group setVariable ["A3A_garrisonMarker", _marker, true];
+
 if (leader _group distance2D markerPos _marker > 500) then {
     ServerInfo_1("Warning: Garrisoning group %1m from marker",leader _group distance2D markerPos _marker);
 };
@@ -38,13 +46,15 @@ if (!isNil "_despawnerHandle") then { terminate _despawnerHandle; _group setVari
 ServerDebug_2("Adding group %1 to garrison at %2",_group,_marker);
 
 // Add units to the garrison list
-private _unitTypes = units _group apply { _x getVariable "unitType" };
-[_unitTypes, side _group, _marker, 0] remoteExec ["A3A_fnc_garrisonUpdate", 2];
+private _side = side _group;
+private _unitTypes = _units apply { _x getVariable "unitType" };
+[_unitTypes, _side, _marker, 0] remoteExec ["A3A_fnc_garrisonUpdate", 2];
 
 // Pay resource cost now if units were from the legacy/ambient pool
 // Probably shouldn't happen, but whatever
-if (leader _group getVariable ["A3A_resPool", "legacy"] == "legacy") then {
-    [count units _group * -10, side _group, "legacy"] remoteExec ["A3A_fnc_addEnemyResources", 2];
+private _legacyUnits = { _x getVariable ["A3A_resPool", "legacy"] == "legacy" } count _units;
+if (_legacyUnits > 0) then {
+    [_legacyUnits * -10, _side, "legacy"] remoteExec ["A3A_fnc_addEnemyResources", 2];
 };
 
 // Mark units as garrison
@@ -52,7 +62,7 @@ if (leader _group getVariable ["A3A_resPool", "legacy"] == "legacy") then {
     _x setVariable ["A3A_resPool", "garrison", true];
     _x setVariable ["markerX", _marker, true];
     _x setVariable ["spawner", nil, true];
-} forEach units _group;
+} forEach _units;
 
 // Shitty but functional patrol routine
 [_group, _marker] spawn {
@@ -75,10 +85,23 @@ if (leader _group getVariable ["A3A_resPool", "legacy"] == "legacy") then {
 };
 
 // Delete these troops when the garrison despawns
-[_group, _marker] spawn {
-    params ["_group", "_marker"];
+[_group, _marker, _side, _units] spawn {
+    params ["_group", "_marker", "_side", "_units"];
     _group deleteGroupWhenEmpty true; 
     _group setVariable ["A3A_despawnerHandle", _thisScript];
-    while {spawner getVariable _marker != 2} do { sleep 10 };
-    { deleteVehicle _x } forEach units _group;
+    while {!isNull _group && {units _group isNotEqualTo []} && {spawner getVariable _marker != 2}} do { sleep 5 };
+    {
+        if (!alive _x || {_x getVariable ["markerX", ""] != _marker}) then { continue };
+        if (!isNull _group && {group _x == _group} && {!isPlayer _x} && {isNull objectParent _x} && {_x call A3A_fnc_canFight}) then {
+            deleteVehicle _x;
+        } else {
+            // A surviving casualty or transferred soldier still exists in the world.
+            _x setVariable ["markerX", nil, true];
+            [_x getVariable "unitType", _side, _marker, -1] remoteExec ["A3A_fnc_garrisonUpdate", 2];
+        };
+    } forEach _units;
+    if (!isNull _group) then {
+        _group setVariable ["A3A_garrisonMarker", nil, true];
+        _group setVariable ["A3A_despawnerHandle", nil];
+    };
 };

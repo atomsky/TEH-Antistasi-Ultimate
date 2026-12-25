@@ -1,5 +1,4 @@
 #pragma hemtt ignore_variables ["_thisScript"]
-_filename = "fn_VEHdespawner";
 params ["_veh", ["_checkNonRebel", false]];
 
 if (_veh getVariable ["ownerSide", teamPlayer] == teamPlayer) exitWith {};			// don't use this for rebel vehicles
@@ -7,33 +6,40 @@ if (!isNil {_veh getVariable "inDespawner"}) exitWith {};
 _veh setVariable ["inDespawner", true, true];
 _veh setVariable ["A3A_despawnerHandle", _thisScript];
 
-while {alive _veh} do
-{
-	sleep 60;
-	if !(alive _veh) exitWith {};
+private _bases = [airportsX + outposts + seaports + milbases, airportsX + ["CSAT_carrier", "NATO_carrier"]] select (_veh isKindOf "Air");
 
-	private _shouldDespawn = {
-		// Don't despawn if vehicle's crew is dead or vehicle is attached to something
-		if (({alive _x} count crew _veh) == 0) exitWith { false };
-		if (!isNull attachedTo _veh) exitWith { false };
+while {alive _veh} do {
+    sleep 60;
+    if (!alive _veh || {_veh getVariable ["ownerSide", teamPlayer] == teamPlayer}) exitWith {};
+    if (_veh getVariable ["A3A_RTBAbandoned", false]) exitWith {};
 
-		private _vehSide = side _veh;
-		private _bases = [];
+    // Validate and remove the same vehicle in one pass on its owner.
+    private _deleted = false;
+    isNil {
+        if (!local _veh) exitWith {};
 
-		// Select appropriate bases by vehicle type and side
-		if (_veh isKindOf "Air") then {
-			_bases = (airportsX + ["CSAT_carrier", "NATO_carrier"]) select { sidesX getVariable [_x, sideUnknown] == _vehSide };
-		} else {
-			_bases = (airportsX + outposts + seaports + milbases) select { sidesX getVariable [_x, sideUnknown] == _vehSide };
-		};
+        private _vehSide = _veh getVariable ["ownerSide", sideUnknown];
+        if (!(_veh isKindOf "StaticWeapon") && {!canMove _veh || {!((driver _veh) call A3A_fnc_canFight)}}) exitWith {};
+        private _order = _veh getVariable ["A3A_RTBVehicle", []];
+        private _atBase = if (_order isEqualTo []) then {
+            _bases findIf { sidesX getVariable [_x, sideUnknown] == _vehSide && {_veh distance2D (markerPos _x) <= 200} } != -1
+        } else {
+            _order params ["_marker", "_position", "_driver"];
+            driver _veh == _driver && {sidesX getVariable [_marker, sideUnknown] == _vehSide} && {_veh distance2D _position <= 200}
+        };
+        if (!_atBase) exitWith {};
+        private _crew = crew _veh;
+        if (_crew isEqualTo [] || {_crew findIf {side group _x != _vehSide} != -1} || {!([_veh] call A3A_fnc_canDespawnVehicle)}) exitWith {};
+        if ([distanceSPWN, 1, _veh, teamPlayer] call A3A_fnc_distanceUnits) exitWith {};
 
-		if (_bases isEqualTo []) exitWith { false };
+        deleteVehicleCrew _veh;
+        deleteVehicle _veh;
+        _deleted = true;
+    };
+    if (_deleted) exitWith {};
+};
 
-		private _nearestBase = [_bases, _veh] call BIS_fnc_nearestPosition;
-		if (_veh distance2D getMarkerPos _nearestBase > 200) exitWith { false };
-
-		true;
-	};
-	
-	if (call _shouldDespawn) exitWith { [group _veh] spawn A3A_fnc_groupDespawner; };
+if (!isNull _veh && {_veh getVariable ["A3A_despawnerHandle", scriptNull] isEqualTo _thisScript}) then {
+    _veh setVariable ["A3A_despawnerHandle", nil];
+    _veh setVariable ["inDespawner", nil, true];
 };

@@ -57,6 +57,7 @@ private _nearMrk = call {
 private _timeOut = time + 1800;
 private _searchTime = time;
 private _travelling = true;
+private _retreat = false;
 private _soldiers = [];
 { _soldiers append units _x } forEach _cargoGroups;
 
@@ -64,6 +65,7 @@ while {true} do
 {
     private _curSoldiers = { !fleeing _x and _x call A3A_fnc_canFight } count _soldiers;
     if (_curSoldiers <= count _soldiers * 0.25) exitWith {
+        _retreat = true;
         ServerInfo_1("QRF %1 has been defeated, starting retreat",_supportName);
     };
     if (time > _timeOut) exitWith {
@@ -92,9 +94,8 @@ while {true} do
 
 
 
-{ [_x] spawn A3A_fnc_enemyReturnToBase } forEach _crewGroups;
+{ [_x, "", false, _retreat] spawn A3A_fnc_enemyReturnToBase } forEach _crewGroups;
 {
-    if (isNil "_nearMrk") then { [_x] spawn A3A_fnc_enemyReturnToBase; continue };
-    [_x, _nearMrk] spawn A3A_fnc_enemyReturnToBase;
+    [_x, if (isNil "_nearMrk") then {""} else {_nearMrk}, false, _retreat] spawn A3A_fnc_enemyReturnToBase;
     sleep 10;
 } forEach _cargoGroups;

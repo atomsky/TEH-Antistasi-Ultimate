@@ -78,4 +78,5 @@ if (alive _unit) then
 	if (!(_unit getVariable ["surrendered", false]) and captive _unit) then {
 		_unit setCaptive false;
 	};
+	[_unit, false] call A3A_fnc_enemyRTBRecovery;
 };

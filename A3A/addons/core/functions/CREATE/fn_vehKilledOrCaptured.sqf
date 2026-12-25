@@ -75,11 +75,14 @@ if (_side == civilian) then
 
 if (_captured) then
 {
+	_veh setVariable ["ownerSide", _sideEnemy, true];
 	if (_sideEnemy == teamPlayer) then {
 		// Remove from vehicle despawner. Should work because this function is called locally to original vehicle creator
 		private _despawnerHandle = _veh getVariable "A3A_despawnerHandle";
-		if (!isNil "_despawnerHandle") then { terminate _despawnerHandle; _veh setVariable ["A3A_despawnerHandle", nil]; };
+		if (!isNil "_despawnerHandle") then {
+			terminate _despawnerHandle;
+			_veh setVariable ["A3A_despawnerHandle", nil];
+			_veh setVariable ["inDespawner", nil, true];
+		};
 	};
-	// Do the actual side-switch
-	_veh setVariable ["ownerSide", _sideEnemy, true];
 };

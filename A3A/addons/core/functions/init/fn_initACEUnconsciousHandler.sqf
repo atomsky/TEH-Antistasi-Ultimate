@@ -19,6 +19,7 @@ Info("initACEUnconsciousHandler started");
 	if (_knockout) exitWith
 	{
 		_unit setVariable ["incapacitated", true, true];	// for canFight tests
+		[_unit, true] call A3A_fnc_enemyRTBRecovery;
 
 		if (TEH_POWshortcuts) then {
 			//TODO: WIP
@@ -105,6 +106,7 @@ Info("initACEUnconsciousHandler started");
 
 	// surrender if we don't have a primary weapon
 	if (primaryWeapon _unit == "" || _unit getVariable ["ace_captives_isHandcuffed", false]) exitWith { [_unit] spawn A3A_fnc_surrenderAction };
+	if ([_unit, false] call A3A_fnc_enemyRTBRecovery) exitWith {};
 
 	// find closest fighting unit within 50m
 	private _nearestUnit = objNull;

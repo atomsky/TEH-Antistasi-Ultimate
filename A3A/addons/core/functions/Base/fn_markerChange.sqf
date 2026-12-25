@@ -372,11 +372,20 @@ else
 		[_x, _winner, true] call A3A_fnc_vehKilledOrCaptured;
 	} forEach _staticWeapons;
 
-	// Clear out captured statics on marker despawn
-	[_staticWeapons, _markerX] spawn {
-		params ["_statics", "_markerX"];
-		waitUntil { sleep 1; spawner getVariable _markerX == 2 };
-		{ deleteVehicle _x } forEach (_statics - staticsToSave);
+	// Recheck captured vehicles after the location unloads.
+	[_staticWeapons, _markerX, _winner] spawn {
+		params ["_vehicles", "_marker", "_side"];
+		waitUntil { sleep 1; spawner getVariable _marker == 2 || {sidesX getVariable _marker != _side} };
+		if (sidesX getVariable _marker != _side) exitWith {};
+
+		private _position = markerPos _marker;
+		{
+			if (_x distance2D _position <= 200 && {_x getVariable ["ownerSide", sideUnknown] == _side}
+				&& {[_x] call A3A_fnc_canDespawnVehicle}) then {
+				if (crew _x isNotEqualTo []) then { deleteVehicleCrew _x };
+				deleteVehicle _x;
+			};
+		} forEach (_vehicles - staticsToSave);
 	};
 
 	if (!isNull _flagX) then

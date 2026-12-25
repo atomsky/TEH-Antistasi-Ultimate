@@ -89,7 +89,8 @@ _wp1 setWaypointFormation "LINE";
 		diag_tickTime > _tickLimit;
 	};
 	
-	if ({alive _x} count units _grp > 0) then {
-		[_grp] spawn A3A_fnc_enemyReturnToBase;
+	if (units _grp findIf { _x call A3A_fnc_canFight } != -1) then {
+		private _victory = sidesX getVariable _target == side _grp;
+		[_grp, ["", _target] select _victory, _victory] spawn A3A_fnc_enemyReturnToBase;
 	};
 };

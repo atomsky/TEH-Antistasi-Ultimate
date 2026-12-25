@@ -30,6 +30,7 @@ class CfgFunctions
             class enemyList {};
             class enemyGarrison {};
             class enemyReturnToBase {};
+            class enemyRTBRecovery {};
             class fastrope {};
             class fastropeVTOL {};
             class findSafeRoadToUnload {};
@@ -313,6 +314,8 @@ class CfgFunctions
             class garrisonSize {};
             class garrisonUpdate {};
             class groupDespawner {};
+            class canDespawnVehicle {};
+            class cleanupBaseVehicles {};
             class invaderPunish {};
             class milBuildings {};
             class minefieldAAF {};

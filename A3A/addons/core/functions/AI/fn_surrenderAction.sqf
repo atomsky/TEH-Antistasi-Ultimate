@@ -17,6 +17,7 @@ if (lifeState _unit == "INCAPACITATED") exitWith {
     Info("Unit attempted to surrender while incapacitated"); // If not rare, probably a sync bug
 	_unit setVariable ["surrendered", false, true];
 };
+_unit setVariable ["A3A_RTBWake", nil, true];
 
 private _unitSide = side group _unit;
 _unit allowDamage false;		// give players a couple of seconds to stop shooting
