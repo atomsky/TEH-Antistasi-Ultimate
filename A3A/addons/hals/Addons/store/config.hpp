@@ -135,6 +135,7 @@ class cfgHALsStore
 		#include "config\trg.hpp"
 		#include "config\mcx.hpp"
 		#include "config\xm250.hpp"
+		#include "config\diw_armor_plates.hpp"
 		#include "config\ace.hpp"
 		#include "config\mpp.hpp"
 		#include "config\qdi.hpp"
@@ -1121,6 +1122,14 @@ class cfgHALsStore
 			};
 		};
 		
+		class diw_armor_plates_stock
+		{
+			displayName = "Armor Plates System";
+			categories[] = {
+				"miscDIWArmorPlates"
+			};
+		};
+
 		class mpp_stock
 		{
 			displayName = "$STR_ARMS_DEALER_STORE";

@@ -97,6 +97,10 @@
         {
             prefix = "xm250stock";
         };
+        class weapons_DIWArmorPlates : weapons_base
+        {
+            prefix = "diw_armor_plates_stock";
+        };
         class weapons_ACE : weapons_base
         {
             prefix = "ACEstock";

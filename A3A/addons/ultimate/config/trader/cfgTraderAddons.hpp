@@ -157,6 +157,11 @@
 		addons[] = {"KAR_XM250"};
 		weapons = "weapons_XM250";
 	};
+    class addons_DIWArmorPlates : addons_base
+    {
+        addons[] = {"diw_armor_plates_main"};
+        weapons = "weapons_DIWArmorPlates";
+    };
     class addons_ACE : addons_base
 	{
 		addons[] = {"ace_optics"};
