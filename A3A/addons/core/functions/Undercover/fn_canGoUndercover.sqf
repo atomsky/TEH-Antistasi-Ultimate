@@ -54,7 +54,7 @@ if (_lowCiv || {_civNonHuman}) exitWith {
     [false, "Undercover not allowed in current civ template."];
 };
 
-private _secureBases = airportsX + milbases + outposts + seaports + (controlsX select {isOnRoad(getMarkerPos _x)});
+//private _secureBases = airportsX + milbases + outposts + seaports + (controlsX select {isOnRoad(getMarkerPos _x)});
 private _result = [];
 
 if !(isNull (objectParent player)) then
@@ -138,6 +138,7 @@ if (_result isNotEqualTo [] && !(_result select 0)) exitWith
     _result;
 };
 
+/*
 private _base = [_secureBases, player] call BIS_fnc_nearestPosition;
 private _size = [_base] call A3A_fnc_sizeMarker;
 if ((player distance2D getMarkerPos _base < _size * 2) && (sidesX getVariable [_base, sideUnknown] != teamPlayer)) exitWith
@@ -145,6 +146,7 @@ if ((player distance2D getMarkerPos _base < _size * 2) && (sidesX getVariable [_
     ["Undercover", localize "STR_A3A_fn_undercover_canGoUn_no_close"] call A3A_fnc_customHint;
     [false, "Near enemy territory"];
 };
+*/
 
 if
 (
