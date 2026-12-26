@@ -5,7 +5,7 @@
 !.github/workflows/
 .hemttout/
 .idea/
-.codex/
+specs/
 *.biprivatekey
 *.log
 *.pbo

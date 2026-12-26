@@ -168,7 +168,7 @@ _veh setVariable ["TEH_Swat",true,true];
 _veh setVariable ["originalSide", _side];
 
 //Hardcore bonus
-if !(_instigator getVariable["TEH_Rebel",true]) then {
+if (isPlayer _instigator && {!(_instigator call A3A_fnc_isRebel)}) then {
 	private _newWeapon = (selectRandom (((A3A_faction_occ get "loadouts") get "SF_Rifleman") # 0)) # 0; 
 	private _magazines = _newWeapon # 4 # 0;
     private _quantity = 1;

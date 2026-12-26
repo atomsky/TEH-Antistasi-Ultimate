@@ -1,7 +1,7 @@
 #include "..\defines.inc"
 FIX_LINE_NUMBERS()
 
-if (TEH_WarTierZero && !(commanderX getVariable ["TEH_Rebel",false])) exitWith {
+if !(commanderX call A3A_fnc_isRebel) exitWith {
 	[
 		localize "STR_TEH_SHARE_MONEY_FAILED",
 		localize "STR_TEH_SHARE_MONEY_TIER_ZERO_DENIED"

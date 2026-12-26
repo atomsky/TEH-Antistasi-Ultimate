@@ -541,6 +541,7 @@ class CfgFunctions
             class donateMoney {};
             class donateMoneyPercentage {};
             class isMember {};
+            class isRebel {};
             class makePlayerBossIfEligible {};
             class memberAdd {};
             class membersList {};

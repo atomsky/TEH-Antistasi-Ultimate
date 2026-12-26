@@ -32,7 +32,7 @@ if !(_playerId in A3A_playerSaveData) then {
     private _rebel = _playerHM get "TEH_Rebel";
     if (isNil "_rebel") then {
         diag_log "_rebel was not actually saved";
-        _rebel = false;
+        _rebel = !(TEH_WarTierZero); //if it's not enabled, that's a rebel
     } else {
         diag_log (format ["_rebel retrieved is %1", _rebel]);
     };
@@ -61,7 +61,7 @@ if !(_playerId in A3A_playerSaveData) then {
 
 private _opening = format["%1, %2 %3", worldName, (localize (rank _unit)), name _unit];
 
-if (TEH_WarTierZero and !(_unit getVariable "TEH_Rebel")) then {
+if !(_unit call A3A_fnc_isRebel) then {
     respawnTeamPlayer setMarkerAlphaLocal 0;
 
     private _loadouts = (A3A_customUnitTypes getVariable ["loadouts_civ_militia_Man", []]) select 0;

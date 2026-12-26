@@ -9,7 +9,7 @@ if (missionNamespace getVariable ["TEH_ballsOfSteel",0] == 1) exitWith {
 
 if (isNull _oldUnit) exitWith {};
 
-private _civilRespawn = (TEH_warTierZero && !(_oldUnit getVariable ["TEH_Rebel",false]));
+private _civilRespawn = !(_oldUnit call A3A_fnc_isRebel);
 
 waitUntil {alive _newUnit};
 

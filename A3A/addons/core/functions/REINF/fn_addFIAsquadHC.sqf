@@ -4,7 +4,7 @@ params ["_typeGroup", ["_withBackpck", ""]];
 
 if (player != theBoss) exitWith {[localize "STR_A3A_reinf_addFIASquadHC_header", localize "STR_generic_commander_only"] call SCRT_fnc_misc_deniedHint;};
 if (!([player] call A3A_fnc_hasRadio)) exitWith {[localize "STR_A3A_reinf_addFIASquadHC_header", localize "STR_A3A_reinf_addFIASquadHC_error_radio"] call SCRT_fnc_misc_deniedHint;};
-if (TEH_WarTierZero && !(player getVariable ["TEH_Rebel",false])) exitWith {
+if !(player call A3A_fnc_isRebel) exitWith {
 	[
 		localize "STR_TEH_WTZ_REINFORCEMENTS_UNAVAILABLE",
 		localize "STR_TEH_WTZ_REINFORCEMENTS_DENIED"

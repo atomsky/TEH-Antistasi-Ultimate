@@ -4,7 +4,7 @@ private _emptyCycle = 0;
 private _emptyMarkers = [];
 
 while { true } do {
-	private _civReveal = (TEH_WarTierZero && !(player getVariable["TEH_Rebel",false]));
+	private _civReveal = !(player call A3A_fnc_isRebel);
 	private _reconUAV = (missionNamespace getVariable["UAVreconTimer",0] > time);
 	private _activeVehicles = [];
     

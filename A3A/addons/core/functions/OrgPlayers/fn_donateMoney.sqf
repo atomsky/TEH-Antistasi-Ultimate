@@ -2,7 +2,7 @@
 
 private ["_resourcesPlayer","_pointsXJ","_target"];
 
-if (TEH_WarTierZero && !(player getVariable ["TEH_Rebel",false])) exitWith {
+if !(player call A3A_fnc_isRebel) exitWith {
 	[
 		localize "STR_TEH_WTZ_DONATION_FAILED",
 		localize "STR_TEH_WTZ_DONATION_DENIED"
