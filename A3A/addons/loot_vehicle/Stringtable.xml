@@ -1703,12 +1703,12 @@
                 <Turkish>Yanlış kişiye sordun. Susmak için daha az nedeni olan birine sor.</Turkish>
             </Key>
             <Key ID="STR_TEH_CIVILIAN_ACTION_BRIBE">
-                <Original>Bribe (150%1)</Original>
-                <Russian>Подкупить (150%1)</Russian>
-                <Korean>뇌물 주기 (150%1)</Korean>
-                <Chinesesimp>贿赂（150%1）</Chinesesimp>
-                <French>Soudoyer (150%1)</French>
-                <Turkish>Rüşvet ver (150%1)</Turkish>
+                <Original>Bribe (%1%2)</Original>
+                <Russian>Подкупить (%1%2)</Russian>
+                <Korean>뇌물 주기 (%1%2)</Korean>
+                <Chinesesimp>贿赂（%1%2）</Chinesesimp>
+                <French>Soudoyer (%1%2)</French>
+                <Turkish>Rüşvet ver (%1%2)</Turkish>
             </Key>
             <Key ID="STR_TEH_CIVILIAN_BRIBE_INSUFFICIENT_FUNDS">
                 <Original>Come back with %1 and we can pretend this talk never happened.</Original>

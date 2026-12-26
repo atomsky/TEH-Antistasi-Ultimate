@@ -25,12 +25,20 @@ class CfgFunctions {
             class dialogCiv {};
             class dialogCivAction {};
             class dialogCivFinished {};
+            class tehCivDialogRequest {};
+            class tehCivDialogReply {};
             class unitAmbient {};
             class unitAmbientPlay {};
-			class setupGopnik {};
+            class setupGopnik {};
+            class setupGopnikActions {};
+            class setupJoe {};
             class setupBob {};
+            class setupBobActions {};
             class setupRick {};
+            class setupRickActions {};
+            class setupPress {};
             class setupMechanic {};
+            class setupMechanicActions {};
         };
 
         class Patcom {

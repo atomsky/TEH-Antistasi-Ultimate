@@ -685,7 +685,7 @@ class Params
         tooltip = "$STR_params_global_civilian_max_desc";
         values[] = {0,2,5,10,15,20,25,30,9999};
         texts[] = {"0","2","5","10","15","20","25","30","Unlimited"};
-        default = 5;
+        default = 15;
         class dependencies
         {
             class maxCiviliansPerTown

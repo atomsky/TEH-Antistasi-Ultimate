@@ -47,7 +47,6 @@ private _lightSources = [];
 private _civilians = [];
 private _special = [];
 private _buildings = [];
-private _building = objNull;
 private _positionX = getMarkerPos (_markerX);
 private _locationRadius = [_markerX] call A3A_fnc_sizeMarker;
 private _dayState = [] call A3A_fnc_getDayState;
@@ -56,8 +55,10 @@ _buildings = nearestObjects [_positionX, ["House"], _locationRadius];
 
 Info_2("Spawning City Civilians in %1 with a radius of %2",_markerX,_locationRadius);
 
-private _city = if (_positionX isEqualType "") then {_positionX} else {[citiesX, _positionX] call BIS_fnc_nearestPosition};
-private _cityData = A3A_townData get _city;
+private _cityData = A3A_townData getOrDefault [_markerX, []];
+if (_cityData isEqualTo []) exitWith {
+    Error_1("No town data found for marker %1",_markerX);
+};
 private _numCiv = round (1.5 * sqrt (_cityData # 0) * (1 - tierWar / 20));
 
 // We don't want to add too many civ's.
@@ -139,84 +140,45 @@ if (_civNonHuman) exitWith
     {deleteVehicle _x} forEach _lightSources;
 }; // This ensures the zombies are always aggro to the city owner
 
-//HUMAN FACTIONS
-
-//Press man
-if (random 100 < ((aggressionOccupants) + (aggressionInvaders))) then {
-    private _spawnPosition = [_positionX, 10, 150, 3, 0, -1, 0] call A3A_fnc_getSafePos;
-    private _groupX = createGroup _groupSide;
-    _civilianGroups pushBack _groupX;
-    private _civPress = [_groupX, FactionGet(civ, "unitPress"), _spawnPosition, [],0, "NONE"] call A3A_fnc_createUnit;
-    _civPress setVariable ["TEH_CivRole","Press",true];
-    [_civPress] spawn A3A_fnc_civilianInitEH;
-    _civilians pushBack _civPress;
-    [_groupX, "Patrol_Area", 5, 50, 300, false, [], false] call A3A_fnc_patrolLoop;
-    
+// Human population and named NPCs have separate spawn lists.
+private _initTownDialog = {
+    params ["_unit"];
+    _unit setVariable ["TEH_Town", _markerX, true];
+    _unit setVariable ["TEH_noIntel", _sideX == teamPlayer, true];
+    _unit setVariable ["TEH_RebelLoyalty", random 100 > (_cityData # 2), true];
 };
 
-//Mechanic man
-private _mechanicsCar = objNull;
-if (random 100 < 66) then {
-    private _spawnPosition = [_positionX, 10, 150, 3, 0, -1, 0] call A3A_fnc_getSafePos;
-    private _groupX = createGroup _groupSide;
-    _civilianGroups pushBack _groupX;
-    private _mechanic = _groupX createUnit ["C_Man_UtilityWorker_01_F", _spawnPosition, [], 3, "NONE"];
-    _mechanic setVariable ["TEH_CivRole","Mechanic",true];
-    _civilians pushBack _mechanic;
-
-    private _carPos = [getPosATL _mechanic, 2, 6, 3, 0, -1, 0] call A3A_fnc_getSafePos;
-    private _carType =  selectRandomWeighted civVehiclesWeighted;
-    _mechanicsCar = createVehicle [_carType, _carPos, [], 0, "NONE"];
-    _mechanicsCar setDir random 360;
-    _mechanicsCar setVectorUp surfaceNormal getPosATL _mechanicsCar;
-    
-
-    //TODO: mechanics scene object collection
-    [_mechanic, _mechanicsCar] spawn A3A_fnc_setupMechanic;
+private _takeHousePosition = {
+    if (_buildings isEqualTo []) exitWith {[objNull, []]};
+    private _house = _buildings deleteAt (floor random count _buildings);
+    private _positions = [_house] call BIS_fnc_buildingPositions;
+    if (_positions isEqualTo []) exitWith {[objNull, []]};
+    [_house, selectRandom _positions]
 };
 
-//Normal civs
+// Ordinary civilians use the population budget. Role NPCs have their own spawn rules.
 for "_i" from 1 to _numCiv do {
-    if (count units civilian >= globalCivilianMax) exitWith {
+    if (({isNil {_x getVariable "TEH_CivRole"}} count units civilian) >= globalCivilianMax) exitWith {
         Info("Global Civilian spawn limit reached! - Exiting");
     };
 
-    private _building = objNull;
-    private _spawnPosition = [];
-    private _spawnInBuilding = count _buildings > 0;
-
-    if (_spawnInBuilding) then {
-        _building = selectRandom _buildings;
-        _buildings deleteAt (_buildings find _building);
-
-        private _housePositions = [_building] call BIS_fnc_buildingPositions;
-
-        _spawnPosition = if !(_housePositions isEqualTo []) then {
-            selectRandom _housePositions;
-        } else {
-            [_positionX, 10, 150, 3, 0, -1, 0] call A3A_fnc_getSafePos;
-        };
-    } else {
+    (call _takeHousePosition) params ["_building", "_spawnPosition"];
+    private _spawnInBuilding = !isNull _building;
+    if (!_spawnInBuilding) then {
         _spawnPosition = [_positionX, 10, 150, 3, 0, -1, 0] call A3A_fnc_getSafePos;
     };
 
     private _groupX = createGroup _groupSide;
-    private _civUnit = [_groupX, FactionGet(civ, "unitMan"), _spawnPosition, [], 0, "NONE"] call A3A_fnc_createUnit;
+    if (isNull _groupX) exitWith {};
+    private _civUnit = [_groupX, FactionGet(civ,"unitMan"), _spawnPosition, [], 0, "NONE"] call A3A_fnc_createUnit;
+    if (isNull _civUnit) exitWith {deleteGroup _groupX};
 
     _civUnit setPosATL _spawnPosition;
     _civilianGroups pushBack _groupX;
     _civilians pushBack _civUnit;
 
-    // TEH Vars
-    _civUnit setVariable ["TEH_Town", _markerX, true];
-    _civUnit setVariable ["TEH_noIntel",_sideX == teamPlayer];
-    private _loyal = random 100 > ((server getVariable _markerX) # 2);
-    
-    _civUnit setVariable ["TEH_RebelLoyalty", _loyal, true];
-    _civUnit setVariable ["TEH_ArmsInfo", selectRandomWeighted ["none",0.2,"rick",0.4,"bob",0.15,"bandits",0.25]];
-
+    [_civUnit] call _initTownDialog;
     [_civUnit] spawn A3A_fnc_civilianInitEH;
-    [_civUnit] call A3A_fnc_dialogCivAction;
 
     if (_spawnInBuilding) then {
         if (_dayState == "EVENING" || {_dayState == "NIGHT"}) then {
@@ -247,98 +209,157 @@ for "_i" from 1 to _numCiv do {
     };
 };
 
-// TEH Oblivion: Assign one Joe and one Bob only if this spawned town has at least two civilians.
-// No plot armor: if either role dies, despawns, or becomes unavailable, the lead can simply be lost.
-if (isNil {missionNamespace getVariable "TEH_CivDialogTownStates"}) then {
-    missionNamespace setVariable ["TEH_CivDialogTownStates", createHashMap, true];
-};
+// Role units get independent positions and groups, and share the town cleanup.
+private _spawnRoleUnit = {
+    params ["_type"];
 
-_town = _markerX;
-
-if (_town isEqualTo "") exitWith {false};
-
-private _townStates = missionNamespace getVariable ["TEH_CivDialogTownStates", createHashMap];
-private _townState = _townStates getOrDefault [_town, createHashMap];
-
-if !(_townState getOrDefault ["CacheCompleted", false]) then {
-
-    if ((count _civilians) < 6) exitWith {false};
-
-    private _joe = selectRandom _civilians;
-    private _bob = selectRandom (_civilians - [_joe]);
-
-    _townState set ["Town", _town];
-    _townState set ["CacheStarted", true];
-    _townState set ["CacheLead", _joe];
-    _townState set ["CacheContact", _bob];
-
-    _townStates set [_town, _townState];
-
-    missionNamespace setVariable ["TEH_CivDialogTownStates", _townStates, true];
-
-    _joe  setVariable ["TEH_CivRole", "Joe", true];
-
-    [_bob] spawn A3A_fnc_setupBob;
-    _bob  setVariable ["TEH_CivRole", "Bob", true];
-    _bob  setVariable ["TEH_CacheContactUnlocked", false, true];
-    _bob  setVariable ["TEH_CacheBobFound", false, true];
-};
-
-//Pickle Rick
-private _rickCandidates = _civilians select {isNil {_x getVariable "TEH_CivRole"}};
-if (_rickCandidates isNotEqualTo []) then {
-    private _rick = selectRandom _rickCandidates;
-    _townState set ["PetrosContact", _rick];
-    _townStates set [_town, _townState];
-
-    [_rick] spawn A3A_fnc_setupRick;
-};
-
-//The gopniks
-
-private _building = objNull;
-private _spawnPosition = [];
-private _spawnInBuilding = count _buildings > 0;
-
-if (_spawnInBuilding) then {
-    _building = selectRandom _buildings;
-    _buildings deleteAt (_buildings find _building);
-
-    private _housePositions = [_building] call BIS_fnc_buildingPositions;
-
-    _spawnPosition = if !(_housePositions isEqualTo []) then {
-        selectRandom _housePositions;
-    } else {
-        [_positionX, 10, 150, 3, 0, -1, 0] call A3A_fnc_getSafePos;
+    private _group = createGroup _groupSide;
+    if (isNull _group) exitWith {objNull};
+    private _position = [_positionX, 10, 150, 3, 0, -1, 0] call A3A_fnc_getSafePos;
+    private _unit = [_group, _type, _position, [], 0, "NONE"] call A3A_fnc_createUnit;
+    if (isNull _unit) exitWith {
+        deleteGroup _group;
+        objNull
     };
-} else {
-    _spawnPosition = [_positionX, 10, 150, 3, 0, -1, 0] call A3A_fnc_getSafePos;
+
+    _unit setPosATL _position;
+    _civilianGroups pushBack _group;
+    _special pushBack _unit;
+    _unit
 };
 
-private _gopnikGroup = createGroup east;
-if (isNull _gopnikGroup) exitWith {[]};
-
-private _gopniks = [];
-private _count = 3 + floor random 3;
-
-for "_i" from 1 to _count do {
-    private _unit = _gopnikGroup createUnit ["O_Spotter_F", _spawnPosition, [], 3, "NONE"];
-
-    _gopniks pushBack _unit;
-
-    [_unit] spawn A3A_fnc_setupGopnik;
+if (random 100 < (aggressionOccupants + aggressionInvaders)) then {
+    private _press = [FactionGet(civ,"unitPress")] call _spawnRoleUnit;
+    if (!isNull _press) then { [_press] call A3A_fnc_setupPress };
 };
 
+private _mechanicsCar = objNull;
+if (random 100 < 66 && {civVehiclesWeighted isNotEqualTo []}) then {
+    private _mechanic = ["C_Man_UtilityWorker_01_F"] call _spawnRoleUnit;
+    if (!isNull _mechanic) then {
+        private _carPos = [getPosATL _mechanic, 2, 6, 3, 0, -1, 0] call A3A_fnc_getSafePos;
+        private _carType = selectRandomWeighted civVehiclesWeighted;
+        _mechanicsCar = createVehicle [_carType, _carPos, [], 0, "NONE"];
 
-// Handle removal of civ's.
-waitUntil {sleep 1;(spawner getVariable _spawnKey == 2)};
+        if (isNull _mechanicsCar) then {
+            deleteVehicle _mechanic;
+        } else {
+            _mechanicsCar setDir random 360;
+            _mechanicsCar setVectorUp surfaceNormal getPosATL _mechanicsCar;
+            [_mechanic, _mechanicsCar] call A3A_fnc_setupMechanic;
+        };
+    };
+};
+
+private _townStatesKey = "TEH_CivDialogTownStates";
+private _townStates = missionNamespace getVariable [_townStatesKey, createHashMap];
+private _townState = _townStates getOrDefault [_markerX, createHashMap];
+private _joe = objNull;
+private _bob = objNull;
+private _rick = objNull;
+
+if (({alive _x} count _civilians) >= 5 && {!(_townState getOrDefault ["CacheCompleted", false])}) then {
+    _joe = [FactionGet(civ,"unitMan")] call _spawnRoleUnit;
+    if (!isNull _joe) then {
+        _bob = [FactionGet(civ,"unitMan")] call _spawnRoleUnit;
+        if (isNull _bob) then { deleteVehicle _joe };
+    };
+};
+
+if (maxCiviliansPerTown > 0 && {globalCivilianMax > 0}) then {
+    _rick = [FactionGet(civ,"unitMan")] call _spawnRoleUnit;
+};
+
+if (!isNull _joe || {!isNull _rick}) then {
+    // Read the latest state after spawning. Keep quest progress set by dialog actions.
+    _townStates = missionNamespace getVariable [_townStatesKey, createHashMap];
+    _townState = _townStates getOrDefault [_markerX, createHashMap];
+    _townState set ["Town", _markerX];
+
+    if (!isNull _joe) then {
+        if (_townState getOrDefault ["CacheCompleted", false]) then {
+            deleteVehicle _joe;
+            deleteVehicle _bob;
+        } else {
+            [_joe] call A3A_fnc_setupJoe;
+            [_bob] call A3A_fnc_setupBob;
+            _townState set ["CacheStarted", true];
+            _townState set ["CacheLead", _joe];
+            _townState set ["CacheContact", _bob];
+        };
+    };
+    if (!isNull _rick) then {
+        _townState set ["PetrosContact", _rick];
+    };
+
+    _townStates set [_markerX, _townState];
+    missionNamespace setVariable [_townStatesKey, _townStates, true];
+};
+
+{
+    if (!isNull _x) then {
+        [_x] call _initTownDialog;
+        if (_x isEqualTo _rick) then { [_x] call A3A_fnc_setupRick };
+        [_x] spawn A3A_fnc_civilianInitEH;
+        [_x] call A3A_fnc_dialogCivAction;
+        [group _x] call A3A_fnc_patrolLoop;
+    };
+} forEach [_joe, _bob, _rick];
+
+// Roll once per town activation. Failure to allocate the gang must not skip cleanup.
+private _hasGopniks = false;
+if (random 100 < 66) then {
+    private _group = createGroup east;
+    if (!isNull _group) then {
+        _civilianGroups pushBack _group;
+        private _position = (call _takeHousePosition) # 1;
+        if (_position isEqualTo []) then {
+            _position = [_positionX, 10, 150, 3, 0, -1, 0] call A3A_fnc_getSafePos;
+        };
+
+        private _count = 3 + floor random 3;
+        for "_i" from 1 to _count do {
+            private _unit = _group createUnit ["O_Spotter_F", _position, [], 3, "NONE"];
+            if (!isNull _unit) then {
+                _special pushBack _unit;
+                _hasGopniks = true;
+                [_unit] call A3A_fnc_setupGopnik;
+            };
+        };
+    };
+};
+
+// Keep the original rolls, falling back to no lead when its NPCs did not spawn.
+private _hasCacheContacts = alive _joe && {alive _bob};
+{
+    private _hint = selectRandomWeighted ["none",0.2,"rick",0.4,"bob",0.15,"bandits",0.25];
+    if ((_hint == "bandits" && {!_hasGopniks}) || {_hint == "bob" && {!_hasCacheContacts}} || {_hint == "rick" && {!alive _rick}}) then {
+        _hint = "none";
+    };
+    _x setVariable ["TEH_ArmsInfo", _hint, true];
+    [_x] call A3A_fnc_dialogCivAction;
+} forEach _civilians;
+
+// Clear this activation's quest references without resetting cache completion.
+waitUntil {sleep 1; spawner getVariable [_spawnKey, 2] == 2};
+_townStates = missionNamespace getVariable [_townStatesKey, createHashMap];
+_townState = _townStates getOrDefault [_markerX, createHashMap];
+private _stateChanged = false;
+{
+    _x params ["_key", "_unit"];
+    if (!isNull _unit && {_unit isEqualTo (_townState getOrDefault [_key, objNull])}) then {
+        _townState deleteAt _key;
+        _stateChanged = true;
+    };
+} forEach [["CacheLead", _joe], ["CacheContact", _bob], ["PetrosContact", _rick]];
+if (_stateChanged) then {
+    _townStates set [_markerX, _townState];
+    missionNamespace setVariable [_townStatesKey, _townStates, true];
+};
+
 {if (alive _x) then {deleteVehicle _x};} forEach _civilians;
-{ deleteGroup _x } forEach _civilianGroups;
-{if (alive _x) then {deleteVehicle _x};} forEach _gopniks;
-deleteGroup _gopnikGroup;
+{if (alive _x) then {deleteVehicle _x};} forEach _special;
+{deleteGroup _x} forEach _civilianGroups;
 {deleteVehicle _x} forEach _soundSources;
 {deleteVehicle _x} forEach _lightSources;
-
-if (!isNil "_mechanicsCar") then {
-    deleteVehicle _mechanicsCar;
-};
+if (!isNull _mechanicsCar) then {deleteVehicle _mechanicsCar};

@@ -51,7 +51,7 @@ _unit addAction [
         private _targetHeadgear = headgear _target;
         
         //Шапочное знакомство
-        if (TEH_WarTierZero && !(_caller getVariable ["TEH_Rebel", false]) && {!(_target getVariable ["TEH_RebelLoyalty", false])} && _playerHeadgear != "" && {_playerHeadgear isEqualTo _targetHeadgear}) then {
+        if (!(_caller call A3A_fnc_isRebel) && {!(_target getVariable ["TEH_RebelLoyalty", false])} && _playerHeadgear != "" && {_playerHeadgear isEqualTo _targetHeadgear}) then {
             _target setVariable ["TEH_RebelLoyalty", true, true];
 
             [_target, _caller, selectRandom [
@@ -121,6 +121,10 @@ _unit addAction [
                 localize "STR_TEH_CIVILIAN_CITY_LOYAL_09",
                 localize "STR_TEH_CIVILIAN_CITY_LOYAL_10"
             ]] call _sayToCaller;
+
+            if ((_caller call A3A_fnc_isRebel) && !(_target getVariable ["TEH_CivRescueRolled", false])) then {
+                [_target, _caller, "city"] remoteExecCall ["A3A_fnc_tehCivDialogRequest", 2];
+            };
         } else {
             //_target playActionNow "gesturePoint";
             [_target, _caller, selectRandom [
@@ -201,33 +205,7 @@ _unit addAction [
         _target playActionNow "GesturePutDown";
         sleep 1;
 
-        private _revealedZone = false;
-        if ((missionNamespace getVariable ["hideEnemyMarkers", false]) && {!(isNil "A3U_fnc_revealRandomZones")} && {random 100 < 35}) then {
-            [1, "A civilian has revealed a zone"] call A3U_fnc_revealRandomZones;
-            _revealedZone = true;
-        };
-
-        if (_revealedZone) then {
-            [_target, _caller, selectRandom [
-                localize "STR_TEH_CIVILIAN_ZONE_INTEL_01",
-                localize "STR_TEH_CIVILIAN_ZONE_INTEL_02",
-                localize "STR_TEH_CIVILIAN_ZONE_INTEL_03"
-            ]] call _sayToCaller;
-        } else {
-            private _intel = ["Civilian", Occupants] call A3A_fnc_selectIntel;
-            private _intelMessage = switch (_intel) do {
-                case 502: {selectRandom ["STR_antistasi_actions_talk_with_civ_success_dealer1", "STR_antistasi_actions_talk_with_civ_success_dealer2"]};
-                case 301: {selectRandom ["STR_antistasi_actions_talk_with_civ_success_traitor1", "STR_antistasi_actions_talk_with_civ_success_traitor2"]};
-                case 302: {selectRandom ["STR_antistasi_actions_talk_with_civ_success_money1", "STR_antistasi_actions_talk_with_civ_success_money2"]};
-                case 102: {selectRandom ["STR_antistasi_actions_talk_with_civ_success_decryption1", "STR_antistasi_actions_talk_with_civ_success_decryption2"]};
-                default {"STR_antistasi_actions_talk_with_civ_fail1"};
-            };
-
-            [_target, _caller, localize _intelMessage] call _sayToCaller;
-        };
-
-        _target setVariable ["TEH_CivSoldierIntelDone", true, true];
-        _target setVariable ["TEH_CivSoldierIntelSucceeded", true, true];
+        [_target, _caller, "soldiers"] remoteExecCall ["A3A_fnc_tehCivDialogRequest", 2];
 
         true
     },
@@ -404,14 +382,13 @@ _unit addAction [
 ];
 
 private _currency = A3A_faction_civ get "currencySymbol";
+private _bribePrice = missionNamespace getVariable ["TEH_CivBribePrice", 150];
 
 _unit addAction [
-    format [localize "STR_TEH_CIVILIAN_ACTION_BRIBE",_currency],
+    format [localize "STR_TEH_CIVILIAN_ACTION_BRIBE", _bribePrice, _currency],
     {
         params ["_target", "_caller", "_actionId", "_arguments"];
-        _arguments params ["_sayToCaller"];
-
-        private _price = missionNamespace getVariable ["TEH_CivBribePrice", 150];
+        _arguments params ["_sayToCaller", "_price"];
 
         private _money = _caller getVariable ["moneyX", 0];
         if (_money < _price) exitWith {
@@ -419,7 +396,7 @@ _unit addAction [
             false
         };
 
-        _caller setVariable ["moneyX", _money - _price, (owner _caller)];
+        [-_price, _caller, true] call A3A_fnc_addMoneyPlayer;
         _target setVariable ["TEH_RebelLoyalty", true, true];
 
 		private _expenceText = format [
@@ -439,7 +416,7 @@ _unit addAction [
 
         true
     },
-    _actionArgs,
+    [_sayToCaller, _bribePrice],
     1.5,
     true,
     true,

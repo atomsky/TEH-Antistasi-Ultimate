@@ -42,4 +42,11 @@ if (!isServer && hasInterface) exitWith {
     Error("Server-side function was not called on the server? Aborting");
 };
 
-[_unit] remoteExecCall ["A3A_fnc_dialogCiv", 0, _unit];
+// A role registrar also adds the common actions, using the same object-bound JIP entry.
+private _function = switch (_unit getVariable ["TEH_CivRole", ""]) do {
+    case "Bob": { "A3A_fnc_setupBobActions" };
+    case "Rick": { "A3A_fnc_setupRickActions" };
+    default { "A3A_fnc_dialogCiv" };
+};
+
+[_unit] remoteExecCall [_function, 0, _unit];
