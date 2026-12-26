@@ -18,7 +18,7 @@ if (_vest isEqualTo "") then {
         _vest = selectRandomWeighted (A3A_rebelGear get "CivilianVests");
     };
 };
-if (!(isNil "_vest") && _vest isNotEqualTo "") then {
+if (!isNil "_vest" && {_vest isNotEqualTo ""}) then {
     petros addVest _vest;
 };
 
