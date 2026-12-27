@@ -63,6 +63,58 @@ private _gather = [
     }, [], 2
 ]] call _register;
 
+// The root only checks the patient's eligibility. Offer treatment or a bandaging hint when the dialog opens.
+private _canHealAlly = { !isNil "TEH_fnc_canHealAlly" && {_this call TEH_fnc_canHealAlly} };
+[["CAManBase"], [
+    "TEH_AllyTreatment", localize "STR_TEH_POW_ACTION_HEAL", "",
+    _canHealAlly, {}, _canHealAlly, 3,
+    {
+        params ["_target", "", "_canHeal"];
+        if (A3A_hasACEMedical && {[_target] call TEH_fnc_needsBandaging}) exitWith {
+            [[
+                "TEH_BandageFirst", localize "STR_TEH_POW_HEAL_BANDAGE_FIRST", "",
+                _canHeal, { hint localize "STR_TEH_POW_HEAL_BANDAGE_FIRST" }, [], 3
+            ]]
+        };
+        [[
+            "TEH_Heal", localize "STR_TEH_POW_ACTION_HEAL", "",
+            _canHeal,
+            {
+                params ["_target", "_caller"];
+                if (!A3A_hasACEMedical) exitWith {
+                    if !(_caller getVariable ["helping", false]) then { [_target, _caller] spawn A3A_fnc_actionRevive };
+                };
+                if ([_target] call TEH_fnc_needsBandaging) exitWith {
+                    hint localize "STR_TEH_POW_HEAL_BANDAGE_FIRST";
+                };
+                [
+                    30, [_target, _caller],
+                    {
+                        params ["_args"];
+                        _args params ["_target", "_caller"];
+                        if (_caller isEqualTo player && {_caller distance _target <= 3}) then {
+                            [_target, "finishTEHHeal"] remoteExecCall ["A3A_fnc_flagaction", _target];
+                        };
+                    },
+                    {
+                        params ["_args", "", "", "_code"];
+                        if (_code == 3 && {alive (_args#0)} && {[_args#0] call TEH_fnc_needsBandaging}) then {
+                            hint localize "STR_TEH_POW_HEAL_BANDAGE_FIRST";
+                        };
+                    },
+                    localize "STR_TEH_POW_HEAL_STABILIZING", _caller,
+                    {
+                        params ["_args"];
+                        _args params ["_target", "_caller"];
+                        [_target] call TEH_fnc_canHealAlly && {_caller distance _target <= 3}
+                            && {!([_target] call TEH_fnc_needsBandaging)}
+                    }
+                ] call teh_actions_fnc_progressBar;
+            }, [], 3
+        ]]
+    }
+]] call _register;
+
 // Saved profile loadouts are exposed as individual rows in the flat list.
 [["SoldierGB"], [
     "TEH_SelectAILoadout", localize "STR_TEH_LOOT_VEHICLE_SELECT_AI_LOADOUT", "\A3\Ui_f\data\GUI\Rsc\RscDisplayArsenal\uniform_ca.paa",

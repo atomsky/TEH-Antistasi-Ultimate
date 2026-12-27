@@ -650,6 +650,21 @@ call A3U_fnc_checkMods;
 
 if (A3A_hasACE) then {call A3A_fnc_initACE};
 
+if (TEH_POWshortcuts) then {
+    ["CAManBase", [
+        "TEH_PowDismiss", localize "STR_TEH_POW_DISMISS", "",
+        {
+            params ["_target", "_caller"];
+            side group _caller == teamPlayer && {alive _target} && {!isPlayer _target}
+                && {_target getVariable ["surrendered", false]}
+                && {_target getVariable ["TEH_powEscapePhase", ""] == "leaving"}
+                && {isNull objectParent _target} && {!(_target getVariable ["ace_captives_isHandcuffed", false])}
+        },
+        { [_this#0, "dismissPowEscape"] remoteExecCall ["A3A_fnc_flagaction", 2] },
+        [], 4
+    ]] call teh_actions_fnc_addInteraction;
+};
+
 if (["WBK_IMS_ANIMS_2"] call A3U_fnc_hasAddon) then {
     [player] call A3U_fnc_IMS_stealthKill;
 };

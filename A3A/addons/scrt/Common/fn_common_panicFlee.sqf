@@ -10,13 +10,10 @@ if !(local _unit) exitWith {
 
 if (!isNull objectParent _unit) exitWith {}; 				//fleeing vehicles is hilarious
 
-if (_unit getVariable ["surrendered", false]) exitWith {};
+if (!alive _unit || {isPlayer _unit} || {typeOf _unit == "Fin_random_F"}) exitWith {};
+if (_unit getVariable ["surrendered", false] || {_unit getVariable ["incapacitated", false]}
+    || {lifeState _unit == "INCAPACITATED"}) exitWith {};
 _unit setVariable ["surrendered", true, true];
-
-if (typeOf _unit == "Fin_random_F") exitWith {};		// dogs do not run?
-
-if (!alive _unit) exitWith {};							// Used to happen with ACE, seems to be fixed
-if (lifeState _unit isEqualTo "INCAPACITATED") exitWith {};
 
 private _unitSide = side group _unit;
 _unit disableAI "AUTOTARGET";
@@ -43,6 +40,7 @@ if (_grpIdx == -1) then {
 private _sTime = time + 1;
 waitUntil {(stance _unit) isEqualTo "STAND" || {time > _sTime}};
 sleep 0.5;
+if (!alive _unit) exitWith {};
 
 private _weapons = weaponsItems _unit;
 if (_weapons isNotEqualTo []) then {
@@ -69,9 +67,10 @@ if (_weapons isNotEqualTo []) then {
 
 removeAllWeapons _unit;
 
+_unit enableAI "ANIM";
 _unit switchMove "ApanPercMsprSnonWnonDf";
 
-if !(_unit getVariable "isRival") then {
+if !(_unit getVariable ["isRival", false]) then {
 	if (_unitSide == Occupants ) then {
 		[-2, 0, getPos _unit] remoteExec ["A3A_fnc_citySupportChange", 2];
 	} else {
@@ -79,11 +78,7 @@ if !(_unit getVariable "isRival") then {
 	};
 };
 
-if (TEH_POWshortcuts) then {
-	//TODO: WIP
-	_unit setCaptive true;
-	[_unit,"arrest"] remoteExec ["A3A_fnc_flagaction",[teamPlayer,civilian],_unit]; //shortcut for arresting fleeing enemies
-};
+if (TEH_POWshortcuts) then { _unit setCaptive true };
 
 // check for zone capture
 private _markerX = _unit getVariable "markerX";
@@ -91,4 +86,4 @@ if (!isNil "_markerX") then { [_markerX, _unitSide] remoteExec ["A3A_fnc_zoneChe
 
 // // timed cleanup functions
 [_unit] call FUNCMAIN(preparePostMortem);
-[_unit, _unitSide, false, true, true] spawn A3A_fnc_fleeToSide;
+[_unit, _unitSide, false, true] call A3A_fnc_fleeToSide;

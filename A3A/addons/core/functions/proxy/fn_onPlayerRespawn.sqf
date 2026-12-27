@@ -57,6 +57,7 @@ if (_moneyX < 0) then {_moneyX = 0};
 
 _newUnit setVariable ["score",_score - 10,true];
 _newUnit setVariable ["owner",_newUnit,true];
+_newUnit setVariable ["originalSide", side group _newUnit, true];
 _newUnit setVariable ["punish",_punish,true];
 _newUnit setVariable ["respawning",false];
 _newUnit setVariable ["moneyX",_moneyX,true];

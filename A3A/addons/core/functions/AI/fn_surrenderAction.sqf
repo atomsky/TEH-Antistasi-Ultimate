@@ -7,19 +7,21 @@ if !(local _unit) exitWith {
 	[_unit] remoteExec ["A3A_fnc_surrenderAction", _unit];
 };
 
-if (_unit getVariable ["surrendered", false]) exitWith {};
-_unit setVariable ["surrendered", true, true];
-
-if (typeOf _unit == "Fin_random_F") exitWith {};		// dogs do not surrender?
-
-if (!alive _unit) exitWith {};							// Used to happen with ACE, seems to be fixed
-if (lifeState _unit == "INCAPACITATED") exitWith {
+if (!alive _unit || {isPlayer _unit} || {typeOf _unit == "Fin_random_F"}) exitWith {};
+private _arrestingRunner = TEH_POWshortcuts && {_unit getVariable ["TEH_powEscapePhase", ""] == "panic"};
+if (_unit getVariable ["surrendered", false] && {!_arrestingRunner}) exitWith {};
+if (_unit getVariable ["incapacitated", false] || {lifeState _unit == "INCAPACITATED"}) exitWith {
     Info("Unit attempted to surrender while incapacitated"); // If not rare, probably a sync bug
-	_unit setVariable ["surrendered", false, true];
 };
+private _unitSide = _unit getVariable ["TEH_powEscapeSide", side group _unit];
+_unit setVariable ["TEH_powSurrenderSide", _unitSide, true];
+_unit setVariable ["surrendered", true, true];
+_unit setVariable ["TEH_powEscapeSide", nil, true];
+_unit setVariable ["TEH_powEscapePhase", nil, true];
+_unit setVariable ["TEH_powDismissUntil", nil, true];
+_unit setVariable ["TEH_powRelease", nil, true];
 _unit setVariable ["A3A_RTBWake", nil, true];
 
-private _unitSide = side group _unit;
 _unit allowDamage false;		// give players a couple of seconds to stop shooting
 _unit setCaptive true;
 _unit stop true;
@@ -109,13 +111,15 @@ if (!isNil "_markerX") then { [_markerX, _unitSide] remoteExec ["A3A_fnc_zoneChe
 
 sleep 3;				// Also protects against box kills
 _unit allowDamage true;
+if (!alive _unit) exitWith {};
 private _handlerDamage = _unit addEventHandler ["HandleDamage", {
 	// If unit gets injured after the delay, run away
 	params ["_unit","_part","_damage"];
 	if (_damage < 0.2) exitWith {};
-	[_unit, "remove"] remoteExec ["A3A_fnc_flagaction", [teamPlayer, civilian], _unit];
-	[_unit, side group _unit] spawn A3A_fnc_fleeToSide;
 	_unit removeEventHandler ["HandleDamage", _thisEventHandler];
+	_unit setVariable ["A3U_PoW_EH_HandleDamage", nil, true];
+	[_unit, "remove"] remoteExec ["A3A_fnc_flagaction", [teamPlayer, civilian], _unit];
+	[_unit, _unit getVariable ["TEH_powSurrenderSide", side group _unit]] spawn A3A_fnc_fleeToSide;
 	nil;
 }];
 

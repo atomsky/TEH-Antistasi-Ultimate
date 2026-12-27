@@ -89,3 +89,12 @@ if !(_conflicts isEqualTo []) then {
 };
 
 [] call loot_vehicle_fnc_registerActions;
+
+if (!isNil "ace_interact_menu_fnc_createAction" && {!isNil "ace_interact_menu_fnc_addActionToClass"}) then {
+    private _action = [
+        "TEH_OpenActions", localize "STR_TEH_ACTIONS_ROOT", "",
+        { [_this#0, player] call teh_actions_fnc_openInteractionMenu },
+        { [_this#0, player] call teh_actions_fnc_hasInteractions }
+    ] call ace_interact_menu_fnc_createAction;
+    ["CAManBase", 0, ["ACE_MainActions"], _action, true] call ace_interact_menu_fnc_addActionToClass;
+};

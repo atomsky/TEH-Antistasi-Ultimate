@@ -22,12 +22,9 @@ Info("initACEUnconsciousHandler started");
 		[_unit, true] call A3A_fnc_enemyRTBRecovery;
 
 		if (TEH_POWshortcuts) then {
-			//TODO: WIP
 			_unit setCaptive true;
-			if (_realSide == teamPlayer) then {
-				_action = [_unit,"stabilize"] remoteExec ["A3A_fnc_flagaction",[teamPlayer,civilian],_unit]; //shortcut for capturing bleeding enemies
-			} else {
-				_action = [_unit,"zip"] remoteExec ["A3A_fnc_flagaction",[teamPlayer,civilian],_unit]; //shortcut for capturing bleeding enemies
+			if (_realSide != teamPlayer) then {
+				[_unit,"zip"] remoteExec ["A3A_fnc_flagaction",[teamPlayer,civilian],_unit]; //shortcut for capturing bleeding enemies
 			};
 		};
 
@@ -92,7 +89,9 @@ Info("initACEUnconsciousHandler started");
 	// Unit woke up
 	_unit setVariable ["incapacitated", false, true];
 
-	if !(_unit getVariable ["ACE_captives_isHandcuffed", false]) then {
+	private _handcuffed = _unit getVariable ["ace_captives_isHandcuffed", false];
+	private _escapeSide = _unit getVariable ["TEH_powEscapeSide", sideUnknown];
+	if (!_handcuffed && {_escapeSide == sideUnknown}) then {
 		_unit setCaptive false;			// match vanilla behaviour
 	};
 
@@ -101,6 +100,7 @@ Info("initACEUnconsciousHandler started");
 	};
 	
 	if (isPlayer _unit) exitWith {};					// don't force surrender with players
+	if (_escapeSide != sideUnknown && {!_handcuffed}) exitWith { [_unit, _escapeSide] spawn A3A_fnc_fleeToSide };
 	if (_realSide != Occupants && _realSide != Invaders) exitWith {};
 	if (_unit getVariable ["surrendered", false]) exitWith {};		// don't surrender twice
 

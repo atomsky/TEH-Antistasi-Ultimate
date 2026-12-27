@@ -163,12 +163,16 @@
                 <Turkish>Esirin durumu stabilize ediliyor</Turkish>
             </Key>
             <Key ID="STR_TEH_POW_ACTION_HEAL">
-                <Original>&lt;t color=&apos;#007700&apos;&gt;Heal&lt;/t&gt;</Original>
-                <Russian>&lt;t color='#007700'&gt;Лечить&lt;/t&gt;</Russian>
-                <Korean>&lt;t color='#007700'&gt;치료&lt;/t&gt;</Korean>
-                <Chinesesimp>&lt;t color='#007700'&gt;治疗&lt;/t&gt;</Chinesesimp>
-                <French>&lt;t color='#007700'&gt;Soigner&lt;/t&gt;</French>
-                <Turkish>&lt;t color='#007700'&gt;İyileştir&lt;/t&gt;</Turkish>
+                <Original>Heal</Original>
+                <Russian>Лечить</Russian>
+                <Korean>치료</Korean>
+                <Chinesesimp>治疗</Chinesesimp>
+                <French>Soigner</French>
+                <Turkish>İyileştir</Turkish>
+            </Key>
+            <Key ID="STR_TEH_POW_HEAL_BANDAGE_FIRST">
+                <Original>Bandage all wounds before healing.</Original>
+                <Russian>Перед лечением перевяжите все раны.</Russian>
             </Key>
             <Key ID="STR_TEH_POW_HEAL_STABILIZING">
                 <Original>Stabilizing comrade</Original>
@@ -177,6 +181,10 @@
                 <Chinesesimp>正在稳定战友伤情</Chinesesimp>
                 <French>Stabilisation du camarade</French>
                 <Turkish>Yoldaşın durumu stabilize ediliyor</Turkish>
+            </Key>
+            <Key ID="STR_TEH_POW_DISMISS">
+                <Original>Get lost!</Original>
+                <Russian>Проваливай!</Russian>
             </Key>
             <Key ID="STR_TEH_POW_ACTION_SURRENDER">
                 <Original>&lt;t color=&apos;#770077&apos;&gt;Surrender!&lt;/t&gt;</Original>
@@ -2415,8 +2423,8 @@
                 <Turkish>[TEH] Düşman askerleri için esir alma kısayolları</Turkish>
             </Key>
             <Key ID="STR_TEH_PARAMS_TEH_POWSHORTCUTS_TOOLTIP">
-                <Original>Adds &apos;Capture Prisoner&apos; action for wounded unconscious enemy, and Arrest! for panic runners</Original>
-                <Russian>Добавляет действие «Взять в плен» для раненых врагов без сознания и «Арестовать!» для убегающих в панике.</Russian>
+                <Original>Enables prisoner shortcuts. Arrest panicking enemies or dismiss former prisoners who are fleeing.</Original>
+                <Russian>Включает быстрые действия для пленных. Паникующих врагов можно арестовать, а убегающих после сдачи — прогнать.</Russian>
                 <Korean>의식을 잃은 부상 적에게 '포로로 잡기'를, 공황 상태로 도망치는 적에게 '체포!' 동작을 추가합니다.</Korean>
                 <Chinesesimp>为受伤昏迷的敌人添加“俘虏”操作，为惊慌逃跑的敌人添加“逮捕！”操作。</Chinesesimp>
                 <French>Ajoute « Faire prisonnier » pour les ennemis blessés inconscients et « Arrêter ! » pour ceux qui fuient en panique.</French>

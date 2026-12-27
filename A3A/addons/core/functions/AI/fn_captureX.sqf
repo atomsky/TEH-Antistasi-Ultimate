@@ -5,11 +5,10 @@ private _playerX = _this select 1;
 private _recruiting = _this select 3 select 0;
 private _recruitToSquad = _this select 3 select 1;
 
+if (!alive _unit || {isPlayer _unit} || {!isNil {_unit getVariable "TEH_powEscapeSide"}}) exitWith {};
 [_unit,"remove"] remoteExec ["A3A_fnc_flagaction",[teamPlayer,civilian],_unit];
 
-if (!alive _unit) exitWith {};
-
-private _sideX = side (group _unit);
+private _sideX = _unit getVariable ["TEH_powSurrenderSide", side group _unit];
 private _interrogated = _unit getVariable ["interrogated", false];
 
 private _modAggro = [0, 0];
@@ -72,6 +71,7 @@ else {
 
 
 sleep 2;
+if (!alive _unit || {isPlayer _unit}) exitWith {};
 _unit globalChat _response;
 if (_joinPlyGroup) then {
 	// * preserve original unit identity for new recruit
@@ -93,16 +93,13 @@ if (_joinPlyGroup) then {
 	sleep 1;
 	_recruit setVariable ["unitType", "loadouts_reb_militia_Rifleman", true]; // * allows the AI to be dismissed or garrisoned. Needs to be set AFTER FIAinit so we don't equip the rebel.
 } else {
+    private _deadline = serverTime + 100;
+    _unit setVariable ["TEH_powRelease", [_deadline, _sideX, _modAggro, _modHR], true];
 	[_unit, _fleeSide] remoteExec ["A3A_fnc_fleeToSide", _unit];
 
-	private _group = group _unit;		// Group should be surrender-specific now
 	sleep 100;
-	if (alive _unit && {!(_unit getVariable ["incapacitated", false])}) then
-	{
-		([_sideX] + _modAggro) remoteExec ["A3A_fnc_addAggression",2];
-		if (_modHR) then { [1,0] remoteExec ["A3A_fnc_resourcesFIA",2] };
-	};
-
-	deleteVehicle _unit;
-	deleteGroup _group;
+    waitUntil { serverTime >= _deadline || {sleep 0.1; false} };
+    if (alive _unit) then {
+        [_unit, "finishPowEscape"] remoteExecCall ["A3A_fnc_flagaction", _unit];
+    };
 };

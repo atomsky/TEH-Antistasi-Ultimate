@@ -1,9 +1,62 @@
 #include "..\..\script_component.hpp"
 FIX_LINE_NUMBERS()
 
-if (!hasInterface) exitWith {};
-
 params ["_flag","_typeX"];
+
+if (_typeX == "finishTEHHeal") exitWith {
+    if (!A3A_hasACEMedical || {!local _flag} || {!(_flag isKindOf "CAManBase")}
+        || {!([_flag] call TEH_fnc_canHealAlly)}) exitWith {};
+    if ([_flag] call TEH_fnc_needsBandaging) exitWith {
+        if (isRemoteExecuted) then {
+            (localize "STR_TEH_POW_HEAL_BANDAGE_FIRST") remoteExecCall ["hint", remoteExecutedOwner];
+        };
+    };
+    [_flag] call ace_medical_fnc_fullHeal;
+};
+
+// The server owns the dismissal timer. The unit's owner completes the escape.
+if (_typeX in ["dismissPowEscape", "finishPowEscape"]) exitWith {
+    if (!alive _flag || {isPlayer _flag} || {!(_flag getVariable ["surrendered", false])}
+        || {!isNull objectParent _flag} || {_flag getVariable ["ace_captives_isHandcuffed", false]}) exitWith {};
+
+    private _dismissAt = _flag getVariable ["TEH_powDismissUntil", -1];
+    if (_typeX == "dismissPowEscape") exitWith {
+        if (!isServer) exitWith {};
+        private _side = _flag getVariable ["TEH_powEscapeSide", sideUnknown];
+        if (!TEH_POWshortcuts || {_flag getVariable ["TEH_powEscapePhase", ""] != "leaving"}) exitWith {};
+        if (_dismissAt <= serverTime) then {
+            _dismissAt = serverTime + 30;
+            _flag setVariable ["TEH_powDismissUntil", _dismissAt, true];
+            [_flag, _dismissAt] spawn {
+                params ["_unit", "_deadline"];
+                sleep 30;
+                waitUntil { serverTime >= _deadline || {sleep 0.1; false} };
+                if (_unit getVariable ["TEH_powDismissUntil", -1] == _deadline) then {
+                    [_unit, "finishPowEscape"] remoteExecCall ["A3A_fnc_flagaction", _unit];
+                };
+            };
+        };
+        [_flag, _side] remoteExecCall ["A3A_fnc_fleeToSide", _flag];
+    };
+
+    if (!local _flag) exitWith { _this remoteExecCall ["A3A_fnc_flagaction", _flag] };
+    private _release = _flag getVariable ["TEH_powRelease", []];
+    if !((_dismissAt >= 0 && {serverTime >= _dismissAt}) || {_release isNotEqualTo [] && {serverTime >= _release#0}}) exitWith {};
+    _flag setVariable ["TEH_powDismissUntil", nil, true];
+    _flag setVariable ["TEH_powRelease", nil, true];
+    _flag setVariable ["TEH_powEscapeSide", nil, true];
+    _flag setVariable ["TEH_powEscapePhase", nil, true];
+    if (_release isNotEqualTo [] && {!(_flag getVariable ["incapacitated", false])}
+        && {lifeState _flag != "INCAPACITATED"}) then {
+        _release params ["", "_releaseSide", "_modAggro", "_modHR"];
+        ([_releaseSide] + _modAggro) remoteExec ["A3A_fnc_addAggression", 2];
+        if (_modHR) then { [1, 0] remoteExec ["A3A_fnc_resourcesFIA", 2] };
+    };
+    group _flag deleteGroupWhenEmpty true;
+    deleteVehicle _flag;
+};
+
+if (!hasInterface) exitWith {};
 
 private _actionX = -1;
 
@@ -407,9 +460,9 @@ switch _typeX do
 
     case "zip":
     {
-        if (_flag getVariable ["TEH_hasStabilizeAction", false]) exitWith {};
+        if (_flag getVariable ["TEH_hasZipAction", false]) exitWith {};
 
-        _flag setVariable ["TEH_hasStabilizeAction", true];
+        _flag setVariable ["TEH_hasZipAction", true];
 
         _flag addAction [
             localize "STR_TEH_POW_TAKE_PRISONER",
@@ -473,70 +526,24 @@ switch _typeX do
         ];
     };
 
-    case "stabilize":
-    {
-        if (_flag getVariable ["TEH_hasStabilizeAction", false]) exitWith {};
-
-        _flag setVariable ["TEH_hasStabilizeAction", true];
-
-        _flag addAction [
-            localize "STR_TEH_POW_ACTION_HEAL",
-            {
-                params ["_target", "_caller"];
-
-                [
-                    localize "STR_TEH_POW_HEAL_STABILIZING",
-                    30,
-                    {
-                        params ["_args"];
-                        _args params ["_target", "_caller"];
-
-                        _caller isEqualTo player
-                        && {alive _target}
-                        && {alive _caller}
-                        && {lifeState _caller isNotEqualTo "INCAPACITATED"}
-                        && {isNull objectParent _caller}
-                        && {_caller distance _target < 3}
-                        && {[_target] call ace_medical_fnc_isInjured}
-                    },
-                    {
-                        params ["_args"];
-                        _args params ["_target", "_caller"];
-
-                        [_target, _caller] call ace_medical_fnc_fullHeal;
-                    },
-                    {},
-                    [_target, _caller]
-                ] call CBA_fnc_progressBar;
-            },
-            nil,
-            1.5,
-            true,
-            true,
-            "",
-            "alive _target && (_target getVariable ['incapacitated', false])",
-            2
-        ];
-    };
-
     case "arrest":
     {
-        _flag addAction [
+        if ((_flag getVariable ["TEH_powArrestAction", -1]) in actionIDs _flag) exitWith {};
+        _actionX = _flag addAction [
             localize "STR_TEH_POW_ACTION_SURRENDER",
             {
-                params ["_target", "_caller"];
-                _target setVariable ["surrendered", false, true];
-                [_target] call A3A_fnc_surrenderAction;
+                params ["_target"];
+                [_target] remoteExec ["A3A_fnc_surrenderAction", _target];
             },
             nil,
             1.5,
             true,
             true,
             "",  // no shortcut
-            "alive _target && canMove _target && (isNil {_target getVariable 'A3U_PoW_unitType'});",
+            "alive _target && canMove _target && {!(_target getVariable ['incapacitated', false])} && {_target getVariable ['TEH_powEscapePhase', ''] == 'panic'}",
             25
         ];
-
+        _flag setVariable ["TEH_powArrestAction", _actionX];
     };
 };
 

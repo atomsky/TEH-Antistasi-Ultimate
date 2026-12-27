@@ -84,6 +84,6 @@ removeAllActions _unit;
 selectPlayer (_unit getVariable ["owner",_unit]);
 (units group player) joinSilent group player;
 group player selectLeader player;
-player allowDamage true;
 [localize "STR_control_unit_hint_header", localize "STR_control_unit_return_to_original_body"] call A3A_fnc_customHint;
+player allowDamage true;
 playSound "A3AP_UiSuccess";

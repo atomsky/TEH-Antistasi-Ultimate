@@ -75,6 +75,9 @@ if (alive _unit) then
 		[_unit] spawn A3A_fnc_surrenderAction;
 	};
 
+	private _escapeSide = _unit getVariable ["TEH_powEscapeSide", sideUnknown];
+	if (_escapeSide != sideUnknown) exitWith { [_unit, _escapeSide] spawn A3A_fnc_fleeToSide };
+
 	if (!(_unit getVariable ["surrendered", false]) and captive _unit) then {
 		_unit setCaptive false;
 	};
