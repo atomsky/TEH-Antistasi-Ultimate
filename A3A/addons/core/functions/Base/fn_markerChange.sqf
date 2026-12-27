@@ -45,8 +45,12 @@ switch (_loser) do {
 	};
 };
 
-garrison setVariable [_markerX,[],true];
-sidesX setVariable [_markerX,_winner,true];
+isNil {
+    garrison setVariable [_markerX,[],true];
+    private _revisionKey = _markerX + "_TEH_ownerRevision";
+    spawner setVariable [_revisionKey, (spawner getVariable [_revisionKey, 0]) + 1, true];
+    sidesX setVariable [_markerX,_winner,true];
+};
 
 Debug_1("Side changed for %1",_markerX);
 

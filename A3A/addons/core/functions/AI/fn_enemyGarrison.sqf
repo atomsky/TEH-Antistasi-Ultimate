@@ -31,6 +31,14 @@ private _units = units _group select {
 if (_units isEqualTo []) exitWith {};
 _group setVariable ["A3A_garrisonMarker", _marker, true];
 
+private _side = side _group;
+private _revision = spawner getVariable [_marker + "_TEH_ownerRevision", 0];
+([_marker, _side, _revision, _group] call TEH_fnc_registerLocationWorker) params ["_generation", "_ticket"];
+if (_ticket == "-") exitWith {
+    _group setVariable ["A3A_garrisonMarker", nil, true];
+    [_group] spawn A3A_fnc_enemyReturnToBase;
+};
+
 if (leader _group distance2D markerPos _marker > 500) then {
     ServerInfo_1("Warning: Garrisoning group %1m from marker",leader _group distance2D markerPos _marker);
 };
@@ -46,7 +54,6 @@ if (!isNil "_despawnerHandle") then { terminate _despawnerHandle; _group setVari
 ServerDebug_2("Adding group %1 to garrison at %2",_group,_marker);
 
 // Add units to the garrison list
-private _side = side _group;
 private _unitTypes = _units apply { _x getVariable "unitType" };
 [_unitTypes, _side, _marker, 0] remoteExec ["A3A_fnc_garrisonUpdate", 2];
 
@@ -85,23 +92,37 @@ if (_legacyUnits > 0) then {
 };
 
 // Delete these troops when the garrison despawns
-[_group, _marker, _side, _units] spawn {
-    params ["_group", "_marker", "_side", "_units"];
+[_group, _marker, _side, _units, _revision, _generation, _ticket] spawn {
+    params ["_group", "_marker", "_side", "_units", "_revision", "_generation", "_ticket"];
     _group deleteGroupWhenEmpty true; 
     _group setVariable ["A3A_despawnerHandle", _thisScript];
-    while {!isNull _group && {units _group isNotEqualTo []} && {spawner getVariable _marker != 2}} do { sleep 5 };
+    private _lostLocation = {
+        sidesX getVariable [_marker, sideUnknown] != _side
+        || {spawner getVariable [_marker + "_TEH_ownerRevision", 0] != _revision}
+    };
+    waitUntil {
+        isNull _group || {units _group isEqualTo []} || {spawner getVariable [_marker, 2] == 2} || {call _lostLocation}
+        || {sleep 5; false}
+    };
+    private _lost = call _lostLocation;
     {
         if (!alive _x || {_x getVariable ["markerX", ""] != _marker}) then { continue };
-        if (!isNull _group && {group _x == _group} && {!isPlayer _x} && {isNull objectParent _x} && {_x call A3A_fnc_canFight}) then {
+        if (!_lost && {!isNull _group} && {group _x == _group} && {!isPlayer _x} && {isNull objectParent _x} && {_x call A3A_fnc_canFight}) then {
             deleteVehicle _x;
         } else {
             // A surviving casualty or transferred soldier still exists in the world.
             _x setVariable ["markerX", nil, true];
-            [_x getVariable "unitType", _side, _marker, -1] remoteExec ["A3A_fnc_garrisonUpdate", 2];
+            if (!_lost) then {
+                [_x getVariable "unitType", _side, _marker, -1] remoteExec ["A3A_fnc_garrisonUpdate", 2];
+            };
         };
     } forEach _units;
     if (!isNull _group) then {
         _group setVariable ["A3A_garrisonMarker", nil, true];
         _group setVariable ["A3A_despawnerHandle", nil];
+        if (_lost) then { [_group] spawn A3A_fnc_enemyReturnToBase };
+    };
+    if (_ticket != "") then {
+        ["TEH_locationWorkerDone", [_marker, _generation, _ticket]] call CBA_fnc_serverEvent;
     };
 };

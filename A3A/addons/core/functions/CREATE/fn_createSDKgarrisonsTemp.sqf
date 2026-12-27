@@ -3,8 +3,23 @@ FIX_LINE_NUMBERS()
 
 params ["_markerX", "_typeX"];
 
-private _positionX = getMarkerPos _markerX;
-if (_typeX isEqualType "") then {
+if !(_typeX isEqualType "") exitWith {};
+private _generation = 0;
+private _ticket = -1;
+private _active = false;
+isNil {
+    if (sidesX getVariable [_markerX, sideUnknown] != teamPlayer || {spawner getVariable [_markerX, 2] == 2}) exitWith {};
+    _active = true;
+    private _cycle = (missionNamespace getVariable ["TEH_locationSpawns", createHashMap]) getOrDefault [_markerX, []];
+    if (_cycle isNotEqualTo []) then {
+        _generation = _cycle#0;
+        TEH_nextLocationWorker = TEH_nextLocationWorker + 1;
+        _ticket = TEH_nextLocationWorker;
+        (_cycle#2) set [_ticket, []];
+    };
+};
+if (_active) then {
+    private _positionX = getMarkerPos _markerX;
     private _groups = [];
 	
 	//If unit is a crewman or a squad leader -> create new group
@@ -29,13 +44,14 @@ if (_typeX isEqualType "") then {
     [_unit,_markerX] call A3A_fnc_FIAinitBases;
     if (_typeX isEqualTo FactionGet(reb,"unitRifle")) then { [_markerX] remoteExec ["A3A_fnc_updateRebelStatics", 2] };
 
+    private _mortar = objNull;
     if (_typeX == FactionGet(reb,"unitCrew")) then {
-        private _veh = (FactionGet(reb,"staticMortars")) # 0 createVehicle _positionX;
-        [_veh] call A3A_fnc_artilleryAdd;
+        _mortar = (FactionGet(reb,"staticMortars")) # 0 createVehicle _positionX;
+        [_mortar] call A3A_fnc_artilleryAdd;
 
-        _unit assignAsGunner _veh;
-        _unit moveInGunner _veh;
-        [_veh, teamPlayer] call A3A_fnc_AIVEHinit;
+        _unit assignAsGunner _mortar;
+        _unit moveInGunner _mortar;
+        [_mortar, teamPlayer] call A3A_fnc_AIVEHinit;
     };
 
 	//empty _groups means that the new group was created, send them walking
@@ -43,15 +59,19 @@ if (_typeX isEqualType "") then {
         [_groupX, "Patrol_Defend", 10, 150, -1, true, _positionX, true] call A3A_fnc_patrolLoop;
     };
 
-    [_unit,_markerX] spawn {
-        private _unit = _this select 0;
-        private _markerX = _this select 1;
-        waitUntil {sleep 1; (spawner getVariable _markerX == 2)};
+    [_unit, _markerX, _mortar, _generation, _ticket] spawn {
+        params ["_unit", "_markerX", "_mortar", "_generation", "_ticket"];
+        waitUntil {sleep 1; !alive _unit || {spawner getVariable [_markerX, 2] == 2}};
         if (alive _unit) then {
             private _groupX = group _unit;
-            if ((_unit getVariable "unitType") isEqualTo FactionGet(reb,"unitCrew")) then {deleteVehicle (vehicle _unit)};
+            if (!isNull _mortar && {!isPlayer gunner _mortar} && {_mortar getVariable ["ownerSide", teamPlayer] == teamPlayer}) then {
+                deleteVehicle _mortar;
+            };
             deleteVehicle _unit;
             if (units _groupX isEqualTo []) then {deleteGroup _groupX};
+        };
+        if (_ticket != -1) then {
+            ["TEH_locationWorkerDone", [_markerX, _generation, _ticket]] call CBA_fnc_serverEvent;
         };
     };
 };

@@ -120,26 +120,45 @@ if (isNull _groupX) then {
     theBoss hcRemoveGroup _groupX;
 };
 
+private _revision = spawner getVariable [_nearX + "_TEH_ownerRevision", 0];
+private _active = spawner getVariable [_nearX, 2] != 2;
+private _generation = 0;
+private _ticket = "";
+if (_active) then {
+    ([_nearX, teamPlayer, _revision, _groupX] call TEH_fnc_registerLocationWorker) params ["_registeredGeneration", "_registeredTicket"];
+    _generation = _registeredGeneration;
+    _ticket = _registeredTicket;
+};
+private _lostLocation = {
+    sidesX getVariable [_nearX, sideUnknown] != teamPlayer
+    || {spawner getVariable [_nearX + "_TEH_ownerRevision", 0] != _revision}
+};
+private _noDeletion = call _lostLocation;
+
 // Send types, because the units may be deleted before the remoteExec hits
 private _unitTypes = _unitsX apply { _x getVariable "unitType" };
-[_unitTypes,teamPlayer,_nearX,0] remoteExec ["A3A_fnc_garrisonUpdate",2];
-private _noDeletion = false;
+if (!_noDeletion) then {
+    [_unitTypes,teamPlayer,_nearX,0] remoteExec ["A3A_fnc_garrisonUpdate",2];
+};
 
-if (spawner getVariable _nearX != 2) then {
+if (_active && {!_noDeletion} && {_ticket != "-"}) then {
     private _targPos = getMarkerPos _nearX;
     private _wp = _groupX addWaypoint [(getMarkerPos _nearX), 0];
     _wp setWaypointType "MOVE";
     _groupX setCurrentWaypoint _wp;
     {
         _x setVariable ["markerX",_nearX,true];
+        _x setVariable ["TEH_garrisonOwnerRevision",_revision,true];
         _x setVariable ["spawner",nil,true];
         _x addEventHandler ["Killed", {
             _victim = _this select 0;
             _markerX = _victim getVariable "markerX";
             if (!isNil "_markerX") then {
-                if (sidesX getVariable [_markerX,sideUnknown] == teamPlayer) then {
+                private _revision = spawner getVariable [_markerX + "_TEH_ownerRevision", 0];
+                if (sidesX getVariable [_markerX,sideUnknown] == teamPlayer
+                    && {_victim getVariable ["TEH_garrisonOwnerRevision", _revision] == _revision}) then {
                     [_victim getVariable "unitType",teamPlayer,_markerX,-1] remoteExec ["A3A_fnc_garrisonUpdate",2];
-                    _victim setVariable [_markerX,nil,true];
+                    _victim setVariable ["markerX",nil,true];
                 };
             };
         }];
@@ -156,8 +175,8 @@ if (spawner getVariable _nearX != 2) then {
         if !(isNull leader _group) then { [_marker] remoteExec ["A3A_fnc_updateRebelStatics", 2] };
     };
 
-    waitUntil {sleep 1; spawner getVariable _nearX == 2 or {(sidesX getVariable [_nearX,sideUnknown] != teamPlayer)}};
-    if ((sidesX getVariable [_nearX,sideUnknown] != teamPlayer)) exitWith {_noDeletion = true};
+    waitUntil {sleep 1; isNull _groupX || {spawner getVariable [_nearX, 2] == 2} || {call _lostLocation}};
+    _noDeletion = call _lostLocation;
 };
 
 if (!_noDeletion) then {
@@ -189,4 +208,7 @@ if (!_noDeletion) then {
     } forEach (_unitsX select {alive _x});
     theBoss hcSetGroup [_groupX];
     [localize "STR_A3A_garrison_header", format [localize "STR_A3A_garrison_fail_zone_lost", groupId _groupX]] call A3A_fnc_customHint;
+};
+if (_ticket != "" && {_ticket != "-"}) then {
+    ["TEH_locationWorkerDone", [_nearX, _generation, _ticket]] call CBA_fnc_serverEvent;
 };

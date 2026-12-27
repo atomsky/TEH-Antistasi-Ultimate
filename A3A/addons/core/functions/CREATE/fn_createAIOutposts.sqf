@@ -101,7 +101,10 @@ _groups append _garrisonGroups;
 _soldiers append _garrisonSoldiers;
 
 if (_patrol) then {
-	[_markerX, _positionX, _sideX, _faction] call SCRT_fnc_location_createPatrols;
+	([_markerX, _positionX, _sideX, _faction] call SCRT_fnc_location_createPatrols) params ["_patrolDogs", "_patrolGroups", "_patrolSoldiers"];
+	_dogs append _patrolDogs;
+	_groups append _patrolGroups;
+	_soldiers append _patrolSoldiers;
 };
 
 if (_frontierX and {_markerX in outposts} && {!A3U_disableMortars}) then {
@@ -407,7 +410,7 @@ waitUntil {
 
 deleteMarker _mrk;
 
-{ if (alive _x) then { deleteVehicle _x } } forEach _soldiers;
+{ if (alive _x && {!(_x getVariable ["surrendered", false])}) then { deleteVehicle _x } } forEach _soldiers;
 { deleteVehicle _x } forEach _dogs;
 { deleteGroup _x } forEach _groups;
 

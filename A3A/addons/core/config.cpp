@@ -150,6 +150,7 @@ class CfgPatches {
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
             "cba_main",
+            "teh_actions",
             "A3_Characters_F",
             "A3_Data_F",
             "A3_Structures_F_Civ_InfoBoards",

@@ -12,6 +12,7 @@ private  _markerX = "";
 if (count _this > 1) then {
 	_markerX = _this select 1;
 	_unit setVariable ["markerX",_markerX,true];
+	_unit setVariable ["TEH_garrisonOwnerRevision", spawner getVariable [_markerX + "_TEH_ownerRevision", 0], true];
 	if ((spawner getVariable _markerX != 0) and (!isNull objectParent _unit)) then {
 		[_unit,false] remoteExec ["enableSimulationGlobal",2];
 	};
@@ -47,9 +48,12 @@ _unit addEventHandler ["Killed", {
 	};
 	private _markerX = _victim getVariable "markerX";
 	if (!isNil "_markerX") then {
-		if (sidesX getVariable [_markerX,sideUnknown] == teamPlayer) then {
-			[_victim getVariable "unitType",teamPlayer,_markerX,-1] remoteExec ["A3A_fnc_garrisonUpdate",2];
-			_victim setVariable [_markerX,nil,true];
+		private _revision = spawner getVariable [_markerX + "_TEH_ownerRevision", 0];
+		if (sidesX getVariable [_markerX,sideUnknown] == teamPlayer
+			&& {_victim getVariable ["TEH_garrisonOwnerRevision", _revision] == _revision}) then {
+			private _entry = _victim getVariable ["TEH_garrisonEntry", _victim getVariable "unitType"];
+			[_entry,teamPlayer,_markerX,-1] remoteExec ["A3A_fnc_garrisonUpdate",2];
+			_victim setVariable ["markerX",nil,true];
 		};
 	};
 }];

@@ -10,6 +10,7 @@ private _vehiclesX = [];
 private _groups = [];
 private _soldiers = [];
 private _civs = [];
+private _civilianGroup = grpNull;
 _positionX = getMarkerPos (_markerX);
 
 private _mrk = createMarkerLocal [format ["%1patrolarea", random 100], _positionX];
@@ -50,7 +51,7 @@ if (_markerX != "Synd_HQ" && {!(_markerX in milAdministrationsX)}) then {  ///ma
 	if ((_markerX in resourcesX) or (_markerX in factories)) then {
 		private _spawnedCivilians = [_markerX, 4] call A3A_fnc_createResourceCiv;
 		if !(isNil "_spawnedCivilians") then {
-			_groups pushBack (_spawnedCivilians # 0);
+			_civilianGroup = _spawnedCivilians # 0;
 			_civs append (_spawnedCivilians # 1);
 		};
 	};
@@ -74,6 +75,7 @@ if (_typeCrew in _garrison) then {
 	_groupMortars = createGroup teamPlayer;
 	{
 		private _unit = [_groupMortars, _typeCrew, _positionX, [], 0, "NONE"] call A3A_fnc_createUnit;
+		[_unit, _markerX] call A3A_fnc_FIAinitBases;
 		private _pos = [_positionX] call A3A_fnc_mortarPos;
 		private _veh = (FactionGet(reb,"staticMortars")) # 0 createVehicle _pos;
 		_vehiclesX pushBack _veh;
@@ -85,7 +87,7 @@ if (_typeCrew in _garrison) then {
 		[_veh, teamPlayer] call A3A_fnc_AIVEHinit;
 		_soldiers pushBack _unit;
 	} forEach (_garrison select {_x == _typeCrew});
-	_garrison deleteAt (_garrison find _typeCrew);
+	_garrison = _garrison - [_typeCrew];
 };
 
 // Move riflemen into saved static weapons in area
@@ -171,21 +173,19 @@ private _requiredSLs = ceil (_totalUnits / _groupSize);
  _enlisted = _enlisted call BIS_fnc_arrayShuffle;
 
 while {count _SLs < _requiredSLs && {count _enlisted > 0}} do {
-	_enlisted deleteAt 0;         // remove one soldier from pool
-    _SLs pushBack _typeSL;        // "promote" to a SL
+    // Keep the roster entry of an enlisted soldier promoted to squad leader.
+    _SLs pushBack (_enlisted deleteAt 0);
 };
 
 //==========================
 // start making groups
-private _groups = [];
-private _soldiers = [];
-
 {
     private _groupX = createGroup teamPlayer;
     _groups pushBack _groupX;
 
     // SL first
-    private _slUnit = [_groupX, _x, _positionX, [], 0, "NONE"] call A3A_fnc_createUnit;
+    private _slUnit = [_groupX, _typeSL, _positionX, [], 0, "NONE"] call A3A_fnc_createUnit;
+    _slUnit setVariable ["TEH_garrisonEntry", _x, true];
     _groupX selectLeader _slUnit;
     [_slUnit, _markerX] call A3A_fnc_FIAinitBases;
     _soldiers pushBack _slUnit;
@@ -232,6 +232,7 @@ deleteMarker _mrk;
 { deleteVehicle _x } forEach _civs;
 { deleteGroup _x } forEach _groups;
 
+if (!isNull _civilianGroup) then { deleteGroup _civilianGroup };
 deleteGroup _groupStatics;
 deleteGroup _groupMortars;
 

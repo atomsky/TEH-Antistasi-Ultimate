@@ -13,6 +13,35 @@ Info("initVarCommon started");
 ////////////////////////////////////
 Info("Setting initial variables");
 debug = false;
+TEH_locationWorkerSequence = 0;
+
+// Reserve cleanup for a group local to this machine before attaching it to a
+// live garrison. An empty ticket is the legacy path for unmanaged locations.
+TEH_fnc_registerLocationWorker = {
+    params ["_marker", "_side", "_revision", "_group"];
+    private _generation = spawner getVariable [_marker + "_TEH_spawnId", 0];
+    if (_generation == 0) exitWith { [0, ""] };
+
+    private _ticket = "";
+    isNil {
+        TEH_locationWorkerSequence = TEH_locationWorkerSequence + 1;
+        _ticket = format ["%1:%2", clientOwner, TEH_locationWorkerSequence];
+    };
+    ["TEH_locationWorkerRegister", [_marker, _generation, _side, _revision, _group, _ticket]] call CBA_fnc_serverEvent;
+    private _reply = [];
+    waitUntil {
+        if (isNull _group) exitWith { true };
+        _reply = _group getVariable ["TEH_locationWorkerTicket", []];
+        if (_reply isNotEqualTo [] && {_reply#0 == _ticket}) exitWith { true };
+        sleep 0.1;
+        false
+    };
+    if (isNull _group) exitWith {
+        ["TEH_locationWorkerDone", [_marker, _generation, _ticket]] call CBA_fnc_serverEvent;
+        [_generation, "-"]
+    };
+    [_generation, ["-", _ticket] select (_reply#1)]
+};
 //A3A_customHintEnable = false; // Disables custom hints for boot duration. Is set to true in initClient.
 
 ////////////////////////////////////
@@ -107,6 +136,21 @@ if (A3A_hasTFARBeta) then {A3A_hasTFAR = false};
 A3A_hasACE = (!isNil "ace_common_fnc_isModLoaded");
 A3A_hasACEHearing = isClass (configFile >> "CfgSounds" >> "ACE_EarRinging_Weak");
 A3A_hasACEMedical = isClass (configFile >> "CfgSounds" >> "ACE_heartbeat_fast_3");
+
+TEH_fnc_canHealAlly = {
+    params ["_target"];
+    alive _target && {_target getVariable ["originalSide", sideUnknown] == teamPlayer}
+        && {!(_target call A3A_fnc_canFight)}
+};
+
+TEH_fnc_needsBandaging = {
+    params ["_target"];
+    if (_target getVariable ["ace_medical_woundBleeding", 0] > 0) exitWith { true };
+    // A tourniquet can stop blood loss while a bandageable wound is still open.
+    (["head", "body", "leftarm", "rightarm", "leftleg", "rightleg"] findIf {
+        ([_target, _x] call ace_medical_fnc_getOpenWounds) findIf {(_x#1) > 0 && {(_x#2) > 0}} >= 0
+    }) >= 0
+};
 
 //ADV-CPR Pike Edition detection
 A3A_hasADV = false;
